@@ -1,6 +1,5 @@
 * [Usage](#usage)
-  * [Adding it to your project](#adding-it-to-your-project)
-  * [Using it with Angular Forms](#using-it-with-angular-forms)
+  * [Usage with Angular Forms](#usage-with-angular-forms)
 * [Fields](#fields)
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
@@ -21,66 +20,7 @@
 
 ## Usage
 
-### Adding it to your project
-1. Copy files from `src/components/select-searchable/` folder to your project.
-2. Add `SelectSearchableModule` module to imports array of your app module.
-```
-    import { SelectSearchableModule } from '../components/select-searchable/select-searchable-module';
-
-    @NgModule({
-        imports: [ SelectSearchableModule ],
-    })
-    export class AppModule { }
-```
-3. Add it to a page.
-
-HTML:
-
-    <ion-item>
-        <select-searchable
-            title="Port"
-            [(ngModel)]="port"
-            [items]="ports"
-            itemValueField="id"
-            itemTextField="name"
-            [canSearch]="true"
-            (onChange)="portChange($event)">
-        </select-searchable>
-    </ion-item>
-
-TypeScript:
-
-    import { Component } from '@angular/core';
-    import { SelectSearchable } from '../components/select-searchable/select-searchable-module';
-
-    class Port {
-        public id: number;
-        public name: string;
-        public country: string;
-    }
-
-    @Component({
-        selector: 'page-home',
-        templateUrl: 'home.html'
-    })
-    export class HomePage {
-        ports: Port[];
-        port: Port;
-
-        constructor() {
-            this.ports = [
-                { id: 0, name: 'Tokai', country: 'Japan' },
-                { id: 1, name: 'Vladivostok', country: 'Russia' },
-                { id: 2, name: 'Navlakhi', country: 'India' }
-            ];
-        }
-
-        portChange(event: { component: SelectSearchable, value: any }) {
-            console.log('value:', event.value);
-        }
-    }
-
-### Using it with Angular Forms
+### Usage with Angular Forms
 SelectSearchable component is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
 
 ## Fields
