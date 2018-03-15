@@ -295,14 +295,14 @@ A placeholder for Searchbar.
 `String`  
 
 ### Default value
-A text string "Search"
+`'Search'`
 
 ### Example
 
 View:
 
     <select-searchable
-        searchPlaceholder="Enter 3 or more characters, e.g. &quot;san&quot;">
+        searchPlaceholder="Enter port name">
     </select-searchable>
 
 # Events
