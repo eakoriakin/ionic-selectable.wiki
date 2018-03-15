@@ -297,6 +297,14 @@ A placeholder for Searchbar.
 ### Default value
 A text string "Search"
 
+### Example
+
+View:
+
+    <select-searchable
+        searchPlaceholder="Enter 3 or more characters, e.g. &quot;san&quot;">
+    </select-searchable>
+
 # Events
 
 ## onChange
