@@ -160,13 +160,30 @@ View:
     </select-searchable>
 
 ## isSearching
-Use it to show or hide loading spinner for AJAX search.
+Use it to show or hide loading spinner for asynchronous search.
 
 ### Type
 `Boolean`  
 
 ### Default value
 `false`
+
+### Example
+
+View:
+
+    <select-searchable
+        (onSearch)="searchPorts($event)">
+    </select-searchable>
+
+Controller:
+
+    searchPorts(event: { component: SelectSearchable, text: string }) {
+        event.component.isSearching = true;
+
+        // Get ports from data base and stop searching.
+        event.component.isSearching = false;
+    }
 
 ## itemValueField
 The name of item field which will be used as a unique identifier of the item. The name can be a property, e.g, `id`.  
