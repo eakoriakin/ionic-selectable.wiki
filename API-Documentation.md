@@ -100,6 +100,25 @@ A list of items.
 ### Default value
 `[]`
 
+### Example
+
+View:
+
+    <select-searchable
+        [items]="ports">
+    </select-searchable>
+
+Controller:
+
+    ports: Port[] = [];
+
+    constructor() {
+        this.ports = [
+            { id: 1, name: 'Tokai', country: 'Japan' },
+            { id: 2, name: 'Vladivostok', country: 'Russia' }
+        ];
+    }
+
 ## itemTemplate
 A function used to create a text for each item which will be displayed in the list.
 
