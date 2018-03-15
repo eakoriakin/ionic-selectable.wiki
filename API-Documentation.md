@@ -34,7 +34,7 @@ Determines whether infinite scroll is enabled.
 ### Default value
 `false`
 
-# items
+## items
 A list of items.
 
 ### Type
