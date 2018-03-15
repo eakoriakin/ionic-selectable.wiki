@@ -40,26 +40,39 @@ Determines whether infinite scroll is enabled.
 View:
 
     <select-searchable
+        [items]="ports"
         [hasInfiniteScroll]="true"
         (onInfiniteScroll)="getMorePorts($event)">
     </select-searchable>
 
 Controller:
 
-    currentPage = 2;
-    ports: [
-        { id: 1, name: 'Tokai', country: 'Japan' },
-        { id: 2, name: 'Vladivostok', country: 'Russia' },
-        { id: 3, name: 'Navlakhi', country: 'India' },
-        { id: 4, name: 'Cayman Brac', country: 'Cayman Islands' },
-        // More ports here.
-        ...
-    ];
+    currentPage = 1;
+    ports: Port[] = [];
+
+    constructor() {
+        // Display the first page of ports.
+        this.ports = this.portsDb(1);
+    }
+
+    portsDb(page: number = 1, size: number = 15): Port[] {
+        let ports = [
+            { id: 1, name: 'Tokai', country: 'Japan' },
+            { id: 2, name: 'Vladivostok', country: 'Russia' },
+            { id: 3, name: 'Navlakhi', country: 'India' },
+            { id: 4, name: 'Cayman Brac', country: 'Cayman Islands' },
+            // More ports here.
+            ...
+            { id: 45, name: "Santa Eugenia De Riveira", country: 'Spain' }
+        ];
+
+        // Paginate ports.
+        return ports.slice((page - 1) * size, ((page - 1) * size) + size);
+    }
     
     getPorts(page: number = 1, size: number = 15): Observable<Port[]> {
         return new Observable<Port[]>(observer => {
-            // Paginate ports.
-            observer.next(this.ports.slice((page - 1) * size, ((page - 1) * size) + size));
+            observer.next(this.portsDb(page, size));
             observer.complete()
         }).pipe(delay(2000));
     }
