@@ -125,7 +125,7 @@ A placeholder for Searchbar.
 ### Default value
 A text string "Search"
 
-## Events
+# Events
 
 ## onChange
 Fires when the value is changed by the user.
