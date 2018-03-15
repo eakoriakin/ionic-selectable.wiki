@@ -194,6 +194,14 @@ The name of item field which will be used as a unique identifier of the item. Th
 ### Default value
 `null`
 
+### Example
+
+View:
+
+    <select-searchable
+        itemValueField="id">
+    </select-searchable>
+
 ## itemTextField
 The name of item field which will be displayed in the list.  
 The field is relevant only when `items` is an array of objects.
@@ -203,6 +211,14 @@ The field is relevant only when `items` is an array of objects.
 
 ### Default value
 `null`
+
+### Example
+
+View:
+
+    <select-searchable
+        itemTextField="name">
+    </select-searchable>
 
 ## canSearch
 Determines whether to show Searchbar.
