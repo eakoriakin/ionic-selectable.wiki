@@ -4,6 +4,7 @@
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
   * [itemTemplate](#itemtemplate)
+  * [noItemsFoundText](#noitemsfoundtext)
   * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
   * [itemTextField](#itemtextfield)
@@ -66,11 +67,28 @@ Controller:
         return `${port.name} (${port.country})`;
     }
 
+## noItemsFoundText
+A text to display when no items were found during search.
+
+### Type
+`String`  
+
+### Default value
+`No items found.`
+
+### Example
+
+View:
+
+    <select-searchable
+        [noItemsFoundText]="'No ports found.'">
+    </select-searchable>
+
 ## isSearching
 Use it to show or hide loading spinner for AJAX search.
 
 ### Type
-`boolean`  
+`Boolean`  
 
 ### Default value
 `false`
