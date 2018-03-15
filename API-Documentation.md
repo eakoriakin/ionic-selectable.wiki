@@ -52,6 +52,20 @@ A function used to create a text for each item which will be displayed in the li
 ### Default value
 `null`
 
+### Example
+
+View:
+
+    <select-searchable
+        [itemTemplate]="portItemTemplate">
+    </select-searchable>
+
+Controller:
+
+    portItemTemplate(port: Port) {
+        return `${port.name} (${port.country})`;
+    }
+
 ## isSearching
 Use it to show or hide loading spinner for AJAX search.
 
