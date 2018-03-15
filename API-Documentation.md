@@ -78,7 +78,7 @@ Controller:
     }
 
     getMorePorts(event: { component: SelectSearchable, infiniteScroll: InfiniteScroll }) {
-        // Trere're no more ports - disable infinite scroll.
+        // There're no more ports - disable infinite scroll.
         if (this.currentPage > 3) {
             event.infiniteScroll.enable(false);
             return;
