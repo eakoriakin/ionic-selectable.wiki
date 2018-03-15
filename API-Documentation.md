@@ -229,6 +229,14 @@ Determines whether to show Searchbar.
 ### Default value
 `false`
 
+### Example
+
+View:
+
+    <select-searchable
+        [canSearch]="true">
+    </select-searchable>
+
 ## canReset
 Determines whether to show Clear button which clears a value.
 
