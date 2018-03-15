@@ -181,7 +181,7 @@ Controller:
     searchPorts(event: { component: SelectSearchable, text: string }) {
         event.component.isSearching = true;
 
-        // Get ports from data base and stop searching.
+        // Get ports from a storage and stop searching.
         event.component.isSearching = false;
     }
 
@@ -398,6 +398,6 @@ Controller:
     searchPorts(event: { component: SelectSearchable, text: string }) {
         event.component.isSearching = true;
 
-        // Get ports from data base and stop searching.
+        // Get ports from a storage and stop searching.
         event.component.isSearching = false;
     }
