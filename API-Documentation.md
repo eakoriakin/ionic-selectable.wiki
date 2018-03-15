@@ -314,6 +314,20 @@ Fires when the value is changed by the user.
 **event** `{ component: SelectSearchable, value: any }`  
 An object containing a reference to the component and a selected value.
 
+### Example
+
+View:
+
+    <select-searchable
+        (onChange)="portChange($event)">
+    </select-searchable>
+
+Controller:
+
+    portChange(event: { component: SelectSearchable, value: any }) {
+        let port = event.value;
+    }
+
 ## onInfiniteScroll
 Fires when the user has scrolled to the end of the list.  
 `hasInfiniteScroll` has to be enabled.
