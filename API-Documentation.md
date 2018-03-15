@@ -246,6 +246,14 @@ Determines whether to show Clear button which clears a value.
 ### Default value
 `false`
 
+### Example
+
+View:
+
+    <select-searchable
+        [canReset]="true">
+    </select-searchable>
+
 ## multiple
 Determines whether multiple items can be selected.
 
@@ -255,6 +263,14 @@ Determines whether multiple items can be selected.
 ### Default value
 `false`
 
+### Example
+
+View:
+
+    <select-searchable
+        [multiple]="true">
+    </select-searchable>
+
 ### title
 A title.
 
@@ -263,6 +279,14 @@ A title.
 
 ### Default value
 `null`
+
+### Example
+
+View:
+
+    <select-searchable
+        title="Port">
+    </select-searchable>
 
 ## searchPlaceholder
 A placeholder for Searchbar.
