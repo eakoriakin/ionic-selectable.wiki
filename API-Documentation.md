@@ -73,7 +73,7 @@ Controller:
     getPorts(page: number = 1, size: number = 15): Observable<Port[]> {
         return new Observable<Port[]>(observer => {
             observer.next(this.portsDb(page, size));
-            observer.complete()
+            observer.complete();
         }).pipe(delay(2000));
     }
 
