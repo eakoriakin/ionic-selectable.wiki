@@ -384,3 +384,20 @@ Fires when the user is typing in Searchbar.
 ### Parameters
 **event** `{ component: SelectSearchable, text: String }`  
 An object containing a reference to the component and typed text.
+
+### Example
+
+View:
+
+    <select-searchable
+        (onSearch)="searchPorts($event)">
+    </select-searchable>
+
+Controller:
+
+    searchPorts(event: { component: SelectSearchable, text: string }) {
+        event.component.isSearching = true;
+
+        // Get ports from data base and stop searching.
+        event.component.isSearching = false;
+    }
