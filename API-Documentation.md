@@ -35,6 +35,48 @@ Determines whether infinite scroll is enabled.
 ### Default value
 `false`
 
+### Example
+
+View:
+
+    <select-searchable
+        [hasInfiniteScroll]="true"
+        (onInfiniteScroll)="getMorePorts($event)">
+    </select-searchable>
+
+Controller:
+    currentPage = 2;
+    ports: [
+        { id: 1, name: 'Tokai', country: 'Japan' },
+        { id: 2, name: 'Vladivostok', country: 'Russia' },
+        { id: 3, name: 'Navlakhi', country: 'India' },
+        { id: 4, name: 'Cayman Brac', country: 'Cayman Islands' },
+        // More ports here.
+        ...
+   ];
+
+    getPorts(page: number = 1, size: number = 15): Observable<Port[]> {
+        return new Observable<Port[]>(observer => {
+            // Paginate ports.
+            observer.next(this.ports.slice((page - 1) * size, ((page - 1) * size) + size));
+            observer.complete()
+        }).pipe(delay(2000));
+    }
+
+    getMorePorts(event: { component: SelectSearchable, infiniteScroll: InfiniteScroll }) {
+        // Trere're no more ports - disable infinite scroll.
+        if (this.currentPage > 3) {
+            event.infiniteScroll.enable(false);
+            return;
+        }
+
+        this.getPorts(this.currentPage).subscribe(ports => {
+            event.component.items = event.component.items.concat(ports);
+            event.infiniteScroll.complete();
+            this.currentPage++;
+        });
+    }
+
 ## items
 A list of items.
 
