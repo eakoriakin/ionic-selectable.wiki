@@ -28,10 +28,10 @@ SelectSearchable component is fully compatible with [Angular 2 Forms](https://an
 # hasInfiniteScroll
 Determines whether infinite scroll is enabled.
 
-## Type
+### Type
 `Boolean`
 
-## Default value
+### Default value
 `false`
 
 # items
