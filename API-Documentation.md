@@ -20,21 +20,21 @@
 
 # Usage
 
-### Usage with Angular Forms
+## Usage with Angular Forms
 SelectSearchable component is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
 
-## Fields
+# Fields
 
-## hasInfiniteScroll
+# hasInfiniteScroll
 Determines whether infinite scroll is enabled.
 
-### Type
+## Type
 `Boolean`
 
-### Default value
+## Default value
 `false`
 
-## items
+# items
 A list of items.
 
 ### Type
