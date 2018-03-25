@@ -11,6 +11,7 @@
   * [canSearch](#cansearch)
   * [canReset](#canreset)
   * [multiple](#multiple)
+  * [resetButtonText](#resetbuttontext)
   * [title](#title)
   * [searchPlaceholder](#searchplaceholder)
 * [Events](#events)
@@ -143,7 +144,7 @@ Controller:
     }
 
 ## noItemsFoundText
-A text to display when no items were found during search.
+Text to display when no items were found during search.
 
 ### Type
 `String`  
@@ -269,6 +270,23 @@ View:
 
     <select-searchable
         [multiple]="true">
+    </select-searchable>
+
+## resetButtonText
+Text for Reset button.
+
+### Type
+`String`  
+
+### Default value
+`Clear`
+
+### Example
+
+View:
+
+    <select-searchable
+        resetButtonText="Reset">
     </select-searchable>
 
 ### title
