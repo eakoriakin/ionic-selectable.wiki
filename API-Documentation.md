@@ -31,7 +31,7 @@ SelectSearchable component is fully compatible with [Angular 2 Forms](https://an
 Determines whether infinite scroll is enabled.
 
 ### Type
-`Boolean`
+`boolean`
 
 ### Default value
 `false`
@@ -147,7 +147,7 @@ Controller:
 Text to display when no items were found during search.
 
 ### Type
-`String`  
+`string`  
 
 ### Default value
 `No items found.`
@@ -164,7 +164,7 @@ View:
 Use it to show or hide loading spinner for asynchronous search.
 
 ### Type
-`Boolean`  
+`boolean`  
 
 ### Default value
 `false`
@@ -190,7 +190,7 @@ Controller:
 The name of item field which will be used as a unique identifier of the item. The name can be a property, e.g, `id`.  
 
 ### Type
-`String`  
+`string`  
 
 ### Default value
 `null`
@@ -208,7 +208,7 @@ The name of item field which will be displayed in the list.
 The field is relevant only when `items` is an array of objects.
 
 ### Type
-`String`  
+`string`  
 
 ### Default value
 `null`
@@ -225,7 +225,7 @@ View:
 Determines whether to show Searchbar.
 
 ### Type
-`Boolean`
+`boolean`
 
 ### Default value
 `false`
@@ -242,7 +242,7 @@ View:
 Determines whether to show Clear button which clears a value.
 
 ### Type
-`Boolean`
+`boolean`
 
 ### Default value
 `false`
@@ -259,7 +259,7 @@ View:
 Determines whether multiple items can be selected.
 
 ### Type
-`Boolean`
+`boolean`
 
 ### Default value
 `false`
@@ -276,7 +276,7 @@ View:
 Text for Reset button.
 
 ### Type
-`String`  
+`string`  
 
 ### Default value
 `Clear`
@@ -293,7 +293,7 @@ View:
 A title.
 
 ### Type
-`String`  
+`string`  
 
 ### Default value
 `null`
@@ -310,7 +310,7 @@ View:
 A placeholder for Searchbar.
 
 ### Type
-`String`  
+`string`  
 
 ### Default value
 `'Search'`
@@ -350,8 +350,8 @@ Controller:
 Fires when the user has scrolled to the end of the list.  
 `hasInfiniteScroll` has to be enabled.
 
-### Parameters
-**event** `{ component: SelectSearchable, infiniteScroll: InfiniteScroll }`  
+### Parameters.
+**event** `{ component: SelectSearchable, infiniteScroll: InfiniteScroll, text: string }`  
 An object containing a reference to the component and infinite scroll.
 
 ### Example
@@ -396,7 +396,7 @@ Controller:
         }).pipe(delay(2000));
     }
 
-    getMorePorts(event: { component: SelectSearchable, infiniteScroll: InfiniteScroll }) {
+    getMorePorts(event: { component: SelectSearchable, infiniteScroll: InfiniteScroll, text: string }) {
         // There're no more ports - disable infinite scroll.
         if (this.currentPage > 3) {
             event.infiniteScroll.enable(false);
@@ -414,7 +414,7 @@ Controller:
 Fires when the user is typing in Searchbar.
 
 ### Parameters
-**event** `{ component: SelectSearchable, text: String }`  
+**event** `{ component: SelectSearchable, infiniteScroll: InfiniteScroll, text: string }`  
 An object containing a reference to the component and typed text.
 
 ### Example
@@ -427,7 +427,7 @@ View:
 
 Controller:
 
-    searchPorts(event: { component: SelectSearchable, text: string }) {
+    searchPorts(event: { component: SelectSearchable, infiniteScroll: InfiniteScroll, text: string }) {
         event.component.isSearching = true;
 
         // Get ports from a storage and stop searching.
