@@ -4,13 +4,13 @@
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
   * [itemTemplate](#itemtemplate)
-  * [noItemsFoundText](#noitemsfoundtext)
   * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
   * [itemTextField](#itemtextfield)
   * [canSearch](#cansearch)
   * [canReset](#canreset)
   * [multiple](#multiple)
+  * [noItemsFoundText](#noitemsfoundtext)
   * [resetButtonText](#resetbuttontext)
   * [title](#title)
   * [searchPlaceholder](#searchplaceholder)
@@ -143,23 +143,6 @@ Controller:
         return `${port.name} (${port.country})`;
     }
 
-## noItemsFoundText
-Text to display when no items were found during search.
-
-### Type
-`string`  
-
-### Default value
-`No items found.`
-
-### Example
-
-View:
-
-    <select-searchable
-        [noItemsFoundText]="'No ports found.'">
-    </select-searchable>
-
 ## isSearching
 Use it to show or hide loading spinner for asynchronous search.
 
@@ -270,6 +253,23 @@ View:
 
     <select-searchable
         [multiple]="true">
+    </select-searchable>
+
+## noItemsFoundText
+Text to display when no items were found during search.
+
+### Type
+`string`  
+
+### Default value
+`No items found.`
+
+### Example
+
+View:
+
+    <select-searchable
+        [noItemsFoundText]="'No ports found.'">
     </select-searchable>
 
 ## resetButtonText
