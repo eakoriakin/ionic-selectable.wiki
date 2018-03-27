@@ -4,6 +4,7 @@
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
   * [itemTemplate](#itemtemplate)
+  * [isEnabled](#isenabled)
   * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
   * [itemTextField](#itemtextfield)
@@ -142,6 +143,23 @@ Controller:
     portItemTemplate(port: Port) {
         return `${port.name} (${port.country})`;
     }
+
+## isEnabled
+Determines whether the component is enabled.
+
+### Type
+`boolean`
+
+### Default value
+`true`
+
+### Example
+
+View:
+
+    <select-searchable
+        [isEnabled]="false">
+    </select-searchable>
 
 ## isSearching
 Use it to show or hide loading spinner for asynchronous search.
