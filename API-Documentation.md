@@ -357,7 +357,7 @@ When using Navigation Page with `NavController` Ionic treats this behavior like 
 View:
 
     <select-searchable
-        [useModal]="true">
+        [useModal]="false">
     </select-searchable>
 
 # Events
