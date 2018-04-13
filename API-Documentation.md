@@ -343,7 +343,7 @@ View:
     </select-searchable>
 
 ## useModal
-Determines whether to use [Ionic Modal](https://ionicframework.com/docs/components/#modals) for select page instead of [Navigation Page](https://ionicframework.com/docs/components/#navigation).
+Determines whether to use [Ionic Modal](https://ionicframework.com/docs/components/#modals) for select page instead of [Navigation Page](https://ionicframework.com/docs/components/#navigation).  
 When using Navigation Page with `NavController` Ionic treats this behavior like we change the View, and triggers `ionViewCanLeave` which might not always be desired.
 
 ### Type
