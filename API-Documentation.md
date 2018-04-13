@@ -13,8 +13,8 @@
   * [multiple](#multiple)
   * [noItemsFoundText](#noitemsfoundtext)
   * [resetButtonText](#resetbuttontext)
-  * [title](#title)
   * [searchPlaceholder](#searchplaceholder)
+  * [title](#title)
 * [Events](#events)
   * [onChange](#onchange)
   * [onInfiniteScroll](#oninfinitescroll)
@@ -307,23 +307,6 @@ View:
         resetButtonText="Reset">
     </select-searchable>
 
-### title
-A title.
-
-### Type
-`string`  
-
-### Default value
-`null`
-
-### Example
-
-View:
-
-    <select-searchable
-        title="Port">
-    </select-searchable>
-
 ## searchPlaceholder
 A placeholder for Searchbar.
 
@@ -339,6 +322,23 @@ View:
 
     <select-searchable
         searchPlaceholder="Enter port name">
+    </select-searchable>
+
+### title
+A title.
+
+### Type
+`string`  
+
+### Default value
+`null`
+
+### Example
+
+View:
+
+    <select-searchable
+        title="Port">
     </select-searchable>
 
 # Events
