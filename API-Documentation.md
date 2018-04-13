@@ -15,6 +15,7 @@
   * [resetButtonText](#resetbuttontext)
   * [searchPlaceholder](#searchplaceholder)
   * [title](#title)
+  * [useModal](#usemodal)
 * [Events](#events)
   * [onChange](#onchange)
   * [onInfiniteScroll](#oninfinitescroll)
@@ -339,6 +340,23 @@ View:
 
     <select-searchable
         title="Port">
+    </select-searchable>
+
+## useModal
+Determines whether to use [Ionic Modal](https://ionicframework.com/docs/components/#modals) for select page instead of [Navigation Page](https://ionicframework.com/docs/components/#navigation) that is used by default.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Example
+
+View:
+
+    <select-searchable
+        [useModal]="true">
     </select-searchable>
 
 # Events
