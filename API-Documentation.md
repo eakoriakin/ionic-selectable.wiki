@@ -1,6 +1,7 @@
 * [Usage](#usage)
   * [Usage with Angular Forms](#usage-with-angular-forms)
 * [Fields](#fields)
+  * [focusSearchbar](#focussearchbar)
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
   * [itemTemplate](#itemtemplate)
@@ -28,6 +29,23 @@
 SelectSearchable component is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
 
 # Fields
+
+## focusSearchbar
+Determines whether searchbar should receive focus when select page is opened.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Example
+
+View:
+
+    <select-searchable
+        [focusSearchbar]="true">
+    </select-searchable>
 
 ## hasInfiniteScroll
 Determines whether infinite scroll is enabled.
