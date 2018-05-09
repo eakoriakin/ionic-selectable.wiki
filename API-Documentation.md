@@ -141,7 +141,7 @@ Controller:
     }
 
 ## itemTemplate
-A function used to create a text for each item which will be displayed in the list.
+A function used to create a text/html for each item which will be displayed in the list.
 
 ### Type
 `Function`  
@@ -160,7 +160,7 @@ View:
 Controller:
 
     portItemTemplate(port: Port) {
-        return `${port.name} (${port.country})`;
+        return `<span class="port">${port.name} (${port.country})</span>`;
     }
 
 ## isEnabled
