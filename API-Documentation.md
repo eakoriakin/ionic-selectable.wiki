@@ -141,7 +141,7 @@ Controller:
     }
 
 ## itemTemplate
-A function used to create a text/html for each item which will be displayed in the list.
+A function used to create text/html for each item which will be displayed in the list.
 
 ### Type
 `Function`  
