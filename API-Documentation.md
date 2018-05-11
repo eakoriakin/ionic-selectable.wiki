@@ -144,10 +144,10 @@ Controller:
     }
 
 ## itemTemplate
-A function used to create text/html for each item which will be displayed in the list.
+A template to render items.
 
 ### Type
-`Function`  
+`TemplateRef`  
 
 ### Default value
 `null`
@@ -157,14 +157,11 @@ A function used to create text/html for each item which will be displayed in the
 View:
 
     <select-searchable
-        [itemTemplate]="portItemTemplate">
+        [itemTemplate]="portTemplate">
+        <ng-template #portTemplate let-port="item">
+            {{port.name}} ({{port.country}})
+        </ng-template>
     </select-searchable>
-
-Controller:
-
-    portItemTemplate(port: Port) {
-        return `<span class="port">${port.name} (${port.country})</span>`;
-    }
 
 ## isEnabled
 Determines whether the component is enabled.
