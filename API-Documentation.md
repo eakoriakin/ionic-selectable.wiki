@@ -157,8 +157,8 @@ A template to render items.
 View:
 
     <select-searchable
-        [itemTemplate]="portTemplate">
-        <ng-template #portTemplate let-port="item">
+        [itemTemplate]="portItemTemplate">
+        <ng-template #portItemTemplate let-port="item">
             {{port.name}} ({{port.country}})
         </ng-template>
     </select-searchable>
