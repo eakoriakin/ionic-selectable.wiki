@@ -18,6 +18,7 @@
   * [title](#title)
 * [Methods](#methods)
   * [close()](#close)
+  * [open()](#open)
 * [Events](#events)
   * [onChange](#onchange)
   * [onClose](#onclose)
@@ -370,6 +371,29 @@ Closes select page.
 ### Returns
 `Promise<any>`  
 Promise that resolves after select page has been closed.
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+Controller:
+
+    @ViewChild('portComponent') portComponent: SelectSearchable;
+
+    ngAfterViewInit() {
+        this.portComponent.close();
+    }
+
+## open()
+Opens select page.
+
+### Returns
+`Promise<any>`  
+Promise that resolves after select page has been opened.
 
 ### Example
 
