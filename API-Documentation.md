@@ -368,7 +368,7 @@ View:
 Closes select page.
 
 ### Returns
-`Promise<any>`
+`Promise<any>`  
 Promise that resolves after select page has been closed.
 
 ### Example
