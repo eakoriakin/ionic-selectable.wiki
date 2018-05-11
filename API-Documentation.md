@@ -208,7 +208,7 @@ Controller:
     }
 
 ## itemValueField
-The name of item field which will be used as a unique identifier of the item. The name can be a property, e.g, `id`.  
+Item property to use as a unique identifier, e.g, `id`.  
 
 ### Type
 `string`  
@@ -225,8 +225,8 @@ View:
     </select-searchable>
 
 ## itemTextField
-The name of item field which will be displayed in the list.  
-The field is relevant only when `items` is an array of objects.
+Item property to display.  
+Applies only to object items.
 
 ### Type
 `string`  
