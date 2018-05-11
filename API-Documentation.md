@@ -16,13 +16,14 @@
   * [resetButtonText](#resetbuttontext)
   * [searchPlaceholder](#searchplaceholder)
   * [title](#title)
+* [Methods](#methods)
+  * [close](#close)
 * [Events](#events)
   * [onChange](#onchange)
   * [onClose](#onclose)
   * [onInfiniteScroll](#oninfinitescroll)
   * [onOpen](#onopen)
   * [onSearch](#onsearch)
-
 
 # Usage
 
@@ -360,6 +361,9 @@ View:
     <select-searchable
         title="Port">
     </select-searchable>
+
+# Methods
+
 
 # Events
 
