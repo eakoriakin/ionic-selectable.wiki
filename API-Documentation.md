@@ -383,6 +383,20 @@ View:
         </ng-template>
     </select-searchable>
 
+### Example for multiple selection
+
+View:
+
+    <select-searchable
+        [multiple]="true"
+        [valueTemplate]="portsValueTemplate">
+        <ng-template #portsValueTemplate let-ports="items">
+            <div class="select-searchable-value-item" *ngFor="let port of ports">
+                {{port.name}} ({{port.country}})
+            </div>
+        </ng-template>
+    </select-searchable>
+
 # Methods
 
 ## close()
