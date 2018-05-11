@@ -17,7 +17,7 @@
   * [searchPlaceholder](#searchplaceholder)
   * [title](#title)
 * [Methods](#methods)
-  * [close](#close)
+  * [close()](#close)
 * [Events](#events)
   * [onChange](#onchange)
   * [onClose](#onclose)
