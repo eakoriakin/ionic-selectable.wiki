@@ -18,6 +18,7 @@
   * [title](#title)
 * [Events](#events)
   * [onChange](#onchange)
+  * [onClose](#onclose)
   * [onInfiniteScroll](#oninfinitescroll)
   * [onOpen](#onopen)
   * [onSearch](#onsearch)
@@ -381,6 +382,27 @@ Controller:
 
     portChange(event: { component: SelectSearchable, value: any }) {
         let port = event.value;
+    }
+
+## onClose
+Fires when the user closes select page.
+
+### Parameters
+**event** `{ component: SelectSearchable }`  
+An object containing a reference to the component.
+
+### Example
+
+View:
+
+    <select-searchable
+        (onClose)="onClose($event)">
+    </select-searchable>
+
+Controller:
+
+    onClose(event: { component: SelectSearchable }) {
+
     }
 
 ## onInfiniteScroll
