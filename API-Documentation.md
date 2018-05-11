@@ -16,10 +16,10 @@
   * [resetButtonText](#resetbuttontext)
   * [searchPlaceholder](#searchplaceholder)
   * [title](#title)
-  * [useModal](#usemodal)
 * [Events](#events)
   * [onChange](#onchange)
   * [onInfiniteScroll](#oninfinitescroll)
+  * [onOpen](#onopen)
   * [onSearch](#onsearch)
 
 
@@ -360,24 +360,6 @@ View:
         title="Port">
     </select-searchable>
 
-## useModal
-Determines whether to use [Ionic Modal](https://ionicframework.com/docs/components/#modals) for select page instead of [Navigation Page](https://ionicframework.com/docs/components/#navigation).  
-When using Navigation Page with `NavController` Ionic treats this behavior like we change the View, and triggers `ionViewCanLeave` which might not always be desired.
-
-### Type
-`boolean`
-
-### Default value
-`true`
-
-### Example
-
-View:
-
-    <select-searchable
-        [useModal]="false">
-    </select-searchable>
-
 # Events
 
 ## onChange
@@ -463,6 +445,27 @@ Controller:
             event.infiniteScroll.complete();
             this.currentPage++;
         });
+    }
+
+## onOpen
+Fires when the user opens select page.
+
+### Parameters
+**event** `{ component: SelectSearchable }`  
+An object containing a reference to the component.
+
+### Example
+
+View:
+
+    <select-searchable
+        (onOpen)="onOpen($event)">
+    </select-searchable>
+
+Controller:
+
+    onOpen(event: { component: SelectSearchable }) {
+
     }
 
 ## onSearch
