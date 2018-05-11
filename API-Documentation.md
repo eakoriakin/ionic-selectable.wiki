@@ -16,6 +16,7 @@
   * [resetButtonText](#resetbuttontext)
   * [searchPlaceholder](#searchplaceholder)
   * [title](#title)
+  * [valueTemplate](#valuetemplate)
 * [Methods](#methods)
   * [close()](#close)
   * [open()](#open)
@@ -358,6 +359,28 @@ View:
 
     <select-searchable
         title="Port">
+    </select-searchable>
+
+## valueTemplate
+A template to render value.
+
+### Type
+`TemplateRef`  
+
+### Default value
+`null`
+
+### Example for single selection
+
+View:
+
+    <select-searchable
+        [valueTemplate]="portValueTemplate">
+        <ng-template #portValueTemplate let-port="item">
+            <span *ngIf="port">
+                {{port.name}} ({{port.country}})
+            </span>
+        </ng-template>
     </select-searchable>
 
 # Methods
