@@ -364,6 +364,28 @@ View:
 
 # Methods
 
+## close()
+Closes select page.
+
+### Returns
+`Promise<any>`
+Promise that resolves after select page has been closed.
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+Controller:
+
+    @ViewChild('portComponent') portComponent: SelectSearchable;
+
+    ngAfterViewInit() {
+        this.portComponent.open();
+    }
 
 # Events
 
