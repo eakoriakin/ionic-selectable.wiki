@@ -433,7 +433,7 @@ Controller:
 # Events
 
 ## onChange
-Fires when the value is changed by the user.
+Fires when the user has selected item/s.
 
 ### Parameters
 **event** `{ component: SelectSearchableComponent, value: any }`  
@@ -454,7 +454,7 @@ Controller:
     }
 
 ## onClose
-Fires when the user closes select page.
+Fires when the user has closed select page.
 
 ### Parameters
 **event** `{ component: SelectSearchableComponent }`  
@@ -539,7 +539,7 @@ Controller:
     }
 
 ## onOpen
-Fires when the user opens select page.
+Fires when the user has opened select page.
 
 ### Parameters
 **event** `{ component: SelectSearchableComponent }`  
