@@ -24,8 +24,9 @@
   * [onOpen](#onopen)
   * [onSearch](#onsearch)
 * [Templates](#templates)
-  * [Item template](#item-template)
   * [Label template](#label-template)
+  * [Title template](#title-template)
+  * [Item template](#item-template)
   * [Value template](#value-template)
 
 # Usage
@@ -537,6 +538,20 @@ View:
 
     <select-searchable>
         <ng-template selectSearchableLabelTemplate>
+            Port <span style="color: red">(required)</span>
+        </ng-template>
+    </select-searchable>
+
+## Title template
+A template to render title on select page.  
+If title template is not set, label template is used by default.
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableTitleTemplate>
             Port <span style="color: red">(required)</span>
         </ng-template>
     </select-searchable>
