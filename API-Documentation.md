@@ -33,7 +33,7 @@
 # Usage
 
 ## Usage with Angular Forms
-SelectSearchable component is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
+SelectSearchable is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
 
 # Fields
 
@@ -105,7 +105,7 @@ Controller:
         }).pipe(delay(2000));
     }
 
-    getMorePorts(event: { component: SelectSearchable, infiniteScroll: InfiniteScroll }) {
+    getMorePorts(event: { component: SelectSearchableComponent, infiniteScroll: InfiniteScroll }) {
         // There're no more ports - disable infinite scroll.
         if (this.currentPage > 3) {
             event.infiniteScroll.enable(false);
@@ -183,7 +183,7 @@ View:
 
 Controller:
 
-    searchPorts(event: { component: SelectSearchable, text: string }) {
+    searchPorts(event: { component: SelectSearchableComponent, text: string }) {
         event.component.isSearching = true;
 
         // Get ports from a storage and stop searching.
@@ -346,7 +346,7 @@ View:
 
 Controller:
 
-    @ViewChild('portComponent') portComponent: SelectSearchable;
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
     ngAfterViewInit() {
         this.portComponent.close();
@@ -369,7 +369,7 @@ View:
 
 Controller:
 
-    @ViewChild('portComponent') portComponent: SelectSearchable;
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
     ngAfterViewInit() {
         this.portComponent.open();
@@ -388,7 +388,7 @@ View:
 
 Controller:
 
-    @ViewChild('portComponent') portComponent: SelectSearchable;
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
     ngAfterViewInit() {
         this.portComponent.reset();
@@ -400,7 +400,7 @@ Controller:
 Fires when the value is changed by the user.
 
 ### Parameters
-**event** `{ component: SelectSearchable, value: any }`  
+**event** `{ component: SelectSearchableComponent, value: any }`  
 An object containing a reference to the component and a selected value.
 
 ### Example
@@ -413,7 +413,7 @@ View:
 
 Controller:
 
-    portChange(event: { component: SelectSearchable, value: any }) {
+    portChange(event: { component: SelectSearchableComponent, value: any }) {
         let port = event.value;
     }
 
@@ -421,7 +421,7 @@ Controller:
 Fires when the user closes select page.
 
 ### Parameters
-**event** `{ component: SelectSearchable }`  
+**event** `{ component: SelectSearchableComponent }`  
 An object containing a reference to the component.
 
 ### Example
@@ -434,7 +434,7 @@ View:
 
 Controller:
 
-    onClose(event: { component: SelectSearchable }) {
+    onClose(event: { component: SelectSearchableComponent }) {
 
     }
 
@@ -443,7 +443,7 @@ Fires when the user has scrolled to the end of the list.
 `hasInfiniteScroll` has to be enabled.
 
 ### Parameters.
-**event** `{ component: SelectSearchable, infiniteScroll: InfiniteScroll, text: string }`  
+**event** `{ component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }`  
 An object containing a reference to the component and infinite scroll.
 
 ### Example
@@ -488,7 +488,7 @@ Controller:
         }).pipe(delay(2000));
     }
 
-    getMorePorts(event: { component: SelectSearchable, infiniteScroll: InfiniteScroll, text: string }) {
+    getMorePorts(event: { component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }) {
         // There're no more ports - disable infinite scroll.
         if (this.currentPage > 3) {
             event.infiniteScroll.enable(false);
@@ -506,7 +506,7 @@ Controller:
 Fires when the user opens select page.
 
 ### Parameters
-**event** `{ component: SelectSearchable }`  
+**event** `{ component: SelectSearchableComponent }`  
 An object containing a reference to the component.
 
 ### Example
@@ -519,7 +519,7 @@ View:
 
 Controller:
 
-    onOpen(event: { component: SelectSearchable }) {
+    onOpen(event: { component: SelectSearchableComponent }) {
 
     }
 
@@ -527,7 +527,7 @@ Controller:
 Fires when the user is typing in Searchbar.
 
 ### Parameters
-**event** `{ component: SelectSearchable, infiniteScroll: InfiniteScroll, text: string }`  
+**event** `{ component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }`  
 An object containing a reference to the component and typed text.
 
 ### Example
@@ -540,7 +540,7 @@ View:
 
 Controller:
 
-    searchPorts(event: { component: SelectSearchable, infiniteScroll: InfiniteScroll, text: string }) {
+    searchPorts(event: { component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }) {
         event.component.isSearching = true;
 
         // Get ports from a storage and stop searching.
