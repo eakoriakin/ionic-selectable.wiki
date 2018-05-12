@@ -4,7 +4,6 @@
   * [focusSearchbar](#focussearchbar)
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
-  * [itemTemplate](#itemtemplate)
   * [isEnabled](#isenabled)
   * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
@@ -16,7 +15,6 @@
   * [resetButtonText](#resetbuttontext)
   * [searchPlaceholder](#searchplaceholder)
   * [title](#title)
-  * [valueTemplate](#valuetemplate)
 * [Methods](#methods)
   * [close()](#close)
   * [open()](#open)
@@ -26,6 +24,9 @@
   * [onInfiniteScroll](#oninfinitescroll)
   * [onOpen](#onopen)
   * [onSearch](#onsearch)
+* [Templates](#templates)
+  * [Item template](#item-template)
+  * [Value template](#value-template)
 
 # Usage
 
@@ -143,26 +144,6 @@ Controller:
             { id: 2, name: 'Vladivostok', country: 'Russia' }
         ];
     }
-
-## itemTemplate
-A template to render items.
-
-### Type
-`TemplateRef`  
-
-### Default value
-`null`
-
-### Example
-
-View:
-
-    <select-searchable
-        [itemTemplate]="portItemTemplate">
-        <ng-template #portItemTemplate let-port="item">
-            {{port.name}} ({{port.country}})
-        </ng-template>
-    </select-searchable>
 
 ## isEnabled
 Determines whether the component is enabled.
@@ -359,42 +340,6 @@ View:
 
     <select-searchable
         title="Port">
-    </select-searchable>
-
-## valueTemplate
-A template to render value.
-
-### Type
-`TemplateRef`  
-
-### Default value
-`null`
-
-### Example for single selection
-
-View:
-
-    <select-searchable
-        [valueTemplate]="portValueTemplate">
-        <ng-template #portValueTemplate let-port="item">
-            <span *ngIf="port">
-                {{port.name}} ({{port.country}})
-            </span>
-        </ng-template>
-    </select-searchable>
-
-### Example for multiple selection
-
-View:
-
-    <select-searchable
-        [multiple]="true"
-        [valueTemplate]="portsValueTemplate">
-        <ng-template #portsValueTemplate let-ports="items">
-            <div class="select-searchable-value-item" *ngFor="let port of ports">
-                {{port.name}} ({{port.country}})
-            </div>
-        </ng-template>
     </select-searchable>
 
 # Methods
@@ -597,3 +542,44 @@ Controller:
         // Get ports from a storage and stop searching.
         event.component.isSearching = false;
     }
+
+# Templates
+
+## Item template
+A template to render items.
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableItemTemplate let-port="item">
+            {{port.name}} ({{port.country}})
+        </ng-template>
+    </select-searchable>
+
+## Value template
+A template to render value.
+
+### Example for single selection
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableValueTemplate let-port="value">
+            {{port.name}} ({{port.country}})
+        </ng-template>
+    </select-searchable>
+
+### Example for multiple selection
+
+View:
+
+    <select-searchable
+        [multiple]="true">
+        <ng-template selectSearchableValueTemplate let-ports="value">
+            <div class="select-searchable-value-item" *ngFor="let port of ports">
+                {{port.name}} ({{port.country}})
+            </div>
+        </ng-template>
+    </select-searchable>
