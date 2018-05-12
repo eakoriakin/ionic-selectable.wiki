@@ -52,7 +52,7 @@ Text for Close button.
 View:
 
     <select-searchable
-        closeButtonText="Reset">
+        closeButtonText="Close">
     </select-searchable>
 
 ## focusSearchbar
