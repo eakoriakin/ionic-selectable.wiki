@@ -3,6 +3,7 @@
 * [Fields](#fields)
   * [closeButtonText](#closebuttontext)
   * [focusSearchbar](#focussearchbar)
+  * [headerColor](#headercolor)
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
   * [isEnabled](#isenabled)
@@ -70,6 +71,23 @@ View:
 
     <select-searchable
         [focusSearchbar]="true">
+    </select-searchable>
+
+## headerColor
+Header color on select page. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
+
+### Type
+`string`  
+
+### Default value
+`null`
+
+### Example
+
+View:
+
+    <select-searchable
+        headerColor="primary">
     </select-searchable>
 
 ## hasInfiniteScroll
