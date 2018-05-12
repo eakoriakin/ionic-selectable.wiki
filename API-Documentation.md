@@ -1,6 +1,7 @@
 * [Usage](#usage)
   * [Usage with Angular Forms](#usage-with-angular-forms)
 * [Fields](#fields)
+  * [closeButtonText](#closebuttontext)
   * [focusSearchbar](#focussearchbar)
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
@@ -36,6 +37,23 @@
 SelectSearchable is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
 
 # Fields
+
+## closeButtonText
+Text for Close button.
+
+### Type
+`string`  
+
+### Default value
+`Cancel`
+
+### Example
+
+View:
+
+    <select-searchable
+        closeButtonText="Reset">
+    </select-searchable>
 
 ## focusSearchbar
 Determines whether searchbar should receive focus when select page is opened.
