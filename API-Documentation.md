@@ -17,6 +17,7 @@
 * [Methods](#methods)
   * [close()](#close)
   * [open()](#open)
+  * [reset()](#reset)
 * [Events](#events)
   * [onChange](#onchange)
   * [onClose](#onclose)
@@ -372,6 +373,25 @@ Controller:
 
     ngAfterViewInit() {
         this.portComponent.open();
+    }
+
+## reset()
+Resets value.
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+Controller:
+
+    @ViewChild('portComponent') portComponent: SelectSearchable;
+
+    ngAfterViewInit() {
+        this.portComponent.reset();
     }
 
 # Events
