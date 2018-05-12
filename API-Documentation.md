@@ -14,7 +14,6 @@
   * [noItemsFoundText](#noitemsfoundtext)
   * [resetButtonText](#resetbuttontext)
   * [searchPlaceholder](#searchplaceholder)
-  * [title](#title)
 * [Methods](#methods)
   * [close()](#close)
   * [open()](#open)
@@ -26,6 +25,7 @@
   * [onSearch](#onsearch)
 * [Templates](#templates)
   * [Item template](#item-template)
+  * [Label template](#label-template)
   * [Value template](#value-template)
 
 # Usage
@@ -325,23 +325,6 @@ View:
         searchPlaceholder="Enter port name">
     </select-searchable>
 
-### title
-A title.
-
-### Type
-`string`  
-
-### Default value
-`null`
-
-### Example
-
-View:
-
-    <select-searchable
-        title="Port">
-    </select-searchable>
-
 # Methods
 
 ## close()
@@ -544,6 +527,19 @@ Controller:
     }
 
 # Templates
+
+## Label template
+A template to render label.
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableLabelTemplate>
+            Port <span style="color: red">(required)</span>
+        </ng-template>
+    </select-searchable>
 
 ## Item template
 A template to render items.
