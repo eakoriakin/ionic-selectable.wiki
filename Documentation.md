@@ -60,6 +60,9 @@ Text for Close button.
 ### Default value
 `Cancel`
 
+### Demo
+  * [ionic-select-searchable-close-button-text](https://stackblitz.com/edit/ionic-select-searchable-close-button-text?file=pages%2Fhome%2Fhome.html)
+
 ### Example
 
 View:
