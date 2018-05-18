@@ -222,6 +222,9 @@ Determines whether the component is enabled.
 ### Default value
 `true`
 
+### Demo
+  * [ionic-select-searchable-is-enabled](https://stackblitz.com/edit/ionic-select-searchable-is-enabled?file=pages/home/home.html)
+
 ### Example
 
 View:
