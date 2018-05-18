@@ -8,7 +8,8 @@
   * [Title template](#title-template)
   * [Item template](#item-template)
   * [Value template](#value-template)
-  * [Multiple value template](#multiple-value-template)
+  * [Multiple values template](#multiple-values-template)
+  * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
 * [Fields](#fields)
   * [closeButtonText](#closebuttontext)
   * [focusSearchbar](#focussearchbar)
@@ -128,11 +129,11 @@ View:
         </ng-template>
     </select-searchable>
 
-## Multiple value template
-A template to render multiple value.
+## Multiple values template
+A template to render multiple values.
 
 ### Demo
-  * [ionic-select-searchable-multiple-value-template](https://stackblitz.com/edit/ionic-select-searchable-multiple-value-template?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-multiple-values-template](https://stackblitz.com/edit/ionic-select-searchable-multiple-values-template?file=pages%2Fhome%2Fhome.html)
 
 ### Example
 
@@ -146,6 +147,30 @@ View:
             </div>
         </ng-template>
     </select-searchable>
+
+## Displaying multiple values in single line with ellipsis
+
+### Demo
+  * [ionic-select-searchable-multiple-values-ellipsis-template](https://stackblitz.com/edit/ionic-select-searchable-multiple-values-ellipsis-template?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        [multiple]="true">
+        <ng-template selectSearchableValueTemplate let-ports="value">
+            <div class="select-searchable-value-item">
+                {{formatPorts(ports)}}
+            </div>
+        </ng-template>
+    </select-searchable>
+
+TypeScript:
+
+    formatPorts(ports: Port[]) {
+        return ports.map(port => port.name).join(', ');
+    }
 
 # Fields
 
@@ -223,7 +248,7 @@ View:
         (onInfiniteScroll)="getMorePorts($event)">
     </select-searchable>
 
-Controller:
+TypeScript:
 
     currentPage = 1;
     ports: Port[] = [];
@@ -286,7 +311,7 @@ View:
         [items]="ports">
     </select-searchable>
 
-Controller:
+TypeScript:
 
     ports: Port[] = [];
 
@@ -334,7 +359,7 @@ View:
         (onSearch)="searchPorts($event)">
     </select-searchable>
 
-Controller:
+TypeScript:
 
     searchPorts(event: { component: SelectSearchableComponent, text: string }) {
         event.component.isSearching = true;
@@ -503,7 +528,7 @@ View:
         #portComponent>
     </select-searchable>
 
-Controller:
+TypeScript:
 
     @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
@@ -526,7 +551,7 @@ View:
         #portComponent>
     </select-searchable>
 
-Controller:
+TypeScript:
 
     @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
@@ -545,7 +570,7 @@ View:
         #portComponent>
     </select-searchable>
 
-Controller:
+TypeScript:
 
     @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
@@ -570,7 +595,7 @@ View:
         (onChange)="portChange($event)">
     </select-searchable>
 
-Controller:
+TypeScript:
 
     portChange(event: { component: SelectSearchableComponent, value: any }) {
         let port = event.value;
@@ -591,7 +616,7 @@ View:
         (onClose)="onClose($event)">
     </select-searchable>
 
-Controller:
+TypeScript:
 
     onClose(event: { component: SelectSearchableComponent }) {
 
@@ -615,7 +640,7 @@ View:
         (onInfiniteScroll)="getMorePorts($event)">
     </select-searchable>
 
-Controller:
+TypeScript:
 
     currentPage = 1;
     ports: Port[] = [];
@@ -676,7 +701,7 @@ View:
         (onOpen)="onOpen($event)">
     </select-searchable>
 
-Controller:
+TypeScript:
 
     onOpen(event: { component: SelectSearchableComponent }) {
 
@@ -697,7 +722,7 @@ View:
         (onSearch)="searchPorts($event)">
     </select-searchable>
 
-Controller:
+TypeScript:
 
     searchPorts(event: { component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }) {
         event.component.isSearching = true;
