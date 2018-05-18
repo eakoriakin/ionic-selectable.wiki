@@ -1,5 +1,6 @@
 * [Usage](#usage)
-  * [Usage with Angular Forms](#usage-with-angular-forms)
+  * [With Angular Forms](#with-angular-forms)
+  * [Inside Modals](#inside-modals)
 * [Fields](#fields)
   * [closeButtonText](#closebuttontext)
   * [focusSearchbar](#focussearchbar)
@@ -34,8 +35,14 @@
 
 # Usage
 
-## Usage with Angular Forms
+## With Angular Forms
 SelectSearchable is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
+
+## Inside Modals
+SelectSearchable can be used on [Modal](https://ionicframework.com/docs/components/#modals) pages.
+
+### Demo
+[ionic-select-searchable-inside-modal](https://stackblitz.com/edit/ionic-select-searchable-inside-modal?file=pages%2Fhome%2Fhome.html)
 
 # Fields
 
