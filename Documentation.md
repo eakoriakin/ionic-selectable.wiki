@@ -1,5 +1,5 @@
 * [Usage](#usage)
-  * [Basic]()
+  * [Basic](#basic)
   * [With objects and primitive types](#with-objects-and-primitive-types)
   * [With Angular Forms](#with-angular-forms)
   * [Inside Modals](#inside-modals)
