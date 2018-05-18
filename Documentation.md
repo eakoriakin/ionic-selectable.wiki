@@ -1,4 +1,5 @@
 * [Usage](#usage)
+  * [Basic]()
   * [With objects and primitive types](#with-objects-and-primitive-types)
   * [With Angular Forms](#with-angular-forms)
   * [Inside Modals](#inside-modals)
@@ -38,6 +39,12 @@
   * [onSearch](#onsearch)
 
 # Usage
+
+## Basic
+Basic usage.
+
+### Demo
+  * [ionic-select-searchable-basic](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages%2Fhome%2Fhome.html)
 
 ## With objects and primitive types
 SelectSearchable can work with both an array of objects and an array of primitive types, such as strings or numbers.
