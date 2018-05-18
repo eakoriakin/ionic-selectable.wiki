@@ -3,6 +3,12 @@
   * [With Angular Forms](#with-angular-forms)
   * [Inside Modals](#inside-modals)
   * [Setting initial value](#setting-initial-value)
+* [Templates](#templates)
+  * [Label template](#label-template)
+  * [Title template](#title-template)
+  * [Item template](#item-template)
+  * [Value template](#value-template)
+  * [Multiple value template](#multiple-value-template)
 * [Fields](#fields)
   * [closeButtonText](#closebuttontext)
   * [focusSearchbar](#focussearchbar)
@@ -29,12 +35,6 @@
   * [onInfiniteScroll](#oninfinitescroll)
   * [onOpen](#onopen)
   * [onSearch](#onsearch)
-* [Templates](#templates)
-  * [Label template](#label-template)
-  * [Title template](#title-template)
-  * [Item template](#item-template)
-  * [Value template](#value-template)
-  * [Multiple value template](#multiple-value-template)
 
 # Usage
 
@@ -63,6 +63,89 @@ Use `ngModal` to set an initial value.
 
 ### Demo
   * [ionic-select-searchable-initial-value](https://stackblitz.com/edit/ionic-select-searchable-initial-value?file=pages%2Fhome%2Fhome.html)
+
+# Templates
+
+## Label template
+A template to render label.
+
+### Demo
+  * [ionic-select-searchable-label-template](https://stackblitz.com/edit/ionic-select-searchable-label-template?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableLabelTemplate>
+            Port <span style="color: gray;">(Dry)</span>
+        </ng-template>
+    </select-searchable>
+
+## Title template
+A template to render title on select page.  
+**Note**: If title template is not set, label template is used by default.
+
+### Demo
+  * [ionic-select-searchable-title-template](https://stackblitz.com/edit/ionic-select-searchable-title-template?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableTitleTemplate>
+            Port <span style="color: gray;">(Dry)</span>
+        </ng-template>
+    </select-searchable>
+
+## Item template
+A template to render items.
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableItemTemplate let-port="item">
+            {{port.name}} ({{port.country}})
+        </ng-template>
+    </select-searchable>
+
+## Value template
+A template to render value.
+
+### Demo
+  * [ionic-select-searchable-value-template](https://stackblitz.com/edit/ionic-select-searchable-value-template?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableValueTemplate let-port="value">
+            {{port.name}} ({{port.country}})
+        </ng-template>
+    </select-searchable>
+
+## Multiple value template
+A template to render multiple value.
+
+### Demo
+  * [ionic-select-searchable-multiple-value-template](https://stackblitz.com/edit/ionic-select-searchable-multiple-value-template?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        [multiple]="true">
+        <ng-template selectSearchableValueTemplate let-ports="value">
+            <div class="select-searchable-value-item" *ngFor="let port of ports">
+                {{port.name}} ({{port.country}})
+            </div>
+        </ng-template>
+    </select-searchable>
 
 # Fields
 
@@ -622,86 +705,3 @@ Controller:
         // Get ports from a storage and stop searching.
         event.component.isSearching = false;
     }
-
-# Templates
-
-## Label template
-A template to render label.
-
-### Demo
-  * [ionic-select-searchable-label-template](https://stackblitz.com/edit/ionic-select-searchable-label-template?file=pages%2Fhome%2Fhome.html)
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchableLabelTemplate>
-            Port <span style="color: gray;">(Dry)</span>
-        </ng-template>
-    </select-searchable>
-
-## Title template
-A template to render title on select page.  
-**Note**: If title template is not set, label template is used by default.
-
-### Demo
-  * [ionic-select-searchable-title-template](https://stackblitz.com/edit/ionic-select-searchable-title-template?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchableTitleTemplate>
-            Port <span style="color: gray;">(Dry)</span>
-        </ng-template>
-    </select-searchable>
-
-## Item template
-A template to render items.
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchableItemTemplate let-port="item">
-            {{port.name}} ({{port.country}})
-        </ng-template>
-    </select-searchable>
-
-## Value template
-A template to render value.
-
-### Demo
-  * [ionic-select-searchable-value-template](https://stackblitz.com/edit/ionic-select-searchable-value-template?file=pages%2Fhome%2Fhome.html)
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchableValueTemplate let-port="value">
-            {{port.name}} ({{port.country}})
-        </ng-template>
-    </select-searchable>
-
-## Multiple value template
-A template to render multiple value.
-
-### Demo
-  * [ionic-select-searchable-multiple-value-template](https://stackblitz.com/edit/ionic-select-searchable-multiple-value-template?file=pages%2Fhome%2Fhome.html)
-
-### Example
-
-View:
-
-    <select-searchable
-        [multiple]="true">
-        <ng-template selectSearchableValueTemplate let-ports="value">
-            <div class="select-searchable-value-item" *ngFor="let port of ports">
-                {{port.name}} ({{port.country}})
-            </div>
-        </ng-template>
-    </select-searchable>
