@@ -67,7 +67,7 @@ Use `ngModal` to set an initial value.
 
 ## closeButtonText
 Text for Close button.  
-**Note:** The field is only applicable to **iOS** platform, on **Android** only Cross icon is displayed.
+**Note**: The field is only applicable to **iOS** platform, on **Android** only Cross icon is displayed.
 
 ### Type
 `string`  
@@ -642,7 +642,10 @@ View:
 
 ## Title template
 A template to render title on select page.  
-If title template is not set, label template is used by default.
+**Note**: If title template is not set, label template is used by default.
+
+### Demo
+  * [ionic-select-searchable-title-template](https://stackblitz.com/edit/ionic-select-searchable-title-template?file=pages/home/home.html)
 
 ### Example
 
@@ -650,7 +653,7 @@ View:
 
     <select-searchable>
         <ng-template selectSearchableTitleTemplate>
-            Port <span style="color: red">(required)</span>
+            Port <span style="color: gray;">(Dry)</span>
         </ng-template>
     </select-searchable>
 
