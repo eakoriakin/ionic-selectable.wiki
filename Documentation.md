@@ -44,33 +44,33 @@
 Basic usage.
 
 ### Demo
-  * [ionic-select-searchable-basic](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-basic](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
 
 ## With objects and primitive types
 SelectSearchable can work with both an array of objects and an array of primitive types, such as strings or numbers.
 
 ### Demo
-  * [ionic-select-searchable-objects](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages%2Fhome%2Fhome.html)
-  * [ionic-select-searchable-primitive-types](https://stackblitz.com/edit/ionic-select-searchable-primitive-types?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-objects](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
+  * [ionic-select-searchable-primitive-types](https://stackblitz.com/edit/ionic-select-searchable-primitive-types?file=pages/home/home.html)
 
 ## With Angular Forms
 SelectSearchable is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
 
 ### Demo
-  * [ionic-select-searchable-ng-modal](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages%2Fhome%2Fhome.html)
-  * [ionic-select-searchable-form-control](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-ng-modal](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
+  * [ionic-select-searchable-form-control](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages/home/home.html)
 
 ## Inside Modals
 SelectSearchable can be used on [Modal](https://ionicframework.com/docs/components/#modals) pages.
 
 ### Demo
-  * [ionic-select-searchable-inside-modal](https://stackblitz.com/edit/ionic-select-searchable-inside-modal?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-inside-modal](https://stackblitz.com/edit/ionic-select-searchable-inside-modal?file=pages/home/home.html)
 
 ## Setting initial value
 Use `ngModal` to set an initial value.
 
 ### Demo
-  * [ionic-select-searchable-initial-value](https://stackblitz.com/edit/ionic-select-searchable-initial-value?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-initial-value](https://stackblitz.com/edit/ionic-select-searchable-initial-value?file=pages/home/home.html)
 
 # Templates
 
@@ -78,7 +78,7 @@ Use `ngModal` to set an initial value.
 A template to render label.
 
 ### Demo
-  * [ionic-select-searchable-label-template](https://stackblitz.com/edit/ionic-select-searchable-label-template?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-label-template](https://stackblitz.com/edit/ionic-select-searchable-label-template?file=pages/home/home.html)
 
 ### Example
 
@@ -127,7 +127,7 @@ View:
 A template to render value.
 
 ### Demo
-  * [ionic-select-searchable-value-template](https://stackblitz.com/edit/ionic-select-searchable-value-template?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-value-template](https://stackblitz.com/edit/ionic-select-searchable-value-template?file=pages/home/home.html)
 
 ### Example
 
@@ -143,7 +143,7 @@ View:
 A template to render multiple values.
 
 ### Demo
-  * [ionic-select-searchable-multiple-values-template](https://stackblitz.com/edit/ionic-select-searchable-multiple-values-template?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-multiple-values-template](https://stackblitz.com/edit/ionic-select-searchable-multiple-values-template?file=pages/home/home.html)
 
 ### Example
 
@@ -195,7 +195,7 @@ Text for Close button.
 `Cancel`
 
 ### Demo
-  * [ionic-select-searchable-close-button-text](https://stackblitz.com/edit/ionic-select-searchable-close-button-text?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-close-button-text](https://stackblitz.com/edit/ionic-select-searchable-close-button-text?file=pages/home/home.html)
 
 ### Example
 
@@ -440,7 +440,7 @@ Determines whether to show Clear button which clears a value.
 `false`
 
 ### Demo
-  * [ionic-select-searchable-can-reset](https://stackblitz.com/edit/ionic-select-searchable-can-reset?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-can-reset](https://stackblitz.com/edit/ionic-select-searchable-can-reset?file=pages/home/home.html)
 
 ### Example
 
@@ -460,7 +460,7 @@ Determines whether multiple items can be selected.
 `false`
 
 ### Demo
-  * [ionic-select-searchable-multiple](https://stackblitz.com/edit/ionic-select-searchable-multiple?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-multiple](https://stackblitz.com/edit/ionic-select-searchable-multiple?file=pages/home/home.html)
 
 ### Example
 
