@@ -1,4 +1,5 @@
 * [Usage](#usage)
+  * [With objects and primitive types](#with-objects-and-primitive-types)
   * [With Angular Forms](#with-angular-forms)
   * [Inside Modals](#inside-modals)
 * [Fields](#fields)
@@ -34,6 +35,13 @@
   * [Value template](#value-template)
 
 # Usage
+
+## With objects and primitive types
+SelectSearchable can work with both an array of objects and an array of primitive types, such as strings or numbers.
+
+### Demo
+  * [ionic-select-searchable-objects](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-primitive-types](https://stackblitz.com/edit/ionic-select-searchable-primitive-types?file=pages%2Fhome%2Fhome.html)
 
 ## With Angular Forms
 SelectSearchable is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
