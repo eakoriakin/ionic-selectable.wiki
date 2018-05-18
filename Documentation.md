@@ -627,13 +627,16 @@ Controller:
 ## Label template
 A template to render label.
 
+### Demo
+  * [ionic-select-searchable-label-template](https://stackblitz.com/edit/ionic-select-searchable-label-template?file=pages%2Fhome%2Fhome.html)
+
 ### Example
 
 View:
 
     <select-searchable>
         <ng-template selectSearchableLabelTemplate>
-            Port <span style="color: red">(required)</span>
+            Port <span style="color: gray;">(Dry)</span>
         </ng-template>
     </select-searchable>
 
