@@ -51,7 +51,8 @@ SelectSearchable can be used on [Modal](https://ionicframework.com/docs/componen
 # Fields
 
 ## closeButtonText
-Text for Close button.
+Text for Close button.  
+**Note:** The field is only applicable to **iOS** platform, on **Android** only Cross icon is displayed.
 
 ### Type
 `string`  
