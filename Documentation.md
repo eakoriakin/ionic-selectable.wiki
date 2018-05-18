@@ -290,7 +290,10 @@ TypeScript:
         }).pipe(delay(2000));
     }
 
-    getMorePorts(event: { component: SelectSearchableComponent, infiniteScroll: InfiniteScroll }) {
+    getMorePorts(event: {
+        component: SelectSearchableComponent,
+        infiniteScroll: InfiniteScroll
+    }) {
         // There're no more ports - disable infinite scroll.
         if (this.currentPage > 3) {
             event.infiniteScroll.enable(false);
@@ -371,7 +374,10 @@ View:
 
 TypeScript:
 
-    searchPorts(event: { component: SelectSearchableComponent, text: string }) {
+    searchPorts(event: {
+        component: SelectSearchableComponent,
+        text: string
+    }) {
         event.component.isSearching = true;
 
         // Get ports from a storage and stop searching.
@@ -607,7 +613,10 @@ View:
 
 TypeScript:
 
-    portChange(event: { component: SelectSearchableComponent, value: any }) {
+    portChange(event: {
+        component: SelectSearchableComponent,
+        value: any
+    }) {
         let port = event.value;
     }
 
@@ -682,7 +691,11 @@ TypeScript:
         }).pipe(delay(2000));
     }
 
-    getMorePorts(event: { component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }) {
+    getMorePorts(event: {
+        component: SelectSearchableComponent,
+        infiniteScroll: InfiniteScroll,
+        text: string
+    }) {
         // There're no more ports - disable infinite scroll.
         if (this.currentPage > 3) {
             event.infiniteScroll.enable(false);
@@ -724,6 +737,9 @@ Fires when the user is typing in Searchbar.
 **event** `{ component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }`  
 An object containing a reference to the component and typed text.
 
+### Demo
+  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages%2Fhome%2Fhome.html)
+
 ### Example
 
 View:
@@ -734,7 +750,10 @@ View:
 
 TypeScript:
 
-    searchPorts(event: { component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }) {
+    searchPorts(event: {
+        component: SelectSearchableComponent,
+        text: string
+    }) {
         event.component.isSearching = true;
 
         // Get ports from a storage and stop searching.
