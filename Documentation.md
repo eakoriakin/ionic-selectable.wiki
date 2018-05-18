@@ -600,7 +600,13 @@ TypeScript:
 Fires when the user has selected item/s.
 
 ### Parameters
-**event** `{ component: SelectSearchableComponent, value: any }`  
+**event**
+```
+{
+    component: SelectSearchableComponent,
+    value: any
+}
+```
 An object containing a reference to the component and a selected value.
 
 ### Example
@@ -624,7 +630,12 @@ TypeScript:
 Fires when the user has closed select page.
 
 ### Parameters
-**event** `{ component: SelectSearchableComponent }`  
+**event**
+```
+{
+    component: SelectSearchableComponent
+}
+```
 An object containing a reference to the component.
 
 ### Example
@@ -643,10 +654,17 @@ TypeScript:
 
 ## onInfiniteScroll
 Fires when the user has scrolled to the end of the list.  
-`hasInfiniteScroll` has to be enabled.
+**Note**: `hasInfiniteScroll` has to be enabled.
 
-### Parameters.
-**event** `{ component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }`  
+### Parameters
+**event**
+```
+{
+    component: SelectSearchableComponent,
+    infiniteScroll: InfiniteScroll,
+    text: string
+}
+```
 An object containing a reference to the component and infinite scroll.
 
 ### Example
@@ -713,7 +731,12 @@ TypeScript:
 Fires when the user has opened select page.
 
 ### Parameters
-**event** `{ component: SelectSearchableComponent }`  
+**event**
+```
+{
+    component: SelectSearchableComponent
+}
+```
 An object containing a reference to the component.
 
 ### Example
@@ -734,7 +757,14 @@ TypeScript:
 Fires when the user is typing in Searchbar.
 
 ### Parameters
-**event** `{ component: SelectSearchableComponent, infiniteScroll: InfiniteScroll, text: string }`  
+**event**
+```
+{
+    component: SelectSearchableComponent,
+    infiniteScroll: InfiniteScroll,
+    text: string
+}
+```
 An object containing a reference to the component and typed text.
 
 ### Demo
