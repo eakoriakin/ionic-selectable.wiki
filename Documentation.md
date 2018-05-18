@@ -1,9 +1,12 @@
 * [Usage](#usage)
-  * [Basic](#basic)
-  * [With objects and primitive types](#with-objects-and-primitive-types)
-  * [With Angular Forms](#with-angular-forms)
-  * [Inside Modals](#inside-modals)
-  * [Setting initial value](#setting-initial-value)
+  * [Basic](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
+  * [Array of objects](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
+  * [Array of primitive types](https://stackblitz.com/edit/ionic-select-searchable-primitive-types?file=pages/home/home.html)
+  * [Angular Forms - ngModal](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
+  * [Angular Forms - FormControl](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages/home/home.html)
+  * [Inside Ionic Modal page](https://stackblitz.com/edit/ionic-select-searchable-inside-modal?file=pages/home/home.html)
+  * [Setting initial value](https://stackblitz.com/edit/ionic-select-searchable-initial-value?file=pages/home/home.html)
+  * [Asynchronous search of items](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages%2Fhome%2Fhome.html)
 * [Templates](#templates)
   * [Label template](#label-template)
   * [Title template](#title-template)
@@ -37,40 +40,6 @@
   * [onInfiniteScroll](#oninfinitescroll)
   * [onOpen](#onopen)
   * [onSearch](#onsearch)
-
-# Usage
-
-## Basic
-Basic usage.
-
-### Demo
-  * [ionic-select-searchable-basic](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
-
-## With objects and primitive types
-SelectSearchable can work with both an array of objects and an array of primitive types, such as strings or numbers.
-
-### Demo
-  * [ionic-select-searchable-objects](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
-  * [ionic-select-searchable-primitive-types](https://stackblitz.com/edit/ionic-select-searchable-primitive-types?file=pages/home/home.html)
-
-## With Angular Forms
-SelectSearchable is fully compatible with [Angular 2 Forms](https://angular.io/docs/ts/latest/guide/forms.html) and can be used with both `ngModel` or `FormControl`.
-
-### Demo
-  * [ionic-select-searchable-ng-modal](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
-  * [ionic-select-searchable-form-control](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages/home/home.html)
-
-## Inside Modals
-SelectSearchable can be used on [Modal](https://ionicframework.com/docs/components/#modals) pages.
-
-### Demo
-  * [ionic-select-searchable-inside-modal](https://stackblitz.com/edit/ionic-select-searchable-inside-modal?file=pages/home/home.html)
-
-## Setting initial value
-Use `ngModal` to set an initial value.
-
-### Demo
-  * [ionic-select-searchable-initial-value](https://stackblitz.com/edit/ionic-select-searchable-initial-value?file=pages/home/home.html)
 
 # Templates
 
