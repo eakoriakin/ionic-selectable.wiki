@@ -320,6 +320,9 @@ Determines whether to show Clear button which clears a value.
 ### Default value
 `false`
 
+### Demo
+  * [ionic-select-searchable-can-reset](https://stackblitz.com/edit/ionic-select-searchable-can-reset?file=pages%2Fhome%2Fhome.html)
+
 ### Example
 
 View:
@@ -336,6 +339,9 @@ Determines whether multiple items can be selected.
 
 ### Default value
 `false`
+
+### Demo
+  * [ionic-select-searchable-multiple](https://stackblitz.com/edit/ionic-select-searchable-multiple?file=pages%2Fhome%2Fhome.html)
 
 ### Example
 
