@@ -34,6 +34,7 @@
   * [Title template](#title-template)
   * [Item template](#item-template)
   * [Value template](#value-template)
+  * [Multiple value template](#multiple-value-template)
 
 # Usage
 
@@ -673,7 +674,10 @@ View:
 ## Value template
 A template to render value.
 
-### Example for single selection
+### Demo
+  * [ionic-select-searchable-value-template](https://stackblitz.com/edit/ionic-select-searchable-value-template?file=pages%2Fhome%2Fhome.html)
+
+### Example
 
 View:
 
@@ -683,7 +687,13 @@ View:
         </ng-template>
     </select-searchable>
 
-### Example for multiple selection
+## Multiple value template
+A template to render multiple value.
+
+### Demo
+  * [ionic-select-searchable-multiple-value-template](https://stackblitz.com/edit/ionic-select-searchable-multiple-value-template?file=pages%2Fhome%2Fhome.html)
+
+### Example
 
 View:
 
