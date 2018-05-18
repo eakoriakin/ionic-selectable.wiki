@@ -110,6 +110,9 @@ View:
 ## Item template
 A template to render items.
 
+### Demo
+  * [ionic-select-searchable-item-template](https://stackblitz.com/edit/ionic-select-searchable-item-template?file=pages/home/home.html)
+
 ### Example
 
 View:
