@@ -40,6 +40,7 @@ SelectSearchable is fully compatible with [Angular 2 Forms](https://angular.io/d
 
 ### Demo
 [ionic-select-searchable-ng-modal](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages%2Fhome%2Fhome.html)
+[ionic-select-searchable-form-control](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages%2Fhome%2Fhome.html)
 
 ## Inside Modals
 SelectSearchable can be used on [Modal](https://ionicframework.com/docs/components/#modals) pages.
