@@ -2,6 +2,7 @@
   * [With objects and primitive types](#with-objects-and-primitive-types)
   * [With Angular Forms](#with-angular-forms)
   * [Inside Modals](#inside-modals)
+  * [Setting initial value](#setting-initial-value)
 * [Fields](#fields)
   * [closeButtonText](#closebuttontext)
   * [focusSearchbar](#focussearchbar)
@@ -55,6 +56,12 @@ SelectSearchable can be used on [Modal](https://ionicframework.com/docs/componen
 
 ### Demo
   * [ionic-select-searchable-inside-modal](https://stackblitz.com/edit/ionic-select-searchable-inside-modal?file=pages%2Fhome%2Fhome.html)
+
+## Setting initial value
+Use `ngModal` to set an initial value.
+
+### Demo
+  * [ionic-select-searchable-initial-value](https://stackblitz.com/edit/ionic-select-searchable-initial-value?file=pages%2Fhome%2Fhome.html)
 
 # Fields
 
