@@ -723,10 +723,16 @@ The error is thrown when `close()` method is invoked while component is disabled
 **Note**: Ionic will only throw the error in development mode when running application with `ionic serve`.
 
 ### Solution
-The error can be ignored as it will not happen in production mode, but it can still be prevented by adding `catch` to `close()` method.
-
+The error can be ignored as it will not happen in production mode. However, you can still prevent it by adding `catch` to `close()` method
 ```
 this.portComponent.close().catch(() => { });
+```
+
+or by checking `isEnabled` and `isOpened` fields.
+```
+if (this.portComponent.isEnabled && this.portComponent.isOpened) {
+    this.portComponent.close();
+}
 ```
 
 ## SelectSearchable is disabled or already opened
@@ -738,8 +744,14 @@ The error is thrown when `open()` method is invoked while component is disabled 
 **Note**: Ionic will only throw the error in development mode when running application with `ionic serve`.
 
 ### Solution
-The error can be ignored as it will not happen in production mode, but it can still be prevented by adding `catch` to `open()` method.
-
+The error can be ignored as it will not happen in production mode. However, you can still prevent it by adding `catch` to `open()` method
 ```
 this.portComponent.open().catch(() => { });
+```
+
+or by checking `isEnabled` and `isOpened` fields.
+```
+if (this.portComponent.isEnabled && !this.portComponent.isOpened) {
+    this.portComponent.open();
+}
 ```
