@@ -21,6 +21,7 @@
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
   * [isEnabled](#isenabled)
+  * [isOpened](#isopened)
   * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
   * [itemTextField](#itemtextfield)
@@ -273,6 +274,23 @@ View:
     <select-searchable
         [isEnabled]="false">
     </select-searchable>
+
+## isOpened
+Determines whether the component is opened.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Example
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    let isOpened = this.portComponent.isOpened;
 
 ## isSearching
 Use it to show or hide loading spinner for asynchronous search.
