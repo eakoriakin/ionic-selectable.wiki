@@ -40,6 +40,9 @@
   * [onInfiniteScroll](#oninfinitescroll)
   * [onOpen](#onopen)
   * [onSearch](#onsearch)
+* [Errors](#errors)
+  * [SelectSearchable is disabled or already closed](#selectsearchable-is-disabled-or-already-closed)
+  * [SelectSearchable is disabled or already opened](#selectsearchable-is-disabled-or-already-opened)
 
 # Templates
 
@@ -708,3 +711,35 @@ TypeScript:
         // Get ports from a storage and stop searching.
         event.component.isSearching = false;
     }
+
+# Errors
+
+## SelectSearchable is disabled or already closed
+```
+ERROR Error: Uncaught (in promise): SelectSearchable is disabled or already closed.
+```
+
+The error is thrown when `close()` method is invoked while component is disabled or closed.  
+**Note**: Ionic will only throw the error in development mode when running application with `ionic serve`.
+
+### Solution
+The error can be ignored as it will not happen in production mode, but it can still be prevented by adding `catch` to `close()` method.
+
+```
+this.portComponent.close().catch(() => { });
+```
+
+## SelectSearchable is disabled or already opened
+```
+ERROR Error: Uncaught (in promise): SelectSearchable is disabled or already opened.
+```
+
+The error is thrown when `open()` method is invoked while component is disabled or opened.  
+**Note**: Ionic will only throw the error in development mode when running application with `ionic serve`.
+
+### Solution
+The error can be ignored as it will not happen in production mode, but it can still be prevented by adding `catch` to `open()` method.
+
+```
+this.portComponent.open().catch(() => { });
+```
