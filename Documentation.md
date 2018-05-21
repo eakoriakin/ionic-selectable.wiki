@@ -22,6 +22,7 @@
   * [headerColor](#headercolor)
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
+  * [itemsToConfirm](#itemstoconfirm)
   * [isEnabled](#isenabled)
   * [isOkButtonEnabled](#isokbuttonenabled)
   * [isOpened](#isopened)
@@ -290,6 +291,30 @@ TypeScript:
             { id: 2, name: 'Vladivostok', country: 'Russia' }
         ];
     }
+
+## itemsToConfirm
+A list of items that are selected and awaiting confirmation by user, when he has clicked OK button.  
+After the user has clicked OK button items to confirm are cleared.  
+**Note**: `isMultiple` has to be enabled.
+
+### Type
+`Array`  
+
+### Default value
+`[]`
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent
+        [isMultiple]="true"
+        [items]="ports">
+    </select-searchable>
+    <div>
+        Items to confirm: {{portComponent.itemsToConfirm.length}}
+    </div>
 
 ## isEnabled
 Determines whether the component is enabled.
