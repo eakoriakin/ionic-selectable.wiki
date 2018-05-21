@@ -101,7 +101,7 @@ View:
     </select-searchable>
 
 ## Item right template
-A template to render еру right part of items.
+A template to render the right part of items.
 
 ### Demo
   * [ionic-select-searchable-item-right-template](https://stackblitz.com/edit/ionic-select-searchable-item-right-template?file=pages/home/home.html)
@@ -112,7 +112,7 @@ View:
 
     <select-searchable>
         <ng-template selectSearchableItemRightTemplate let-port="item">
-            <img class="country-flag" [src]="port.country.flagUrl" />
+            {{port.country.name}}
         </ng-template>
     </select-searchable>
 
