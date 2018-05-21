@@ -30,6 +30,7 @@
   * [canReset](#canreset)
   * [isMultiple](#ismultiple)
   * [noItemsFoundText](#noitemsfoundtext)
+  * [okButtonText](#okbuttontext)
   * [resetButtonText](#resetbuttontext)
   * [searchPlaceholder](#searchplaceholder)
 * [Methods](#methods)
@@ -445,6 +446,23 @@ View:
 
     <select-searchable
         [noItemsFoundText]="'No ports found.'">
+    </select-searchable>
+
+## okButtonText
+Text for OK button.
+
+### Type
+`string`  
+
+### Default value
+`OK`
+
+### Example
+
+View:
+
+    <select-searchable
+        okButtonText="Select">
     </select-searchable>
 
 ## resetButtonText
