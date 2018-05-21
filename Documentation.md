@@ -17,6 +17,7 @@
   * [Message template](#message-template)
   * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
 * Validation
+  * [Required](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages%2Fhome%2Fhome.html)
   * [Min/max selection](https://stackblitz.com/edit/ionic-select-searchable-min-max-validation?file=pages%2Fhome%2Fhome.html)
 * [Fields](#fields)
   * [closeButtonText](#closebuttontext)
