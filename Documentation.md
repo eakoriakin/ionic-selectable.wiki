@@ -101,7 +101,7 @@ View:
     </select-searchable>
 
 ## Item right template
-A template to render right part of items.
+A template to render еру right part of items.
 
 ### Demo
   * [ionic-select-searchable-item-right-template](https://stackblitz.com/edit/ionic-select-searchable-item-right-template?file=pages/home/home.html)
