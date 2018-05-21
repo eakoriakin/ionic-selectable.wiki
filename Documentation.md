@@ -22,6 +22,7 @@
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
   * [isEnabled](#isenabled)
+  * [isOkButtonEnabled](#isokbuttonenabled)
   * [isOpened](#isopened)
   * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
@@ -291,6 +292,23 @@ View:
 
     <select-searchable
         [isEnabled]="false">
+    </select-searchable>
+
+## isOkButtonEnabled
+Determines whether OK button is enabled.
+
+### Type
+`boolean`
+
+### Default value
+`true`
+
+### Example
+
+View:
+
+    <select-searchable
+        [isOkButtonEnabled]="false">
     </select-searchable>
 
 ## isOpened
