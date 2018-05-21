@@ -13,6 +13,7 @@
   * [Item template](#item-template)
   * [Value template](#value-template)
   * [Multiple values template](#multiple-values-template)
+  * [Message template](#message-template)
   * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
 * [Fields](#fields)
   * [closeButtonText](#closebuttontext)
@@ -109,6 +110,22 @@ View:
     <select-searchable>
         <ng-template selectSearchableValueTemplate let-port="value">
             {{port.name}} ({{port.country}})
+        </ng-template>
+    </select-searchable>
+
+## Message template
+A template to render message.
+
+### Demo
+  * [ionic-select-searchable-message-template](https://stackblitz.com/edit/ionic-select-searchable-message-template?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableMessageTemplate>
+            Select port.
         </ng-template>
     </select-searchable>
 
