@@ -420,7 +420,7 @@ Determines whether multiple items can be selected.
 `false`
 
 ### Demo
-  * [ionic-select-searchable-multiple](https://stackblitz.com/edit/ionic-select-searchable-multiple?file=pages/home/home.html)
+  * [ionic-select-searchable-is-multiple](https://stackblitz.com/edit/ionic-select-searchable-is-multiple?file=pages/home/home.html)
 
 ### Example
 
