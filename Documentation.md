@@ -27,7 +27,7 @@
   * [itemTextField](#itemtextfield)
   * [canSearch](#cansearch)
   * [canReset](#canreset)
-  * [multiple](#multiple)
+  * [isMultiple](#ismultiple)
   * [noItemsFoundText](#noitemsfoundtext)
   * [resetButtonText](#resetbuttontext)
   * [searchPlaceholder](#searchplaceholder)
@@ -123,7 +123,7 @@ A template to render multiple values.
 View:
 
     <select-searchable
-        [multiple]="true">
+        [isMultiple]="true">
         <ng-template selectSearchableValueTemplate let-ports="value">
             <div class="select-searchable-value-item" *ngFor="let port of ports">
                 {{port.name}} ({{port.country}})
@@ -141,7 +141,7 @@ View:
 View:
 
     <select-searchable
-        [multiple]="true">
+        [isMultiple]="true">
         <ng-template selectSearchableValueTemplate let-ports="value">
             <div class="select-searchable-value-item">
                 {{formatPorts(ports)}}
@@ -393,7 +393,7 @@ View:
         [canReset]="true">
     </select-searchable>
 
-## multiple
+## isMultiple
 Determines whether multiple items can be selected.
 
 ### Type
@@ -410,7 +410,7 @@ Determines whether multiple items can be selected.
 View:
 
     <select-searchable
-        [multiple]="true">
+        [isMultiple]="true">
     </select-searchable>
 
 ## noItemsFoundText
