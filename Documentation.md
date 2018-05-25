@@ -43,6 +43,7 @@
   * [close()](#close)
   * [open()](#open)
   * [reset()](#reset)
+  * [scrollToTop()](#scrolltotop)
 * [Events](#events)
   * [onChange](#onchange)
   * [onClose](#onclose)
@@ -583,7 +584,7 @@ TypeScript:
 
     @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
-    ngAfterViewInit() {
+    close() {
         this.portComponent.close();
     }
 
@@ -606,7 +607,7 @@ TypeScript:
 
     @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
-    ngAfterViewInit() {
+    open() {
         this.portComponent.open();
     }
 
@@ -625,8 +626,31 @@ TypeScript:
 
     @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
-    ngAfterViewInit() {
+    reset() {
         this.portComponent.reset();
+    }
+
+## scrollToTop()
+Scrolls select page content to top.
+
+### Returns
+`Promise<any>`  
+Promise that resolves after select page content has been scrolled to top.
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    scrollToTop() {
+        this.portComponent.scrollToTop();
     }
 
 # Events
