@@ -27,6 +27,7 @@
   * [items](#items)
   * [itemsToConfirm](#itemstoconfirm)
   * [isEnabled](#isenabled)
+  * [isItemEnabled](#isitemenabled)
   * [isOkButtonEnabled](#isokbuttonenabled)
   * [isOpened](#isopened)
   * [isSearching](#issearching)
@@ -342,6 +343,29 @@ View:
     <select-searchable
         [isEnabled]="false">
     </select-searchable>
+
+## isItemEnabled
+Function that determines whether item is enabled.
+
+### Type
+`Function`
+
+### Default value
+`null`
+
+### Example
+
+View:
+
+    <select-searchable
+        [isItemEnabled]="isItemEnabled">
+    </select-searchable>
+
+TypeScript:
+
+    isItemEnabled(port: Port) {
+        return port.name !== 'Tokai';
+    }
 
 ## isOkButtonEnabled
 Determines whether OK button is enabled.
