@@ -38,6 +38,7 @@
   * [noItemsFoundText](#noitemsfoundtext)
   * [okButtonText](#okbuttontext)
   * [resetButtonText](#resetbuttontext)
+  * [searchDebounce](#searchDebounce)
   * [searchPlaceholder](#searchplaceholder)
 * [Methods](#methods)
   * [close()](#close)
@@ -546,6 +547,23 @@ View:
 
     <select-searchable
         resetButtonText="Reset">
+    </select-searchable>
+
+## searchDebounce
+How long, in milliseconds, to wait to filter items or to trigger `onSearch` event after each keystroke.
+
+### Type
+`number`  
+
+### Default value
+`250`
+
+### Example
+
+View:
+
+    <select-searchable
+        [searchDebounce]="1000">
     </select-searchable>
 
 ## searchPlaceholder
