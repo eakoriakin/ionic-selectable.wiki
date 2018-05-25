@@ -43,6 +43,7 @@
   * [close()](#close)
   * [open()](#open)
   * [reset()](#reset)
+  * [scrollToBottom()](#scrolltobottom)
   * [scrollToTop()](#scrolltotop)
 * [Events](#events)
   * [onChange](#onchange)
@@ -630,12 +631,38 @@ TypeScript:
         this.portComponent.reset();
     }
 
-## scrollToTop()
-Scrolls select page content to top.
+## scrollToBottom()
+Scrolls to the bottom of select page content.
 
 ### Returns
 `Promise<any>`  
-Promise that resolves after select page content has been scrolled to top.
+Promise that resolves after scroll has been completed.
+
+### Demo
+  * [ionic-select-searchable-scroll-to-bottom](https://stackblitz.com/edit/ionic-select-searchable-scroll-to-bottom?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    scrollToBottom() {
+        this.portComponent.scrollToBottom();
+    }
+
+## scrollToTop()
+Scrolls to the top of select page content.
+
+### Returns
+`Promise<any>`  
+Promise that resolves after scroll has been completed.
 
 ### Demo
   * [ionic-select-searchable-scroll-to-top](https://stackblitz.com/edit/ionic-select-searchable-scroll-to-top?file=pages/home/home.html)
