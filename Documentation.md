@@ -657,9 +657,6 @@ Scrolls to the bottom of select page content.
 `Promise<any>`  
 Promise that resolves after scroll has been completed.
 
-### Demo
-  * [ionic-select-searchable-scroll-to-bottom](https://stackblitz.com/edit/ionic-select-searchable-scroll-to-bottom?file=pages/home/home.html)
-
 ### Example
 
 View:
