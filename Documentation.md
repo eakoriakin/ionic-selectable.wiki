@@ -637,6 +637,9 @@ Scrolls select page content to top.
 `Promise<any>`  
 Promise that resolves after select page content has been scrolled to top.
 
+### Demo
+  * [ionic-select-searchable-scroll-to-top](https://stackblitz.com/edit/ionic-select-searchable-scroll-to-top?file=pages/home/home.html)
+
 ### Example
 
 View:
