@@ -38,7 +38,7 @@
   * [noItemsFoundText](#noitemsfoundtext)
   * [okButtonText](#okbuttontext)
   * [resetButtonText](#resetbuttontext)
-  * [searchDebounce](#searchDebounce)
+  * [searchDebounce](#searchdebounce)
   * [searchPlaceholder](#searchplaceholder)
 * [Methods](#methods)
   * [close()](#close)
