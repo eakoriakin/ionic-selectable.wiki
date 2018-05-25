@@ -54,6 +54,7 @@
 * [Errors](#errors)
   * [SelectSearchable is disabled or already closed](#selectsearchable-is-disabled-or-already-closed)
   * [SelectSearchable is disabled or already opened](#selectsearchable-is-disabled-or-already-opened)
+  * [SelectSearchable content cannot be scrolled](#selectsearchable-content-cannot-be-scrolled)
 
 # Templates
 
@@ -889,11 +890,11 @@ TypeScript:
 ERROR Error: Uncaught (in promise): SelectSearchable is disabled or already closed.
 ```
 
-The error is thrown when `close()` method is invoked while component is disabled or closed.  
+The error occurs when `close()` method is invoked while component is disabled or closed.  
 **Note**: Ionic will only throw the error in development mode when running application with `ionic serve`.
 
 ### Solution
-The error can be ignored as it will not happen in production mode. However, you can still prevent it by adding `catch` to `close()` method
+The error can be ignored as it will not happen in production mode. However, you can still prevent it by using `catch`
 ```
 this.portComponent.close().catch(() => { });
 ```
@@ -910,11 +911,11 @@ if (this.portComponent.isEnabled && this.portComponent.isOpened) {
 ERROR Error: Uncaught (in promise): SelectSearchable is disabled or already opened.
 ```
 
-The error is thrown when `open()` method is invoked while component is disabled or opened.  
+The error occurs when `open()` method is invoked while component is disabled or opened.  
 **Note**: Ionic will only throw the error in development mode when running application with `ionic serve`.
 
 ### Solution
-The error can be ignored as it will not happen in production mode. However, you can still prevent it by adding `catch` to `open()` method
+The error can be ignored as it will not happen in production mode. However, you can still prevent it by using`catch`
 ```
 this.portComponent.open().catch(() => { });
 ```
@@ -923,5 +924,26 @@ or by checking `isEnabled` and `isOpened` fields.
 ```
 if (this.portComponent.isEnabled && !this.portComponent.isOpened) {
     this.portComponent.open();
+}
+```
+
+## SelectSearchable content cannot be scrolled
+```
+ERROR Error: Uncaught (in promise): SelectSearchable content cannot be scrolled.
+```
+
+The error occurs when `scrollToTop()` or `scrollToBottom()` method is invoked while component is not opened.  
+**Note**: Ionic will only throw the error in development mode when running application with `ionic serve`.
+
+### Solution
+The error can be ignored as it will not happen in production mode. However, you can still prevent it by adding `catch`
+```
+this.portComponent.scrollToTop().catch(() => { });
+```
+
+or by checking `isOpened` field.
+```
+if (this.portComponent.isOpened) {
+    this.portComponent.scrollToTop();
 }
 ```
