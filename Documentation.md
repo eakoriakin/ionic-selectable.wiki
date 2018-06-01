@@ -21,13 +21,13 @@
   * [Min/max selection](https://stackblitz.com/edit/ionic-select-searchable-min-max-validation?file=pages%2Fhome%2Fhome.html)
 * [Fields](#fields)
   * [closeButtonText](#closebuttontext)
+  * [disabledItems](#disableditems)
   * [focusSearchbar](#focussearchbar)
   * [headerColor](#headercolor)
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [items](#items)
   * [itemsToConfirm](#itemstoconfirm)
   * [isEnabled](#isenabled)
-  * [isItemEnabled](#isitemenabled)
   * [isOkButtonEnabled](#isokbuttonenabled)
   * [isOpened](#isopened)
   * [isSearching](#issearching)
@@ -223,6 +223,38 @@ View:
         closeButtonText="Close">
     </select-searchable>
 
+## disabledItems
+A list of items to disable.  
+
+### Type
+`Array`  
+
+### Default value
+`[]`
+
+### Example
+
+View:
+
+    <select-searchable
+        [isMultiple]="true"
+        [items]="ports"
+        [disabledItems]="disabledPorts">
+    </select-searchable>
+
+TypeScript:
+
+    ports: Port[] = [];
+    disabledPorts: Port[] = [];
+
+    constructor() {
+        this.ports = [
+            { id: 1, name: 'Tokai', country: 'Japan' },
+            { id: 2, name: 'Vladivostok', country: 'Russia' }
+        ];
+        this.disabledPorts = [this.ports[0]];
+    }
+
 ## focusSearchbar
 Determines whether searchbar should receive focus when select page is opened.
 
@@ -343,29 +375,6 @@ View:
     <select-searchable
         [isEnabled]="false">
     </select-searchable>
-
-## isItemEnabled
-Function that determines whether item is enabled.
-
-### Type
-`Function`
-
-### Default value
-`null`
-
-### Example
-
-View:
-
-    <select-searchable
-        [isItemEnabled]="isItemEnabled">
-    </select-searchable>
-
-TypeScript:
-
-    isItemEnabled(port: Port) {
-        return port.name !== 'Tokai';
-    }
 
 ## isOkButtonEnabled
 Determines whether OK button is enabled.
