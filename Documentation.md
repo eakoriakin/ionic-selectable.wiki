@@ -232,6 +232,9 @@ A list of items to disable.
 ### Default value
 `[]`
 
+### Demo
+  * [ionic-select-searchable-disabled-items](https://stackblitz.com/edit/ionic-select-searchable-disabled-items?file=pages%2Fhome%2Fhome.html)
+
 ### Example
 
 View:
