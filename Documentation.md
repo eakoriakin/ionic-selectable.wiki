@@ -899,7 +899,7 @@ TypeScript:
 
 ## onSearch
 Fires when the user is typing in Searchbar.  
-**Note**: `canSearch` has to be enabled.
+**Note**: `canSearch` and `isOnSearchEnabled` has to be enabled.
 
 ### Parameters
 **event**
