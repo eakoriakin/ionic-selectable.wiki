@@ -29,6 +29,7 @@
   * [itemsToConfirm](#itemstoconfirm)
   * [isEnabled](#isenabled)
   * [isOkButtonEnabled](#isokbuttonenabled)
+  * [isOnSearchEnabled](#isonsearchenabled)
   * [isOpened](#isopened)
   * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
@@ -394,6 +395,23 @@ View:
 
     <select-searchable
         [isOkButtonEnabled]="false">
+    </select-searchable>
+
+## isOnSearchEnabled
+Determines whether `onSearch` event is enabled.  
+
+### Type
+`boolean`
+
+### Default value
+`true`
+
+### Example
+
+View:
+
+    <select-searchable
+        [isOnSearchEnabled]="false">
     </select-searchable>
 
 ## isOpened
