@@ -44,6 +44,7 @@
   * [searchDebounce](#searchdebounce)
   * [searchPlaceholder](#searchplaceholder)
   * [virtualScrollApproxItemHeight](#virtualscrollapproxitemheight)
+  * [virtualScrollApproxItemWidth](#virtualscrollapproxitemwidth)
 * [Methods](#methods)
   * [close()](#close)
   * [open()](#open)
@@ -677,6 +678,24 @@ View:
 
     <select-searchable
         virtualScrollApproxItemHeight="100px">
+    </select-searchable>
+
+## virtualScrollApproxItemWidth
+
+See Ionic VirtualScroll [approxItemWidth](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
+
+### Type
+`string`  
+
+### Default value
+`'100%'`
+
+### Example
+
+View:
+
+    <select-searchable
+        virtualScrollApproxItemWidth="100%">
     </select-searchable>
 
 # Methods
