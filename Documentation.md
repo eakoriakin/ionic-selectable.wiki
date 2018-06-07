@@ -45,6 +45,7 @@
   * [searchPlaceholder](#searchplaceholder)
   * [virtualScrollApproxItemHeight](#virtualscrollapproxitemheight)
   * [virtualScrollApproxItemWidth](#virtualscrollapproxitemwidth)
+  * [virtualScrollBufferRatio](#virtualscrollbufferratio)
 * [Methods](#methods)
   * [close()](#close)
   * [open()](#open)
@@ -696,6 +697,24 @@ View:
 
     <select-searchable
         virtualScrollApproxItemWidth="100%">
+    </select-searchable>
+
+## virtualScrollBufferRatio
+
+See Ionic VirtualScroll [bufferRatio](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
+
+### Type
+`number`  
+
+### Default value
+`3`
+
+### Example
+
+View:
+
+    <select-searchable
+        [virtualScrollBufferRatio]="5">
     </select-searchable>
 
 # Methods
