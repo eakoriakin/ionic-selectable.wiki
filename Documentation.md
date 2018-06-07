@@ -296,7 +296,7 @@ View:
     </select-searchable>
 
 ## hasInfiniteScroll
-Determines whether [Ionic infinite scroll](https://ionicframework.com/docs/api/components/infinite-scroll/InfiniteScroll/) is enabled.  
+Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/components/infinite-scroll/InfiniteScroll/) is enabled.  
 **Note**: Infinite scroll cannot be used together with virtual scroll.
 
 ### Type
@@ -312,7 +312,7 @@ Determines whether [Ionic infinite scroll](https://ionicframework.com/docs/api/c
 See [onInfiniteScroll](#oninfinitescroll) event.
 
 ## hasVirtualScroll
-Determines whether [Ionic virtual scroll](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/) is enabled.  
+Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/) is enabled.  
 **Note**: Virtual scroll cannot be used together with infinite scroll.
 
 ### Type
@@ -663,7 +663,7 @@ View:
 
 ## virtualScrollApproxItemHeight
 
-See [Ionic approxItemHeight](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
+See Ionic VirtualScroll [approxItemHeight](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
 
 ### Type
 `string`  
