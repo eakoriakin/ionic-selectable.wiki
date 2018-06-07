@@ -25,6 +25,7 @@
   * [focusSearchbar](#focussearchbar)
   * [headerColor](#headercolor)
   * [hasInfiniteScroll](#hasinfinitescroll)
+  * [hasVirtualScroll](#hasvirtualscroll)
   * [items](#items)
   * [itemsToConfirm](#itemstoconfirm)
   * [isEnabled](#isenabled)
@@ -307,6 +308,27 @@ Determines whether infinite scroll is enabled.
 
 ### Example
 See [onInfiniteScroll](#oninfinitescroll) event.
+
+## hasVirtualScroll
+Determines whether [Ionic virtual scroll](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/) is enabled.  
+**Note**: Virtual scroll cannot be used together with infinite scroll.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Demo
+  * [ionic-select-searchable-virtual-scroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        [hasVirtualScroll]="true">
+    </select-searchable>
 
 ## items
 A list of items.
