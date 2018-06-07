@@ -43,6 +43,7 @@
   * [resetButtonText](#resetbuttontext)
   * [searchDebounce](#searchdebounce)
   * [searchPlaceholder](#searchplaceholder)
+  * [virtualScrollApproxItemHeight](#virtualscrollapproxitemheight)
 * [Methods](#methods)
   * [close()](#close)
   * [open()](#open)
@@ -658,6 +659,24 @@ View:
 
     <select-searchable
         searchPlaceholder="Enter port name">
+    </select-searchable>
+
+## virtualScrollApproxItemHeight
+
+See [Ionic approxItemHeight](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
+
+### Type
+`string`  
+
+### Default value
+`'40px'`
+
+### Example
+
+View:
+
+    <select-searchable
+        virtualScrollApproxItemHeight="100px">
     </select-searchable>
 
 # Methods
