@@ -295,7 +295,8 @@ View:
     </select-searchable>
 
 ## hasInfiniteScroll
-Determines whether infinite scroll is enabled.
+Determines whether [Ionic infinite scroll](https://ionicframework.com/docs/api/components/infinite-scroll/InfiniteScroll/) is enabled.  
+**Note**: Infinite scroll cannot be used together with virtual scroll.
 
 ### Type
 `boolean`
