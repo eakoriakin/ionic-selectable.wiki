@@ -13,6 +13,7 @@
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
   * [Group template](#group-template)
+  * [Group right template](#group-right-template)
   * [Value template](#value-template)
   * [Multiple values template](#multiple-values-template)
   * [Message template](#message-template)
@@ -158,6 +159,33 @@ View:
     <select-searchable>
         <ng-template selectSearchableGroupTemplate let-group="group">
             {{group.text}} ({{group.items[0].country.flag}})
+        </ng-template>
+    </select-searchable>
+
+## Group right template
+A template to render the right part of groups.
+
+### Parameters
+**group**
+```
+{
+    value: any,
+    text?: any,
+    items: any[]
+}
+```
+A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
+
+### Demo
+  * [ionic-select-searchable-group-right-template](https://stackblitz.com/edit/ionic-select-searchable-group-right-template?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableGroupRightTemplate let-group="group">
+            <img class="country-flag" [src]="group.items[0].country.flagUrl" />
         </ng-template>
     </select-searchable>
 
