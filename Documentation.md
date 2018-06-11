@@ -24,6 +24,7 @@
   * [disabledItems](#disableditems)
   * [focusSearchbar](#focussearchbar)
   * [headerColor](#headercolor)
+  * [groupColor](#groupcolor)
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [hasVirtualScroll](#hasvirtualscroll)
   * [items](#items)
@@ -278,6 +279,23 @@ View:
 
     <select-searchable
         [focusSearchbar]="true">
+    </select-searchable>
+
+## groupColor
+Group color on select page. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
+
+### Type
+`string`  
+
+### Default value
+`null`
+
+### Example
+
+View:
+
+    <select-searchable
+        groupColor="primary">
     </select-searchable>
 
 ## headerColor
