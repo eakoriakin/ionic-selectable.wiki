@@ -26,6 +26,8 @@
   * [focusSearchbar](#focussearchbar)
   * [headerColor](#headercolor)
   * [groupColor](#groupcolor)
+  * [groupValueField](#groupvaluefield)
+  * [groupTextField](#grouptextfield)
   * [hasInfiniteScroll](#hasinfinitescroll)
   * [hasVirtualScroll](#hasvirtualscroll)
   * [items](#items)
@@ -326,6 +328,42 @@ View:
         groupColor="primary">
     </select-searchable>
 
+## groupValueField
+Group property to use as a unique identifier, e.g, `id`.  
+**Note**: Applies only to object items.
+
+### Type
+`string`  
+
+### Default value
+`null`
+
+### Example
+
+View:
+
+    <select-searchable
+        groupValueField="id">
+    </select-searchable>
+
+## groupTextField
+Group property to display.  
+**Note**: Applies only to object items.
+
+### Type
+`string`  
+
+### Default value
+`null`
+
+### Example
+
+View:
+
+    <select-searchable
+        groupTextField="name">
+    </select-searchable>
+
 ## headerColor
 Header color on select page. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
 
@@ -534,6 +572,7 @@ TypeScript:
 
 ## itemValueField
 Item property to use as a unique identifier, e.g, `id`.  
+**Note**: Applies only to object items.
 
 ### Type
 `string`  
@@ -551,7 +590,7 @@ View:
 
 ## itemTextField
 Item property to display.  
-Applies only to object items.
+**Note**: Applies only to object items.
 
 ### Type
 `string`  
