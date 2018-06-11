@@ -329,7 +329,7 @@ View:
     </select-searchable>
 
 ## groupValueField
-Group property to use as a unique identifier, e.g, `id`.  
+Group property to use as a unique identifier to group items, e.g, `id`.  
 **Note**: `items` should be an object array.
 
 ### Type
