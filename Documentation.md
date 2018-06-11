@@ -140,7 +140,7 @@ A template to render groups.
 ```
 {
     value: any,
-    name?: any,
+    text?: any,
     items: any[]
 }
 ```
