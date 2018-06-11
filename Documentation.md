@@ -330,7 +330,7 @@ View:
 
 ## groupValueField
 Group property to use as a unique identifier, e.g, `id`.  
-**Note**: Applies only to object items.
+**Note**: `items` should be an object array.
 
 ### Type
 `string`  
@@ -348,7 +348,7 @@ View:
 
 ## groupTextField
 Group property to display.  
-**Note**: Applies only to object items.
+**Note**: `items` should be an object array.
 
 ### Type
 `string`  
@@ -572,7 +572,7 @@ TypeScript:
 
 ## itemValueField
 Item property to use as a unique identifier, e.g, `id`.  
-**Note**: Applies only to object items.
+**Note**: `items` should be an object array.
 
 ### Type
 `string`  
@@ -590,7 +590,7 @@ View:
 
 ## itemTextField
 Item property to display.  
-**Note**: Applies only to object items.
+**Note**: `items` should be an object array.
 
 ### Type
 `string`  
