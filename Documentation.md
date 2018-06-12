@@ -841,6 +841,9 @@ See Ionic VirtualScroll [bufferRatio](https://ionicframework.com/docs/api/compon
 ### Default value
 `null`
 
+### Demo
+  * [ionic-select-searchable-virtual-scroll-groups](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages%2Fhome%2Fhome.html)
+
 ### Example
 
 View:
