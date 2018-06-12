@@ -360,7 +360,7 @@ View:
     </select-searchable>
 
 ## groupValueField
-Group property to use as a unique identifier to group items, e.g, `id`.  
+Group property to use as a unique identifier to group items, e.g. `country.id`.
 **Note**: `items` should be an object array.
 
 ### Type
@@ -369,16 +369,19 @@ Group property to use as a unique identifier to group items, e.g, `id`.
 ### Default value
 `null`
 
+### Demo
+  * [ionic-select-searchable-groups](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages%2Fhome%2Fhome.html)
+
 ### Example
 
 View:
 
     <select-searchable
-        groupValueField="id">
+        groupValueField="country.id">
     </select-searchable>
 
 ## groupTextField
-Group property to display.  
+Group property to display, e.g. `country.name`.
 **Note**: `items` should be an object array.
 
 ### Type
@@ -387,12 +390,15 @@ Group property to display.
 ### Default value
 `null`
 
+### Demo
+  * [ionic-select-searchable-groups](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages%2Fhome%2Fhome.html)
+
 ### Example
 
 View:
 
     <select-searchable
-        groupTextField="name">
+        groupTextField="country.name">
     </select-searchable>
 
 ## headerColor
