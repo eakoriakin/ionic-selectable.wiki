@@ -51,6 +51,7 @@
   * [virtualScrollApproxItemHeight](#virtualscrollapproxitemheight)
   * [virtualScrollApproxItemWidth](#virtualscrollapproxitemwidth)
   * [virtualScrollBufferRatio](#virtualscrollbufferratio)
+  * [virtualScrollHeaderFn](#virtualscrollheaderfn)
 * [Methods](#methods)
   * [close()](#close)
   * [open()](#open)
@@ -829,6 +830,34 @@ View:
     <select-searchable
         [virtualScrollBufferRatio]="5">
     </select-searchable>
+
+## virtualScrollHeaderFn
+
+See Ionic VirtualScroll [bufferRatio](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
+
+### Type
+`Function`  
+
+### Default value
+`null`
+
+### Example
+
+View:
+
+    <select-searchable
+        [virtualScrollHeaderFn]="getGroupText">
+    </select-searchable>
+
+TypeScript:
+
+    getGroupText(port: Port, portIndex: number, ports: Port[]) {
+        if (portIndex === 0 || port.country.id !== ports[portIndex - 1].country.id) {
+            return port.country.name;
+        }
+
+        return null;
+    }
 
 # Methods
 
