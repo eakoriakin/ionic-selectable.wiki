@@ -360,7 +360,7 @@ View:
     </select-searchable>
 
 ## groupValueField
-Group property to use as a unique identifier to group items, e.g. `country.id`.
+Group property to use as a unique identifier to group items, e.g. `country.id`.  
 **Note**: `items` should be an object array.
 
 ### Type
@@ -381,7 +381,7 @@ View:
     </select-searchable>
 
 ## groupTextField
-Group property to display, e.g. `country.name`.
+Group property to display, e.g. `country.name`.  
 **Note**: `items` should be an object array.
 
 ### Type
