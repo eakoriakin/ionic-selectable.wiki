@@ -6,9 +6,9 @@
   * [Angular Forms - FormControl](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages/home/home.html)
   * [Inside Ionic Modal page](https://stackblitz.com/edit/ionic-select-searchable-inside-modal?file=pages/home/home.html)
   * [Setting initial value](https://stackblitz.com/edit/ionic-select-searchable-initial-value?file=pages/home/home.html)
-  * [Asynchronous search of items](https://stackblitz.com/edit/ionic-select-searchable-on-search?
+  * [Asynchronous search of items](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages%2Fhome%2Fhome.html)
   * [Grouping items](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages%2Fhome%2Fhome.html)
-  * [Grouping items with Ionic VertualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages%2Fhome%2Fhome.html)
+  * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages%2Fhome%2Fhome.html)
 * [Templates](#templates)
   * [Label template](#label-template)
   * [Title template](#title-template)
