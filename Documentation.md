@@ -981,10 +981,10 @@ TypeScript:
         component: SelectSearchableComponent,
         text: string
     }) {
-        event.component.startSearch()
+        event.component.startSearch();
 
         // Get ports from a storage and stop searching.
-        event.component.endSearch()
+        event.component.endSearch();
     }
 
 ## startSearch()
@@ -1008,10 +1008,10 @@ TypeScript:
         component: SelectSearchableComponent,
         text: string
     }) {
-        event.component.startSearch()
+        event.component.startSearch();
 
         // Get ports from a storage and stop searching.
-        event.component.endSearch()
+        event.component.endSearch();
     }
 
 # Events
