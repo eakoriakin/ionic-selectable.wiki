@@ -41,7 +41,6 @@
   * [isOkButtonEnabled](#isokbuttonenabled)
   * [isOnSearchEnabled](#isonsearchenabled)
   * [isOpened](#isopened)
-  * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
   * [itemTextField](#itemtextfield)
   * [canSearch](#cansearch)
@@ -62,6 +61,8 @@
   * [reset()](#reset)
   * [scrollToBottom()](#scrolltobottom)
   * [scrollToTop()](#scrolltotop)
+  * [endSearch()](#endsearch)
+  * [startSearch()](#startsearch)
 * [Events](#events)
   * [onChange](#onchange)
   * [onClose](#onclose)
@@ -580,35 +581,6 @@ TypeScript:
 
     let isOpened = this.portComponent.isOpened;
 
-## isSearching
-Use it to show or hide loading spinner for asynchronous search.
-
-### Type
-`boolean`  
-
-### Default value
-`false`
-
-### Example
-
-View:
-
-    <select-searchable
-        (onSearch)="searchPorts($event)">
-    </select-searchable>
-
-TypeScript:
-
-    searchPorts(event: {
-        component: SelectSearchableComponent,
-        text: string
-    }) {
-        event.component.isSearching = true;
-
-        // Get ports from a storage and stop searching.
-        event.component.isSearching = false;
-    }
-
 ## itemValueField
 Item property to use as a unique identifier, e.g, `id`.  
 **Note**: `items` should be an object array.
@@ -988,6 +960,60 @@ TypeScript:
         this.portComponent.scrollToTop();
     }
 
+## endSearch()
+Ends search process by hiding loading spinner and refreshing items.  
+Use it together with `onSearch` event to indicate search end.
+
+### Demo
+  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        (onSearch)="searchPorts($event)">
+    </select-searchable>
+
+TypeScript:
+
+    searchPorts(event: {
+        component: SelectSearchableComponent,
+        text: string
+    }) {
+        event.component.startSearch()
+
+        // Get ports from a storage and stop searching.
+        event.component.endSearch()
+    }
+
+## startSearch()
+Starts search process by showing loading spinner.  
+Use it together with `onSearch` event to indicate search start.
+
+### Demo
+  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        (onSearch)="searchPorts($event)">
+    </select-searchable>
+
+TypeScript:
+
+    searchPorts(event: {
+        component: SelectSearchableComponent,
+        text: string
+    }) {
+        event.component.startSearch()
+
+        // Get ports from a storage and stop searching.
+        event.component.endSearch()
+    }
+
 # Events
 
 ## onChange
@@ -1182,10 +1208,10 @@ TypeScript:
         component: SelectSearchableComponent,
         text: string
     }) {
-        event.component.isSearching = true;
+        event.component.startSearch();
 
         // Get ports from a storage and stop searching.
-        event.component.isSearching = false;
+        event.component.endSearch();
     }
 
 # Errors
