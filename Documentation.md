@@ -761,7 +761,8 @@ View:
     </select-searchable>
 
 ## shouldStoreItemValue
-Determines whether item value only should be stored in `ngModel`, not the entire item.
+Determines whether item value only should be stored in `ngModel`, not the entire item.  
+**Note**: Item value is defined by `itemValueField`.
 
 ### Type
 `boolean`
