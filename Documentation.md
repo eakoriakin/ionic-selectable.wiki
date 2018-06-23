@@ -12,7 +12,6 @@
   * [Grouping items](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages%2Fhome%2Fhome.html)
   * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages%2Fhome%2Fhome.html)
 * [Templates](#templates)
-  * [Label template](#label-template)
   * [Title template](#title-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
@@ -77,25 +76,9 @@
 
 # Templates
 
-## Label template
-A template to render label.
-
-### Demo
-  * [ionic-select-searchable-label-template](https://stackblitz.com/edit/ionic-select-searchable-label-template?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchableLabelTemplate>
-            Port <span style="color: gray;">(Dry)</span>
-        </ng-template>
-    </select-searchable>
-
 ## Title template
 A template to render title on select page.  
-**Note**: If title template is not set, label template is used by default.
+**Note**: If title template is not set, title will be taken from `ion-label`.
 
 ### Demo
   * [ionic-select-searchable-title-template](https://stackblitz.com/edit/ionic-select-searchable-title-template?file=pages/home/home.html)
