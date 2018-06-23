@@ -1,1 +1,2 @@
-Welcome to the ionic-select-searchable wiki!
+* [FAQ](../FAQ)
+* [Documentation](../Documentation)
