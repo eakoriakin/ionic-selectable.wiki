@@ -51,6 +51,7 @@
   * [resetButtonText](#resetbuttontext)
   * [searchDebounce](#searchdebounce)
   * [searchPlaceholder](#searchplaceholder)
+  * [shouldStoreItemValue](#shouldstoreitemvalue)
   * [virtualScrollApproxItemHeight](#virtualscrollapproxitemheight)
   * [virtualScrollApproxItemWidth](#virtualscrollapproxitemwidth)
   * [virtualScrollBufferRatio](#virtualscrollbufferratio)
@@ -758,6 +759,27 @@ View:
     <select-searchable
         searchPlaceholder="Enter port name">
     </select-searchable>
+
+## shouldStoreItemValue
+Determines whether item value only should be stored in `ngModel`, not the entire item.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Demo
+  * [ionic-select-searchable-should-store-item-value](https://stackblitz.com/edit/ionic-select-searchable-should-store-item-value?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        [shouldStoreItemValue]="true">
+    </select-searchable>
+
 
 ## virtualScrollApproxItemHeight
 
