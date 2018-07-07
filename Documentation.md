@@ -20,6 +20,7 @@
   * [Value template](#value-template)
   * [Multiple values template](#multiple-values-template)
   * [Message template](#message-template)
+  * [Placeholder template](#placeholder-template)
   * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
 * Validation
   * [Required](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages%2Fhome%2Fhome.html)
@@ -209,6 +210,22 @@ View:
     <select-searchable>
         <ng-template selectSearchableMessageTemplate>
             Select port.
+        </ng-template>
+    </select-searchable>
+
+## Placeholder template
+A template to render placeholder.
+
+### Demo
+  * [ionic-select-searchable-placeholder](https://stackblitz.com/edit/ionic-select-searchable-placeholder?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchablePlaceholderTemplate>
+            Port
         </ng-template>
     </select-searchable>
 
