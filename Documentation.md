@@ -57,6 +57,7 @@
   * [virtualScrollHeaderFn](#virtualscrollheaderfn)
 * [Methods](#methods)
   * [close()](#close)
+  * [hasValue()](#hasvalue)
   * [open()](#open)
   * [reset()](#reset)
   * [scrollToBottom()](#scrolltobottom)
@@ -873,6 +874,28 @@ TypeScript:
 
     close() {
         this.portComponent.close();
+    }
+
+## hasValue()
+Determines whether any item has been selected.
+
+### Returns
+`boolean`
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    hasValue() {
+        this.portComponent.hasValue();
     }
 
 ## open()
