@@ -48,6 +48,7 @@
   * [isMultiple](#ismultiple)
   * [noItemsFoundText](#noitemsfoundtext)
   * [okButtonText](#okbuttontext)
+  * [placeholder](#placeholder)
   * [resetButtonText](#resetbuttontext)
   * [searchDebounce](#searchdebounce)
   * [searchPlaceholder](#searchplaceholder)
@@ -708,6 +709,23 @@ View:
 
     <select-searchable
         okButtonText="Select">
+    </select-searchable>
+
+## placeholder
+A placeholder.
+
+### Type
+`string`  
+
+### Default value
+`null`
+
+### Example
+
+View:
+
+    <select-searchable
+        placeholder="Port">
     </select-searchable>
 
 ## resetButtonText
