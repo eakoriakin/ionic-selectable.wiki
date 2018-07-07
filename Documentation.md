@@ -720,6 +720,9 @@ A placeholder.
 ### Default value
 `null`
 
+### Demo
+  * [ionic-select-searchable-placeholder](https://stackblitz.com/edit/ionic-select-searchable-placeholder?file=pages/home/home.html)
+
 ### Example
 
 View:
