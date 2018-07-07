@@ -105,7 +105,7 @@ View:
 
     <select-searchable>
         <ng-template selectSearchableItemTemplate let-port="item">
-            {{port.name}} ({{port.country}})
+            {{port.name}} ({{port.country.name}})
         </ng-template>
     </select-searchable>
 
@@ -191,7 +191,7 @@ View:
 
     <select-searchable>
         <ng-template selectSearchableValueTemplate let-port="value">
-            {{port.name}} ({{port.country}})
+            {{port.name}} ({{port.country.name}})
         </ng-template>
     </select-searchable>
 
@@ -225,7 +225,7 @@ View:
         [isMultiple]="true">
         <ng-template selectSearchableValueTemplate let-ports="value">
             <div class="select-searchable-value-item" *ngFor="let port of ports">
-                {{port.name}} ({{port.country}})
+                {{port.name}} ({{port.country.name}})
             </div>
         </ng-template>
     </select-searchable>
