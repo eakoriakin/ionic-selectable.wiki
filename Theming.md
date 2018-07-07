@@ -5,6 +5,7 @@
 * `select-searchable-can-reset`
 * `select-searchable-is-enabled`
 * `select-searchable-has-value`
+* `select-searchable-has-placeholder`
 
 # Page CSS modifiers
 * `select-searchable-page-ios`
