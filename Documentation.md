@@ -283,7 +283,7 @@ Text for Close button.
 `string`  
 
 ### Default value
-`Cancel`
+`'Cancel'`
 
 ### Demo
   * [ionic-select-searchable-close-button-text](https://stackblitz.com/edit/ionic-select-searchable-close-button-text?file=pages/home/home.html)
@@ -684,7 +684,7 @@ Text to display when no items were found during search.
 `string`  
 
 ### Default value
-`No items found.`
+`'No items found.'`
 
 ### Example
 
@@ -701,7 +701,7 @@ Text for OK button.
 `string`  
 
 ### Default value
-`OK`
+`'OK'`
 
 ### Example
 
@@ -735,7 +735,7 @@ Text for Reset button.
 `string`  
 
 ### Default value
-`Clear`
+`'Clear'`
 
 ### Example
 
