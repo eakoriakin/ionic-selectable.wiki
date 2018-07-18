@@ -1260,7 +1260,6 @@ Fires when the user is typing in Searchbar.
 ```
 {
     component: SelectSearchableComponent,
-    infiniteScroll: InfiniteScroll,
     text: string
 }
 ```
