@@ -1217,7 +1217,6 @@ Fires when the user has scrolled to the end of the list.
 ```
 {
     component: SelectSearchableComponent,
-    infiniteScroll: InfiniteScroll,
     text: string
 }
 ```
@@ -1225,66 +1224,6 @@ An object containing a reference to the component and infinite scroll.
 
 ### Demo
   * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable
-        [items]="ports"
-        [hasInfiniteScroll]="true"
-        (onInfiniteScroll)="getMorePorts($event)">
-    </select-searchable>
-
-TypeScript:
-
-    currentPage = 1;
-    ports: Port[] = [];
-
-    constructor() {
-        // Display the first page of ports.
-        this.ports = this.portsDb(1);
-    }
-
-    portsDb(page: number = 1, size: number = 15): Port[] {
-        let ports = [
-            { id: 1, name: 'Tokai', country: 'Japan' },
-            { id: 2, name: 'Vladivostok', country: 'Russia' },
-            { id: 3, name: 'Navlakhi', country: 'India' },
-            { id: 4, name: 'Cayman Brac', country: 'Cayman Islands' },
-            // More ports here.
-            ...
-            { id: 45, name: "Santa Eugenia De Riveira", country: 'Spain' }
-        ];
-
-        // Paginate ports.
-        return ports.slice((page - 1) * size, ((page - 1) * size) + size);
-    }
-    
-    getPorts(page: number = 1, size: number = 15): Observable<Port[]> {
-        return new Observable<Port[]>(observer => {
-            observer.next(this.portsDb(page, size));
-            observer.complete();
-        }).pipe(delay(2000));
-    }
-
-    getMorePorts(event: {
-        component: SelectSearchableComponent,
-        infiniteScroll: InfiniteScroll,
-        text: string
-    }) {
-        // There're no more ports - disable infinite scroll.
-        if (this.currentPage > 3) {
-            event.infiniteScroll.enable(false);
-            return;
-        }
-
-        this.getPorts(this.currentPage).subscribe(ports => {
-            event.component.items = event.component.items.concat(ports);
-            event.infiniteScroll.complete();
-            this.currentPage++;
-        });
-    }
 
 ## onOpen
 Fires when the user has opened select page.
