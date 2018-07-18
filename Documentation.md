@@ -59,6 +59,9 @@
   * [virtualScrollHeaderFn](#virtualscrollheaderfn)
 * [Methods](#methods)
   * [close()](#close)
+  * [disableInfiniteScroll()](disableinfinitescroll)
+  * [enableInfiniteScroll()](enableinfinitescroll)
+  * [endInfiniteScroll()](endinfinitescroll)
   * [hasValue()](#hasvalue)
   * [open()](#open)
   * [reset()](#reset)
@@ -912,6 +915,72 @@ TypeScript:
 
     close() {
         this.portComponent.close();
+    }
+
+## disableInfiniteScroll()
+Disables infinite scroll.
+
+### Demo
+  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    close() {
+        this.portComponent.disableInfiniteScroll();
+    }
+
+## enableInfiniteScroll()
+Enables infinite scroll.
+
+### Demo
+  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    close() {
+        this.portComponent.enableInfiniteScroll();
+    }
+
+## endInfiniteScroll()
+Ends infinite scroll.
+
+### Demo
+  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    close() {
+        this.portComponent.endInfiniteScroll();
     }
 
 ## hasValue()
