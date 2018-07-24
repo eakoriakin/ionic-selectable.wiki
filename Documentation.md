@@ -12,6 +12,7 @@
   * [Grouping items](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages%2Fhome%2Fhome.html)
   * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages%2Fhome%2Fhome.html)
 * [Templates](#templates)
+  * [Close button template](#close-button-template)
   * [Title template](#title-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
@@ -81,6 +82,22 @@
   * [SelectSearchable content cannot be scrolled](#selectsearchable-content-cannot-be-scrolled)
 
 # Templates
+
+## Close button template
+A template to render Close button on select page.
+
+### Demo
+  * [ionic-select-searchable-close-button-template](https://stackblitz.com/edit/ionic-select-searchable-close-button-template?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableCloseButtonTemplate>
+            <i class="fas fa-times-circle"></i>
+        </ng-template>
+    </select-searchable>
 
 ## Title template
 A template to render title on select page.  
