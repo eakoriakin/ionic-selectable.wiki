@@ -1299,10 +1299,17 @@ TypeScript:
         component: SelectSearchableComponent,
         text: string
     }) {
+        let portName = event.text;
         event.component.startSearch();
 
-        // Get ports from a storage and stop searching.
-        event.component.endSearch();
+        // Assume that we already have some PortService that return ports
+        // filtered by name from our server.
+        this.portService.getPorts(portName).subscribe(ports => {
+            event.component.items = ports;
+        
+            // Get ports from a storage and stop searching.
+            event.component.endSearch();
+        });
     }
 
 # Errors
