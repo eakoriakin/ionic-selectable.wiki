@@ -11,6 +11,7 @@
   * [Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll?file=pages%2Fhome%2Fhome.html)
   * [Grouping items](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages%2Fhome%2Fhome.html)
   * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages%2Fhome%2Fhome.html)
+  * [Cascading selection](https://stackblitz.com/edit/ionic-select-searchable-cascading?file=pages%2Fhome%2Fhome.html)
 * [Templates](#templates)
   * [Close button template](#close-button-template)
   * [Title template](#title-template)
