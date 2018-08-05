@@ -46,12 +46,12 @@
   * [itemValueField](#itemvaluefield)
   * [itemTextField](#itemtextfield)
   * [canSearch](#cansearch)
-  * [canReset](#canreset)
+  * [canClear](#canclear)
   * [isMultiple](#ismultiple)
   * [noItemsFoundText](#noitemsfoundtext)
   * [okButtonText](#okbuttontext)
   * [placeholder](#placeholder)
-  * [resetButtonText](#resetbuttontext)
+  * [clearButtonText](#clearbuttontext)
   * [searchDebounce](#searchdebounce)
   * [searchPlaceholder](#searchplaceholder)
   * [shouldStoreItemValue](#shouldstoreitemvalue)
@@ -66,7 +66,7 @@
   * [endInfiniteScroll()](#endinfinitescroll)
   * [hasValue()](#hasvalue)
   * [open()](#open)
-  * [reset()](#reset)
+  * [clear()](#clear)
   * [scrollToBottom()](#scrolltobottom)
   * [scrollToTop()](#scrolltotop)
   * [endSearch()](#endsearch)
@@ -658,8 +658,8 @@ View:
         [canSearch]="true">
     </select-searchable>
 
-## canReset
-Determines whether to show Clear button which clears a value.
+## canClear
+Determines whether to show Clear button.
 
 ### Type
 `boolean`
@@ -668,14 +668,14 @@ Determines whether to show Clear button which clears a value.
 `false`
 
 ### Demo
-  * [ionic-select-searchable-can-reset](https://stackblitz.com/edit/ionic-select-searchable-can-reset?file=pages/home/home.html)
+  * [ionic-select-searchable-can-clear](https://stackblitz.com/edit/ionic-select-searchable-can-clear?file=pages/home/home.html)
 
 ### Example
 
 View:
 
     <select-searchable
-        [canReset]="true">
+        [canClear]="true">
     </select-searchable>
 
 ## isMultiple
@@ -752,8 +752,8 @@ View:
         placeholder="Port">
     </select-searchable>
 
-## resetButtonText
-Text for Reset button.
+## clearButtonText
+Text for Clear button.
 
 ### Type
 `string`  
@@ -766,7 +766,7 @@ Text for Reset button.
 View:
 
     <select-searchable
-        resetButtonText="Reset">
+        clearButtonText="Clear">
     </select-searchable>
 
 ## searchDebounce
@@ -1046,8 +1046,8 @@ TypeScript:
         this.portComponent.open();
     }
 
-## reset()
-Resets value.
+## clear()
+Clears value.
 
 ### Example
 
@@ -1061,8 +1061,8 @@ TypeScript:
 
     @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
-    reset() {
-        this.portComponent.reset();
+    clear() {
+        this.portComponent.clear();
     }
 
 ## scrollToBottom()
