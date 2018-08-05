@@ -2,7 +2,7 @@
 * `select-searchable-ios`
 * `select-searchable-md`
 * `select-searchable-is-multiple`
-* `select-searchable-can-reset`
+* `select-searchable-can-clear`
 * `select-searchable-is-enabled`
 * `select-searchable-has-value`
 * `select-searchable-has-placeholder`
@@ -11,7 +11,7 @@
 * `select-searchable-page-ios`
 * `select-searchable-page-md`
 * `select-searchable-page-is-multiple`
-* `select-searchable-page-can-reset`
+* `select-searchable-page-can-clear`
 * `select-searchable-page-is-searching`
 
 # Item CSS modifiers
