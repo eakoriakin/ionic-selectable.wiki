@@ -77,6 +77,7 @@
   * [onInfiniteScroll](#oninfinitescroll)
   * [onOpen](#onopen)
   * [onSearch](#onsearch)
+  * [onSearchFail](#onsearchfail)
 * [Errors](#errors)
   * [SelectSearchable is disabled or already closed](#selectsearchable-is-disabled-or-already-closed)
   * [SelectSearchable is disabled or already opened](#selectsearchable-is-disabled-or-already-opened)
@@ -1311,6 +1312,39 @@ TypeScript:
             // Get ports from a storage and stop searching.
             event.component.endSearch();
         });
+    }
+
+## onSearchFail
+Fires when no items have been found.
+
+### Parameters
+**event**
+```
+{
+    component: SelectSearchableComponent,
+    text: string
+}
+```
+An object containing a reference to the component and typed text.
+
+### Demo
+  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages%2Fhome%2Fhome.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        (onSearchFail)="onSearchFail($event)">
+    </select-searchable>
+
+TypeScript:
+
+    onSearchFail(event: {
+        component: SelectSearchableComponent,
+        text: string
+    }) {
+        // Do something.
     }
 
 # Errors
