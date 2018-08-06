@@ -48,7 +48,7 @@
   * [canSearch](#cansearch)
   * [canClear](#canclear)
   * [isMultiple](#ismultiple)
-  * [noItemsFoundText](#noitemsfoundtext)
+  * [searchFailText](#searchfailtext)
   * [okButtonText](#okbuttontext)
   * [placeholder](#placeholder)
   * [clearButtonText](#clearbuttontext)
@@ -698,7 +698,7 @@ View:
         [isMultiple]="true">
     </select-searchable>
 
-## noItemsFoundText
+## searchFailText
 Text to display when no items were found during search.
 
 ### Type
@@ -712,7 +712,7 @@ Text to display when no items were found during search.
 View:
 
     <select-searchable
-        [noItemsFoundText]="'No ports found.'">
+        [searchFailText]="'No ports found.'">
     </select-searchable>
 
 ## okButtonText
