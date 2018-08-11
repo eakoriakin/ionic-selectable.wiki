@@ -6,17 +6,20 @@
   * [Angular Forms - FormControl](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages/home/home.html)
   * [Inside Ionic Modal page](https://stackblitz.com/edit/ionic-select-searchable-inside-modal?file=pages/home/home.html)
   * [Setting initial value](https://stackblitz.com/edit/ionic-select-searchable-initial-value?file=pages/home/home.html)
-  * [Asynchronous search of items](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages%2Fhome%2Fhome.html)
-  * [Ionic InfiniteScroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages%2Fhome%2Fhome.html)
-  * [Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll?file=pages%2Fhome%2Fhome.html)
-  * [Grouping items](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages%2Fhome%2Fhome.html)
-  * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages%2Fhome%2Fhome.html)
-  * [Cascading selection](https://stackblitz.com/edit/ionic-select-searchable-cascading?file=pages%2Fhome%2Fhome.html)
+  * [Asynchronous search of items](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages/home/home.html)
+  * [Ionic InfiniteScroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages/home/home.html)
+  * [Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll?file=pages/home/home.html)
+  * [Grouping items](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages/home/home.html)
+  * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages/home/home.html)
+  * [Cascading selection](https://stackblitz.com/edit/ionic-select-searchable-cascading?file=pages/home/home.html)
+  * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
+  * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-select-searchable-add-item-async?file=pages/home/home.html)
 * [Templates](#templates)
   * [Close button template](#close-button-template)
   * [Title template](#title-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
+  * [Add item template](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
   * [Group template](#group-template)
   * [Group right template](#group-right-template)
   * [Value template](#value-template)
@@ -24,60 +27,79 @@
   * [Message template](#message-template)
   * [Placeholder template](#placeholder-template)
   * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
+  * [Search fail template](https://stackblitz.com/edit/ionic-select-searchable-add-item-on-search-fail?file=pages/home/home.html)
 * Validation
-  * [Required](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages%2Fhome%2Fhome.html)
-  * [Min/max selection](https://stackblitz.com/edit/ionic-select-searchable-min-max-validation?file=pages%2Fhome%2Fhome.html)
+  * [Required](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages/home/home.html)
+  * [Min/max selection](https://stackblitz.com/edit/ionic-select-searchable-min-max-validation?file=pages/home/home.html)
 * [Fields](#fields)
+  * [addButtonText](#addbuttontext)
+  * [canAddItem](#canadditem)
+  * [canClear](#canclear)
+  * [canDeleteItem](#candeleteitem)
+  * [canSaveItem](#cansaveitem)
+  * [canSearch](#cansearch)
+  * [clearButtonText](#clearbuttontext)
   * [closeButtonText](#closebuttontext)
   * [disabledItems](#disableditems)
   * [focusSearchbar](#focussearchbar)
-  * [headerColor](#headercolor)
   * [groupColor](#groupcolor)
   * [groupValueField](#groupvaluefield)
   * [groupTextField](#grouptextfield)
   * [hasInfiniteScroll](#hasinfinitescroll)
+  * [hasSearchText](#hassearchtext)
   * [hasVirtualScroll](#hasvirtualscroll)
+  * [headerColor](#headercolor)
   * [items](#items)
   * [itemsToConfirm](#itemstoconfirm)
   * [isEnabled](#isenabled)
+  * [isMultiple](#ismultiple)
   * [isOkButtonEnabled](#isokbuttonenabled)
   * [isOnSearchEnabled](#isonsearchenabled)
   * [isOpened](#isopened)
+  * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
   * [itemTextField](#itemtextfield)
-  * [canSearch](#cansearch)
-  * [canClear](#canclear)
-  * [isMultiple](#ismultiple)
-  * [searchFailText](#searchfailtext)
   * [okButtonText](#okbuttontext)
   * [placeholder](#placeholder)
-  * [clearButtonText](#clearbuttontext)
   * [searchDebounce](#searchdebounce)
+  * [searchFailText](#searchfailtext)
   * [searchPlaceholder](#searchplaceholder)
+  * [searchText](#searchtext)
   * [shouldStoreItemValue](#shouldstoreitemvalue)
   * [virtualScrollApproxItemHeight](#virtualscrollapproxitemheight)
   * [virtualScrollApproxItemWidth](#virtualscrollapproxitemwidth)
   * [virtualScrollBufferRatio](#virtualscrollbufferratio)
   * [virtualScrollHeaderFn](#virtualscrollheaderfn)
 * [Methods](#methods)
+  * [addItem()](#additem)
   * [close()](#close)
+  * [deleteItem()](#deleteitem)
   * [disableInfiniteScroll()](#disableinfinitescroll)
   * [enableInfiniteScroll()](#enableinfinitescroll)
   * [endInfiniteScroll()](#endinfinitescroll)
+  * [endSearch()](#endsearch)
   * [hasValue()](#hasvalue)
+  * [hideAddItemTemplate()](#hideadditemtemplate)
+  * [hideLoading](#hideloading)
   * [open()](#open)
   * [clear()](#clear)
+  * [search()](#search)
   * [scrollToBottom()](#scrolltobottom)
   * [scrollToTop()](#scrolltotop)
-  * [endSearch()](#endsearch)
+  * [showAddItemTemplate()](#showadditemtemplate)
+  * [showLoading](#showloading)
   * [startSearch()](#startsearch)
 * [Events](#events)
+  * [onAddItem](#onadditem)
+  * [onDeleteItem](#ondeleteitem)
   * [onChange](#onchange)
   * [onClose](#onclose)
   * [onInfiniteScroll](#oninfinitescroll)
   * [onOpen](#onopen)
+  * [onSaveItem](#onsaveitem)
   * [onSearch](#onsearch)
   * [onSearchFail](#onsearchfail)
+  * [onSearchSuccess](#onsearchsuccess)
 * [Errors](#errors)
   * [SelectSearchable is disabled or already closed](#selectsearchable-is-disabled-or-already-closed)
   * [SelectSearchable is disabled or already opened](#selectsearchable-is-disabled-or-already-opened)
@@ -297,6 +319,137 @@ TypeScript:
 
 # Fields
 
+## addButtonText
+Text for Add button.
+
+### Type
+`string`  
+
+### Default value
+`'Add'`
+
+### Example
+
+View:
+
+    <select-searchable
+        addButtonText="Create">
+    </select-searchable>
+
+## canAddItem
+Determines whether to allow adding items.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Demo
+  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        [canAddItem]="true">
+    </select-searchable>
+
+## canClear
+Determines whether to show Clear button.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Demo
+  * [ionic-select-searchable-can-clear](https://stackblitz.com/edit/ionic-select-searchable-can-clear?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        [canClear]="true">
+    </select-searchable>
+
+## canDeleteItem
+Determines whether to allow deleting items.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Demo
+  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        [canDeleteItem]="true">
+    </select-searchable>
+
+## canSaveItem
+Determines whether to allow editing items.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Demo
+  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        [canSaveItem]="true">
+    </select-searchable>
+
+## canSearch
+Determines whether to show Searchbar.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Example
+
+View:
+
+    <select-searchable
+        [canSearch]="true">
+    </select-searchable>
+
+## clearButtonText
+Text for Clear button.
+
+### Type
+`string`  
+
+### Default value
+`'Clear'`
+
+### Example
+
+View:
+
+    <select-searchable
+        clearButtonText="Clear">
+    </select-searchable>
+
 ## closeButtonText
 Text for Close button.  
 **Note**: The field is only applicable to **iOS** platform, on **Android** only Cross icon is displayed.
@@ -328,7 +481,7 @@ A list of items to disable.
 `[]`
 
 ### Demo
-  * [ionic-select-searchable-disabled-items](https://stackblitz.com/edit/ionic-select-searchable-disabled-items?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-disabled-items](https://stackblitz.com/edit/ionic-select-searchable-disabled-items?file=pages/home/home.html)
 
 ### Example
 
@@ -398,7 +551,7 @@ Group property to use as a unique identifier to group items, e.g. `country.id`.
 `null`
 
 ### Demo
-  * [ionic-select-searchable-groups](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-groups](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages/home/home.html)
 
 ### Example
 
@@ -419,7 +572,7 @@ Group property to display, e.g. `country.name`.
 `null`
 
 ### Demo
-  * [ionic-select-searchable-groups](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-groups](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages/home/home.html)
 
 ### Example
 
@@ -427,23 +580,6 @@ View:
 
     <select-searchable
         groupTextField="country.name">
-    </select-searchable>
-
-## headerColor
-Header color on select page. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
-
-### Type
-`string`  
-
-### Default value
-`null`
-
-### Example
-
-View:
-
-    <select-searchable
-        headerColor="primary">
     </select-searchable>
 
 ## hasInfiniteScroll
@@ -461,6 +597,29 @@ Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/co
 
 ### Example
 See [onInfiniteScroll](#oninfinitescroll) event.
+
+## hasSearchText
+Determines whether user has typed something in Searchbar.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    let hasSearchText = this.portComponent.hasSearchText;
 
 ## hasVirtualScroll
 Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/) is enabled.  
@@ -481,6 +640,23 @@ View:
 
     <select-searchable
         [hasVirtualScroll]="true">
+    </select-searchable>
+
+## headerColor
+Header color on select page. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
+
+### Type
+`string`  
+
+### Default value
+`null`
+
+### Example
+
+View:
+
+    <select-searchable
+        headerColor="primary">
     </select-searchable>
 
 ## items
@@ -555,6 +731,26 @@ View:
         [isEnabled]="false">
     </select-searchable>
 
+## isMultiple
+Determines whether multiple items can be selected.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Demo
+  * [ionic-select-searchable-is-multiple](https://stackblitz.com/edit/ionic-select-searchable-is-multiple?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        [isMultiple]="true">
+    </select-searchable>
+
 ## isOkButtonEnabled
 Determines whether OK button is enabled.
 
@@ -606,6 +802,23 @@ TypeScript:
 
     let isOpened = this.portComponent.isOpened;
 
+## isSearching
+Determines whether search is running.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Example
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    let isSearching = this.portComponent.isSearching;
+
 ## itemValueField
 Item property to use as a unique identifier, e.g, `id`.  
 **Note**: `items` should be an object array.
@@ -640,80 +853,6 @@ View:
 
     <select-searchable
         itemTextField="name">
-    </select-searchable>
-
-## canSearch
-Determines whether to show Searchbar.
-
-### Type
-`boolean`
-
-### Default value
-`false`
-
-### Example
-
-View:
-
-    <select-searchable
-        [canSearch]="true">
-    </select-searchable>
-
-## canClear
-Determines whether to show Clear button.
-
-### Type
-`boolean`
-
-### Default value
-`false`
-
-### Demo
-  * [ionic-select-searchable-can-clear](https://stackblitz.com/edit/ionic-select-searchable-can-clear?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable
-        [canClear]="true">
-    </select-searchable>
-
-## isMultiple
-Determines whether multiple items can be selected.
-
-### Type
-`boolean`
-
-### Default value
-`false`
-
-### Demo
-  * [ionic-select-searchable-is-multiple](https://stackblitz.com/edit/ionic-select-searchable-is-multiple?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable
-        [isMultiple]="true">
-    </select-searchable>
-
-## searchFailText
-Text to display when no items were found during search.
-
-### Type
-`string`  
-
-### Default value
-`'No items found.'`
-
-### Example
-
-View:
-
-    <select-searchable
-        [searchFailText]="'No ports found.'">
     </select-searchable>
 
 ## okButtonText
@@ -753,23 +892,6 @@ View:
         placeholder="Port">
     </select-searchable>
 
-## clearButtonText
-Text for Clear button.
-
-### Type
-`string`  
-
-### Default value
-`'Clear'`
-
-### Example
-
-View:
-
-    <select-searchable
-        clearButtonText="Clear">
-    </select-searchable>
-
 ## searchDebounce
 How long, in milliseconds, to wait to filter items or to trigger `onSearch` event after each keystroke.
 
@@ -785,6 +907,23 @@ View:
 
     <select-searchable
         [searchDebounce]="1000">
+    </select-searchable>
+
+## searchFailText
+Text to display when no items were found during search.
+
+### Type
+`string`  
+
+### Default value
+`'No items found.'`
+
+### Example
+
+View:
+
+    <select-searchable
+        [searchFailText]="'No ports found.'">
     </select-searchable>
 
 ## searchPlaceholder
@@ -804,6 +943,29 @@ View:
         searchPlaceholder="Enter port name">
     </select-searchable>
 
+## searchText
+Returns search text typed by the user in Searchbar.
+
+### Type
+`string`
+
+### Default value
+`''`
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    let searchText = this.portComponent.searchText;
+
 ## shouldStoreItemValue
 Determines whether item value only should be stored in `ngModel`, not the entire item.  
 **Note**: Item value is defined by `itemValueField`.
@@ -815,7 +977,7 @@ Determines whether item value only should be stored in `ngModel`, not the entire
 `false`
 
 ### Demo
-  * [ionic-select-searchable-should-store-item-value](https://stackblitz.com/edit/ionic-select-searchable-should-store-item-value?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-should-store-item-value](https://stackblitz.com/edit/ionic-select-searchable-should-store-item-value?file=pages/home/home.html)
 
 ### Example
 
@@ -891,7 +1053,7 @@ See Ionic VirtualScroll [bufferRatio](https://ionicframework.com/docs/api/compon
 `null`
 
 ### Demo
-  * [ionic-select-searchable-virtual-scroll-groups](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-virtual-scroll-groups](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages/home/home.html)
 
 ### Example
 
@@ -912,6 +1074,17 @@ TypeScript:
     }
 
 # Methods
+
+## addItem()
+Adds item.  
+**Note**: If you want an item to be added to the original array as well use two-way data binding syntax on `[(items)]` field.
+
+### Returns
+`Promise<any>`  
+Promise that resolves after item has been added.
+
+### Demo
+  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
 
 ## close()
 Closes select page.
@@ -936,11 +1109,22 @@ TypeScript:
         this.portComponent.close();
     }
 
+## deleteItem()
+Deletes item.  
+**Note**: If you want an item to be deleted from the original array as well use two-way data binding syntax on `[(items)]` field.
+
+### Returns
+`Promise<any>`  
+Promise that resolves after item has been deleted.
+
+### Demo
+  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
+
 ## disableInfiniteScroll()
 Disables infinite scroll.
 
 ### Demo
-  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -962,7 +1146,7 @@ TypeScript:
 Enables infinite scroll.
 
 ### Demo
-  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -984,7 +1168,7 @@ TypeScript:
 Ends infinite scroll.
 
 ### Demo
-  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -1000,6 +1184,33 @@ TypeScript:
 
     close() {
         this.portComponent.endInfiniteScroll();
+    }
+
+## endSearch()
+Ends search process by hiding loading spinner and refreshing items.  
+Use it together with `onSearch` event to indicate search end.
+
+### Demo
+  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        (onSearch)="searchPorts($event)">
+    </select-searchable>
+
+TypeScript:
+
+    searchPorts(event: {
+        component: SelectSearchableComponent,
+        text: string
+    }) {
+        event.component.startSearch();
+
+        // Get ports from a storage and stop searching.
+        event.component.endSearch();
     }
 
 ## hasValue()
@@ -1022,6 +1233,44 @@ TypeScript:
 
     hasValue() {
         this.portComponent.hasValue();
+    }
+
+## hideAddItemTemplate()
+Hides `selectSearchableAddItemTemplate`.
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    hideAddItemTemplate() {
+        this.portComponent.hideAddItemTemplate();
+    }
+
+## hideLoading()
+Hides loading spinner.
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    hideLoading() {
+        this.portComponent.hideLoading();
     }
 
 ## open()
@@ -1064,6 +1313,31 @@ TypeScript:
 
     clear() {
         this.portComponent.clear();
+    }
+
+## search()
+Triggers search of items.  
+**Note**: `canSearch` has to be enabled.
+
+### Parameters
+**text**
+`string`  
+Text to search items by.
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    search(text: string) {
+        this.portComponent.search(text);
     }
 
 ## scrollToBottom()
@@ -1115,31 +1389,42 @@ TypeScript:
         this.portComponent.scrollToTop();
     }
 
-## endSearch()
-Ends search process by hiding loading spinner and refreshing items.  
-Use it together with `onSearch` event to indicate search end.
-
-### Demo
-  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages%2Fhome%2Fhome.html)
+## showAddItemTemplate()
+Shows `selectSearchableAddItemTemplate`.
 
 ### Example
 
 View:
 
     <select-searchable
-        (onSearch)="searchPorts($event)">
+        #portComponent>
     </select-searchable>
 
 TypeScript:
 
-    searchPorts(event: {
-        component: SelectSearchableComponent,
-        text: string
-    }) {
-        event.component.startSearch();
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
 
-        // Get ports from a storage and stop searching.
-        event.component.endSearch();
+    showAddItemTemplate() {
+        this.portComponent.showAddItemTemplate();
+    }
+
+## showLoading()
+Shows loading spinner.
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    showLoading() {
+        this.portComponent.showLoading();
     }
 
 ## startSearch()
@@ -1147,7 +1432,7 @@ Starts search process by showing loading spinner.
 Use it together with `onSearch` event to indicate search start.
 
 ### Demo
-  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages/home/home.html)
 
 ### Example
 
@@ -1170,6 +1455,74 @@ TypeScript:
     }
 
 # Events
+
+## onAddItem
+
+Fires when the user has clicked Add item button.  
+When the button has been clicked `selectSearchableAddItemTemplate` will be shown. Use the template to create a form to add item.  
+**Note**: `canAddItem` has to be enabled.
+
+### Parameters
+**event**
+```
+{
+    component: SelectSearchableComponent
+}
+```
+An object containing a reference to the component.
+
+### Demo
+  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        (onAddItem)="onAddPort($event)">
+    </select-searchable>
+
+TypeScript:
+
+    onAddPort(event: {
+        component: SelectSearchableComponent
+    }) {
+        // Add port.
+    }
+
+## onDeleteItem
+
+Fires when the user has clicked Delete item button.  
+**Note**: `canDeleteItem` has to be enabled.
+
+### Parameters
+**event**
+```
+{
+    component: SelectSearchableComponent,
+    item: any
+}
+```
+An object containing a reference to the component and a selected item.
+
+### Demo
+  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        (onDeleteItem)="onDeletePort($event)">
+    </select-searchable>
+
+TypeScript:
+
+    onDeletePort(event: {
+        component: SelectSearchableComponent
+    }) {
+        // Delete port.
+    }
 
 ## onChange
 Fires when the user has selected item/s.
@@ -1270,6 +1623,41 @@ TypeScript:
 
     }
 
+## onSaveItem
+
+Fires when the user has clicked Edit item button.  
+When the button has been clicked `selectSearchableAddItemTemplate` will be shown. Use the template to create a form to edit item.  
+**Note**: `canSaveItem` has to be enabled.
+
+### Parameters
+**event**
+```
+{
+    component: SelectSearchableComponent,
+    item: any
+}
+```
+An object containing a reference to the component and a selected item.
+
+### Demo
+  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        (onSaveItem)="onSavePort($event)">
+    </select-searchable>
+
+TypeScript:
+
+    onSavePort(event: {
+        component: SelectSearchableComponent
+    }) {
+        // Save port.
+    }
+
 ## onSearch
 Fires when the user is typing in Searchbar.  
 **Note**: `canSearch` and `isOnSearchEnabled` has to be enabled.
@@ -1285,7 +1673,7 @@ Fires when the user is typing in Searchbar.
 An object containing a reference to the component and typed text.
 
 ### Demo
-  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages/home/home.html)
 
 ### Example
 
@@ -1328,7 +1716,7 @@ Fires when no items have been found.
 An object containing a reference to the component and typed text.
 
 ### Demo
-  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages%2Fhome%2Fhome.html)
+  * [ionic-select-searchable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-select-searchable-add-item-on-search-fail?file=pages/home/home.html)
 
 ### Example
 
@@ -1341,6 +1729,39 @@ View:
 TypeScript:
 
     onSearchFail(event: {
+        component: SelectSearchableComponent,
+        text: string
+    }) {
+        // Do something.
+    }
+
+## onSearchSuccess
+Fires when some items have been found.
+
+### Parameters
+**event**
+```
+{
+    component: SelectSearchableComponent,
+    text: string
+}
+```
+An object containing a reference to the component and typed text.
+
+### Demo
+  * [ionic-select-searchable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-select-searchable-add-item-on-search-fail?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable
+        (onSearchSuccess)="onSearchSuccess($event)">
+    </select-searchable>
+
+TypeScript:
+
+    onSearchSuccess(event: {
         component: SelectSearchableComponent,
         text: string
     }) {
