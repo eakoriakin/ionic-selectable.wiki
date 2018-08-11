@@ -1,4 +1,4 @@
-* [Usage](#usage)
+* [Use cases](#use-cases)
   * [Basic](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
   * [Array of objects](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
   * [Array of primitive types](https://stackblitz.com/edit/ionic-select-searchable-primitive-types?file=pages/home/home.html)
