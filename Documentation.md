@@ -14,6 +14,8 @@
   * [Cascading selection](https://stackblitz.com/edit/ionic-select-searchable-cascading?file=pages/home/home.html)
   * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
   * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-select-searchable-add-item-async?file=pages/home/home.html)
+  * [Adding item when search fails](https://stackblitz.com/edit/ionic-select-searchable-add-item-on-search-fail?file=pages/home/home.html)
+  * [Adding item asynchronously when search fails](https://stackblitz.com/edit/ionic-select-searchable-add-item-on-search-fail-async?file=pages/home/home.html)
 * [Templates](#templates)
   * [Close button template](#close-button-template)
   * [Title template](#title-template)
