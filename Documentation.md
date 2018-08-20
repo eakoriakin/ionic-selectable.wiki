@@ -74,6 +74,7 @@
   * [virtualScrollHeaderFn](#virtualscrollheaderfn)
 * [Methods](#methods)
   * [addItem()](#additem)
+  * [clear()](#clear)
   * [close()](#close)
   * [deleteItem()](#deleteitem)
   * [disableInfiniteScroll()](#disableinfinitescroll)
@@ -84,7 +85,6 @@
   * [hideAddItemTemplate()](#hideadditemtemplate)
   * [hideLoading()](#hideloading)
   * [open()](#open)
-  * [clear()](#clear)
   * [search()](#search)
   * [scrollToBottom()](#scrolltobottom)
   * [scrollToTop()](#scrolltotop)
@@ -1088,6 +1088,25 @@ Promise that resolves after item has been added.
 ### Demo
   * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
 
+## clear()
+Clears value.
+
+### Example
+
+View:
+
+    <select-searchable
+        #portComponent>
+    </select-searchable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+
+    clear() {
+        this.portComponent.clear();
+    }
+
 ## close()
 Closes select page.
 
@@ -1296,25 +1315,6 @@ TypeScript:
 
     open() {
         this.portComponent.open();
-    }
-
-## clear()
-Clears value.
-
-### Example
-
-View:
-
-    <select-searchable
-        #portComponent>
-    </select-searchable>
-
-TypeScript:
-
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
-
-    clear() {
-        this.portComponent.clear();
     }
 
 ## search()
