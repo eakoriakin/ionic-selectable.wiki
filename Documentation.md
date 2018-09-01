@@ -324,7 +324,7 @@ TypeScript:
 # Fields
 
 ## addButtonText
-Add button text.
+Text for Add button.
 
 ### Type
 `string`  
