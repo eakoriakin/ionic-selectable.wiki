@@ -824,7 +824,7 @@ TypeScript:
     let isSearching = this.portComponent.isSearching;
 
 ## itemValueField
-Item property to use as a unique identifier, e.g, `id`.  
+Item property to use as a unique identifier, e.g, `'id'`.  
 **Note**: `items` should be an object array.
 
 ### Type
