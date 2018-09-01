@@ -914,7 +914,7 @@ View:
     </select-searchable>
 
 ## searchFailText
-Text to display when no items were found during search.
+Text to display when no items have been found during search.
 
 ### Type
 `string`  
