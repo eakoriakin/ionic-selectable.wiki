@@ -112,7 +112,7 @@
 # Templates
 
 ## Close button template
-A template to render Close button on select page.
+A template to render Close button.
 
 ### Demo
   * [ionic-select-searchable-close-button-template](https://stackblitz.com/edit/ionic-select-searchable-close-button-template?file=pages/home/home.html)
@@ -128,7 +128,7 @@ View:
     </select-searchable>
 
 ## Title template
-A template to render title on select page.  
+A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
 
 ### Demo
@@ -324,7 +324,7 @@ TypeScript:
 # Fields
 
 ## addButtonText
-Text for Add button.
+Add button text.
 
 ### Type
 `string`  
@@ -438,7 +438,7 @@ View:
     </select-searchable>
 
 ## clearButtonText
-Text for Clear button.
+Clear button text.
 
 ### Type
 `string`  
@@ -455,7 +455,7 @@ View:
     </select-searchable>
 
 ## closeButtonText
-Text for Close button.  
+Close button text.  
 The field is only applicable to **iOS** platform, on **Android** only Cross icon is displayed.
 
 ### Type
@@ -511,7 +511,7 @@ TypeScript:
     }
 
 ## focusSearchbar
-Determines whether searchbar should receive focus when select page is opened.
+Determines whether Searchbar should receive focus when Select page is opened.
 
 ### Type
 `boolean`
@@ -528,7 +528,7 @@ View:
     </select-searchable>
 
 ## groupColor
-Group color on select page. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
+Group color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
 
 ### Type
 `string`  
@@ -647,7 +647,7 @@ View:
     </select-searchable>
 
 ## headerColor
-Header color on select page. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
+Header color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
 
 ### Type
 `string`  
@@ -860,7 +860,7 @@ View:
     </select-searchable>
 
 ## okButtonText
-Text for OK button.
+OK button text.
 
 ### Type
 `string`  
@@ -1110,11 +1110,11 @@ TypeScript:
     }
 
 ## close()
-Closes select page.
+Closes Select page.
 
 ### Returns
 `Promise<any>`  
-Promise that resolves after select page has been closed.
+Promise that resolves after Select page has been closed.
 
 ### Example
 
@@ -1297,11 +1297,11 @@ TypeScript:
     }
 
 ## open()
-Opens select page.
+Opens Select page.
 
 ### Returns
 `Promise<any>`  
-Promise that resolves after select page has been opened.
+Promise that resolves after Select page has been opened.
 
 ### Example
 
@@ -1345,7 +1345,7 @@ TypeScript:
     }
 
 ## scrollToBottom()
-Scrolls to the bottom of select page content.
+Scrolls to the bottom of Select page content.
 
 ### Returns
 `Promise<any>`  
@@ -1368,7 +1368,7 @@ TypeScript:
     }
 
 ## scrollToTop()
-Scrolls to the top of select page content.
+Scrolls to the top of Select page content.
 
 ### Returns
 `Promise<any>`  
@@ -1559,7 +1559,7 @@ TypeScript:
     }
 
 ## onClose
-Fires when the user has closed select page.
+Fires when the user has closed Select page.
 
 ### Parameters
 **event**
@@ -1602,7 +1602,7 @@ An object containing a reference to the component and infinite scroll.
   * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages/home/home.html)
 
 ## onOpen
-Fires when the user has opened select page.
+Fires when the user has opened Select page.
 
 ### Parameters
 **event**
