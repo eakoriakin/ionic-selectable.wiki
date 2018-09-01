@@ -324,7 +324,7 @@ TypeScript:
 # Fields
 
 ## addButtonText
-Gets or sets Add button text.
+Add button text.
 
 ### Type
 `string`  
@@ -948,7 +948,7 @@ View:
     </select-searchable>
 
 ## searchText
-Gets text that the user has typed in Searchbar.
+Text that the user has typed in Searchbar.
 
 ### Type
 `string`
