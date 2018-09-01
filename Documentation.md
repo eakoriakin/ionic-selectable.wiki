@@ -603,7 +603,7 @@ Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/co
 See [onInfiniteScroll](#oninfinitescroll) event.
 
 ## hasSearchText
-Determines whether user has typed something in Searchbar.
+Determines whether user has typed anything in Searchbar.
 
 ### Type
 `boolean`
