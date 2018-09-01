@@ -790,7 +790,7 @@ View:
     </select-searchable>
 
 ## isOpened
-Determines whether the component is opened.
+Determines whether Select page is opened.
 
 ### Type
 `boolean`
