@@ -456,7 +456,7 @@ View:
 
 ## closeButtonText
 Text for Close button.  
-**Note**: The field is only applicable to **iOS** platform, on **Android** only Cross icon is displayed.
+The field is only applicable to **iOS** platform, on **Android** only Cross icon is displayed.
 
 ### Type
 `string`  
