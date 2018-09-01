@@ -948,7 +948,7 @@ View:
     </select-searchable>
 
 ## searchText
-Returns text that the user has typed in Searchbar.
+Gets text that the user has typed in Searchbar.
 
 ### Type
 `string`
