@@ -566,7 +566,7 @@ View:
     </select-searchable>
 
 ## groupTextField
-Group property to display, e.g. `country.name`.  
+Group property to display, e.g. `'country.name'`.  
 **Note**: `items` should be an object array.
 
 ### Type
