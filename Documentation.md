@@ -842,7 +842,7 @@ View:
     </select-searchable>
 
 ## itemTextField
-Item property to display.  
+Item property to display, e.g, `'name'`.  
 **Note**: `items` should be an object array.
 
 ### Type
