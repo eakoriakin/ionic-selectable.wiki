@@ -1048,13 +1048,10 @@ View:
 
 ## virtualScrollHeaderFn
 
-See Ionic VirtualScroll [bufferRatio](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
+See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
 
 ### Type
 `Function`  
-
-### Default value
-`null`
 
 ### Demo
   * [ionic-select-searchable-virtual-scroll-groups](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages/home/home.html)
