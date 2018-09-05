@@ -1499,7 +1499,7 @@ Fires when the user has clicked Delete item button.
 **Note**: `canDeleteItem` has to be enabled.
 
 ### Type
-`EventEmitter<{ component: IonicSelectableComponent, item: any }>`
+`EventEmitter<{ component: SelectSearchableComponent, item: any }>`
 
 ### Demo
   * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
