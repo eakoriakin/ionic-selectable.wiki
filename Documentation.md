@@ -1523,15 +1523,8 @@ TypeScript:
 ## onChange
 Fires when the user has selected item/s.
 
-### Parameters
-**event**
-```
-{
-    component: SelectSearchableComponent,
-    value: any
-}
-```
-An object containing a reference to the component and a selected value.
+### Type
+`EventEmitter<{ component: SelectSearchableComponent, value: any }>`
 
 ### Example
 
