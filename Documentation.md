@@ -1568,13 +1568,9 @@ TypeScript:
 ## onClose
 Fires when the user has closed Select page.
 
-### Parameters
-**event**
-```
-{
-    component: SelectSearchableComponent
-}
-```
+### Type
+`EventEmitter<{ component: IonicSelectableComponent }>`
+
 An object containing a reference to the component.
 
 ### Example
