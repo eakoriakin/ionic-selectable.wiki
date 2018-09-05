@@ -1087,7 +1087,7 @@ Item to add.
 
 ### Returns
 `Promise<any>`  
-Promise that resolves after item has been added.
+Promise that resolves when item has been added.
 
 ### Demo
   * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
@@ -1116,7 +1116,7 @@ Closes Select page.
 
 ### Returns
 `Promise<any>`  
-Promise that resolves after Select page has been closed.
+Promise that resolves when Select page has been closed.
 
 ### Example
 
@@ -1145,7 +1145,7 @@ Item to delete.
 
 ### Returns
 `Promise<any>`  
-Promise that resolves after item has been deleted.
+Promise that resolves when item has been deleted.
 
 ### Demo
   * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
@@ -1308,7 +1308,7 @@ Opens Select page.
 
 ### Returns
 `Promise<any>`  
-Promise that resolves after Select page has been opened.
+Promise that resolves when Select page has been opened.
 
 ### Example
 
@@ -1356,7 +1356,7 @@ Scrolls to the bottom of Select page content.
 
 ### Returns
 `Promise<any>`  
-Promise that resolves after scroll has been completed.
+Promise that resolves when scroll has been completed.
 
 ### Example
 
@@ -1379,7 +1379,7 @@ Scrolls to the top of Select page content.
 
 ### Returns
 `Promise<any>`  
-Promise that resolves after scroll has been completed.
+Promise that resolves when scroll has been completed.
 
 ### Demo
   * [ionic-select-searchable-scroll-to-top](https://stackblitz.com/edit/ionic-select-searchable-scroll-to-top?file=pages/home/home.html)
