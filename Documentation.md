@@ -1247,7 +1247,7 @@ TypeScript:
 Determines whether any item has been selected.
 
 ### Returns
-`boolean`
+`boolean` A boolean determining whether any item has been selected.
 
 ### Example
 
