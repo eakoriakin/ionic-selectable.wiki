@@ -1600,20 +1600,12 @@ TypeScript:
     }
 
 ## onSaveItem
-
 Fires when the user has clicked Edit item button.  
 When the button has been clicked `selectSearchableAddItemTemplate` will be shown. Use the template to create a form to edit item.  
 **Note**: `canSaveItem` has to be enabled.
 
-### Parameters
-**event**
-```
-{
-    component: SelectSearchableComponent,
-    item: any
-}
-```
-An object containing a reference to the component and a selected item.
+### Type
+`EventEmitter<{ component: SelectSearchableComponent, item: any }>`
 
 ### Demo
   * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
