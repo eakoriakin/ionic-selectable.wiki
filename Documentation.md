@@ -1217,7 +1217,7 @@ TypeScript:
     }
 
 ## endSearch()
-Ends search process by hiding loading spinner and refreshing items.  
+Ends search process by hiding Loading spinner and refreshing items.  
 Use it together with `onSearch` event to indicate search end.
 
 ### Demo
@@ -1285,7 +1285,7 @@ TypeScript:
     }
 
 ## hideLoading()
-Hides loading spinner.
+Hides Loading spinner.
 
 ### Example
 
@@ -1420,7 +1420,7 @@ TypeScript:
     }
 
 ## showLoading()
-Shows loading spinner.
+Shows Loading spinner.
 
 ### Example
 
@@ -1439,7 +1439,7 @@ TypeScript:
     }
 
 ## startSearch()
-Starts search process by showing loading spinner.  
+Starts search process by showing Loading spinner.  
 Use it together with `onSearch` event to indicate search start.
 
 ### Demo
