@@ -1571,8 +1571,6 @@ Fires when the user has closed Select page.
 ### Type
 `EventEmitter<{ component: IonicSelectableComponent }>`
 
-An object containing a reference to the component.
-
 ### Example
 
 View:
