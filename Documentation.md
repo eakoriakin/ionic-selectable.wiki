@@ -1567,15 +1567,8 @@ TypeScript:
 Fires when the user has scrolled to the end of the list.  
 **Note**: `hasInfiniteScroll` has to be enabled.
 
-### Parameters
-**event**
-```
-{
-    component: SelectSearchableComponent,
-    text: string
-}
-```
-An object containing a reference to the component and infinite scroll.
+### Type
+`EventEmitter<{ component: SelectSearchableComponent, text: string }>`
 
 ### Demo
   * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages/home/home.html)
