@@ -1666,15 +1666,8 @@ TypeScript:
 ## onSearchFail
 Fires when no items have been found.
 
-### Parameters
-**event**
-```
-{
-    component: SelectSearchableComponent,
-    text: string
-}
-```
-An object containing a reference to the component and typed text.
+### Type
+`EventEmitter<{ component: SelectSearchableComponent, text: string }>`
 
 ### Demo
   * [ionic-select-searchable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-select-searchable-add-item-on-search-fail?file=pages/home/home.html)
@@ -1700,14 +1693,7 @@ TypeScript:
 Fires when some items have been found.
 
 ### Parameters
-**event**
-```
-{
-    component: SelectSearchableComponent,
-    text: string
-}
-```
-An object containing a reference to the component and typed text.
+`EventEmitter<{ component: SelectSearchableComponent, text: string }>`
 
 ### Demo
   * [ionic-select-searchable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-select-searchable-add-item-on-search-fail?file=pages/home/home.html)
