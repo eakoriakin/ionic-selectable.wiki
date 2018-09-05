@@ -1630,15 +1630,8 @@ TypeScript:
 Fires when the user is typing in Searchbar.  
 **Note**: `canSearch` and `isOnSearchEnabled` has to be enabled.
 
-### Parameters
-**event**
-```
-{
-    component: SelectSearchableComponent,
-    text: string
-}
-```
-An object containing a reference to the component and typed text.
+### Type
+`EventEmitter<{ component: SelectSearchableComponent, text: string }>`
 
 ### Demo
   * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-select-searchable-on-search?file=pages/home/home.html)
