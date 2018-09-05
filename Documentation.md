@@ -1080,6 +1080,11 @@ TypeScript:
 Adds item.  
 **Note**: If you want an item to be added to the original array as well use two-way data binding syntax on `[(items)]` field.
 
+### Parameters
+**item**
+`any`  
+Item to add.
+
 ### Returns
 `Promise<any>`  
 Promise that resolves after item has been added.
