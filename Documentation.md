@@ -1473,14 +1473,8 @@ Fires when the user has clicked Add item button.
 When the button has been clicked `selectSearchableAddItemTemplate` will be shown. Use the template to create a form to add item.  
 **Note**: `canAddItem` has to be enabled.
 
-### Parameters
-**event**
-```
-{
-    component: SelectSearchableComponent
-}
-```
-An object containing a reference to the component.
+### Type
+`EventEmitter<{ component: SelectSearchableComponent }>`
 
 ### Demo
   * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
@@ -1569,7 +1563,7 @@ TypeScript:
 Fires when the user has closed Select page.
 
 ### Type
-`EventEmitter<{ component: IonicSelectableComponent }>`
+`EventEmitter<{ component: SelectSearchableComponent }>`
 
 ### Example
 
