@@ -1138,6 +1138,11 @@ TypeScript:
 Deletes item.  
 **Note**: If you want an item to be deleted from the original array as well use two-way data binding syntax on `[(items)]` field.
 
+### Parameters
+**item**
+`any`  
+Item to delete.
+
 ### Returns
 `Promise<any>`  
 Promise that resolves after item has been deleted.
