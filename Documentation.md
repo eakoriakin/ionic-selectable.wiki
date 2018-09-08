@@ -332,7 +332,7 @@ TypeScript:
         return ports.map(port => port.name).join(', ');
     }
 
-* Validation
+# Validation
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
   * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-min-max-validation?file=pages/home/home.html)
 
