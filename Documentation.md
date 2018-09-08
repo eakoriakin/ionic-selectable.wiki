@@ -11,7 +11,7 @@
   * [Ionic VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
   * [Cascading selection](https://stackblitz.com/edit/ionic-selectable-cascading?file=pages/home/home.html)
   * [Disabling items](https://stackblitz.com/edit/ionic-selectable-disabled-items?file=pages/home/home.html)
-* Grouping
+* [Grouping](#grouping)
   * [Grouping items](https://stackblitz.com/edit/ionic-selectable-groups?file=pages/home/home.html)
   * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll-groups?file=pages/home/home.html)
 * Editing
@@ -109,6 +109,10 @@
   * [SelectSearchable is disabled or already closed](#selectsearchable-is-disabled-or-already-closed)
   * [SelectSearchable is disabled or already opened](#selectsearchable-is-disabled-or-already-opened)
   * [SelectSearchable content cannot be scrolled](#selectsearchable-content-cannot-be-scrolled)
+
+# Grouping
+  * [Grouping items](https://stackblitz.com/edit/ionic-selectable-groups?file=pages/home/home.html)
+  * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll-groups?file=pages/home/home.html)
 
 # Templates
 
