@@ -1,8 +1,8 @@
 * Use cases
-  * [Basic](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
-  * [Array of objects](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
+  * [Basic](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
+  * [Array of objects](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
   * [Array of primitive types](https://stackblitz.com/edit/ionic-select-searchable-primitive-types?file=pages/home/home.html)
-  * [Angular Forms - ngModal](https://stackblitz.com/edit/ionic-select-searchable-basic?file=pages/home/home.html)
+  * [Angular Forms - ngModal](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
   * [Angular Forms - FormControl](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages/home/home.html)
   * [Inside Ionic Modal page](https://stackblitz.com/edit/ionic-select-searchable-inside-modal?file=pages/home/home.html)
   * [Setting initial value](https://stackblitz.com/edit/ionic-select-searchable-initial-value?file=pages/home/home.html)
