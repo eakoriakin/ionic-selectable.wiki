@@ -116,7 +116,7 @@
 A template to render Close button.
 
 ### Demo
-  * [ionic-select-searchable-close-button-template](https://stackblitz.com/edit/ionic-selectable-close-button-template?file=pages/home/home.html)
+  * [ionic-selectable-close-button-template](https://stackblitz.com/edit/ionic-selectable-close-button-template?file=pages/home/home.html)
 
 ### Example
 
@@ -133,7 +133,7 @@ A template to render title.
 **Note**: If title template is not set, title will be taken from `ion-label`.
 
 ### Demo
-  * [ionic-select-searchable-title-template](https://stackblitz.com/edit/ionic-selectable-title-template?file=pages/home/home.html)
+  * [ionic-selectable-title-template](https://stackblitz.com/edit/ionic-selectable-title-template?file=pages/home/home.html)
 
 ### Example
 
@@ -149,7 +149,7 @@ View:
 A template to render items.
 
 ### Demo
-  * [ionic-select-searchable-item-template](https://stackblitz.com/edit/ionic-selectable-item-template?file=pages/home/home.html)
+  * [ionic-selectable-item-template](https://stackblitz.com/edit/ionic-selectable-item-template?file=pages/home/home.html)
 
 ### Example
 
@@ -165,7 +165,7 @@ View:
 A template to render the right part of items.
 
 ### Demo
-  * [ionic-select-searchable-item-right-template](https://stackblitz.com/edit/ionic-selectable-item-right-template?file=pages/home/home.html)
+  * [ionic-selectable-item-right-template](https://stackblitz.com/edit/ionic-selectable-item-right-template?file=pages/home/home.html)
 
 ### Example
 
@@ -192,7 +192,7 @@ A template to render groups.
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
 
 ### Demo
-  * [ionic-select-searchable-group-template](https://stackblitz.com/edit/ionic-selectable-group-template?file=pages/home/home.html)
+  * [ionic-selectable-group-template](https://stackblitz.com/edit/ionic-selectable-group-template?file=pages/home/home.html)
 
 ### Example
 
@@ -219,7 +219,7 @@ A template to render the right part of groups.
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
 
 ### Demo
-  * [ionic-select-searchable-group-right-template](https://stackblitz.com/edit/ionic-selectable-group-right-template?file=pages/home/home.html)
+  * [ionic-selectable-group-right-template](https://stackblitz.com/edit/ionic-selectable-group-right-template?file=pages/home/home.html)
 
 ### Example
 
@@ -235,7 +235,7 @@ View:
 A template to render value.
 
 ### Demo
-  * [ionic-select-searchable-value-template](https://stackblitz.com/edit/ionic-selectable-value-template?file=pages/home/home.html)
+  * [ionic-selectable-value-template](https://stackblitz.com/edit/ionic-selectable-value-template?file=pages/home/home.html)
 
 ### Example
 
@@ -251,7 +251,7 @@ View:
 A template to render message.
 
 ### Demo
-  * [ionic-select-searchable-message-template](https://stackblitz.com/edit/ionic-selectable-message-template?file=pages/home/home.html)
+  * [ionic-selectable-message-template](https://stackblitz.com/edit/ionic-selectable-message-template?file=pages/home/home.html)
 
 ### Example
 
@@ -267,7 +267,7 @@ View:
 A template to render placeholder.
 
 ### Demo
-  * [ionic-select-searchable-placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
+  * [ionic-selectable-placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
 
 ### Example
 
@@ -283,7 +283,7 @@ View:
 A template to render multiple values.
 
 ### Demo
-  * [ionic-select-searchable-multiple-values-template](https://stackblitz.com/edit/ionic-selectable-multiple-values-template?file=pages/home/home.html)
+  * [ionic-selectable-multiple-values-template](https://stackblitz.com/edit/ionic-selectable-multiple-values-template?file=pages/home/home.html)
 
 ### Example
 
@@ -301,7 +301,7 @@ View:
 ## Displaying multiple values in single line with ellipsis
 
 ### Demo
-  * [ionic-select-searchable-multiple-values-ellipsis-template](https://stackblitz.com/edit/ionic-selectable-multiple-values-ellipsis-template?file=pages/home/home.html)
+  * [ionic-selectable-multiple-values-ellipsis-template](https://stackblitz.com/edit/ionic-selectable-multiple-values-ellipsis-template?file=pages/home/home.html)
 
 ### Example
 
@@ -351,7 +351,7 @@ Determines whether to allow adding items.
 `false`
 
 ### Demo
-  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
 
 ### Example
 
@@ -371,7 +371,7 @@ Determines whether to show Clear button.
 `false`
 
 ### Demo
-  * [ionic-select-searchable-can-clear](https://stackblitz.com/edit/ionic-selectable-can-clear?file=pages/home/home.html)
+  * [ionic-selectable-can-clear](https://stackblitz.com/edit/ionic-selectable-can-clear?file=pages/home/home.html)
 
 ### Example
 
@@ -391,7 +391,7 @@ Determines whether to allow deleting items.
 `false`
 
 ### Demo
-  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
 
 ### Example
 
@@ -411,7 +411,7 @@ Determines whether to allow editing items.
 `false`
 
 ### Demo
-  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
 
 ### Example
 
@@ -466,7 +466,7 @@ The field is only applicable to **iOS** platform, on **Android** only Cross icon
 `'Cancel'`
 
 ### Demo
-  * [ionic-select-searchable-close-button-text](https://stackblitz.com/edit/ionic-selectable-close-button-text?file=pages/home/home.html)
+  * [ionic-selectable-close-button-text](https://stackblitz.com/edit/ionic-selectable-close-button-text?file=pages/home/home.html)
 
 ### Example
 
@@ -486,7 +486,7 @@ A list of items to disable.
 `[]`
 
 ### Demo
-  * [ionic-select-searchable-disabled-items](https://stackblitz.com/edit/ionic-selectable-disabled-items?file=pages/home/home.html)
+  * [ionic-selectable-disabled-items](https://stackblitz.com/edit/ionic-selectable-disabled-items?file=pages/home/home.html)
 
 ### Example
 
@@ -556,7 +556,7 @@ Group property to use as a unique identifier to group items, e.g. `'country.id'`
 `null`
 
 ### Demo
-  * [ionic-select-searchable-groups](https://stackblitz.com/edit/ionic-selectable-groups?file=pages/home/home.html)
+  * [ionic-selectable-groups](https://stackblitz.com/edit/ionic-selectable-groups?file=pages/home/home.html)
 
 ### Example
 
@@ -577,7 +577,7 @@ Group property to display, e.g. `'country.name'`.
 `null`
 
 ### Demo
-  * [ionic-select-searchable-groups](https://stackblitz.com/edit/ionic-selectable-groups?file=pages/home/home.html)
+  * [ionic-selectable-groups](https://stackblitz.com/edit/ionic-selectable-groups?file=pages/home/home.html)
 
 ### Example
 
@@ -598,7 +598,7 @@ Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/co
 `false`
 
 ### Demo
-  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 See [onInfiniteScroll](#oninfinitescroll) event.
@@ -637,7 +637,7 @@ Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/com
 `false`
 
 ### Demo
-  * [ionic-select-searchable-virtual-scroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
+  * [ionic-selectable-virtual-scroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -726,7 +726,7 @@ Determines whether the component is enabled.
 `true`
 
 ### Demo
-  * [ionic-select-searchable-is-enabled](https://stackblitz.com/edit/ionic-selectable-is-enabled?file=pages/home/home.html)
+  * [ionic-selectable-is-enabled](https://stackblitz.com/edit/ionic-selectable-is-enabled?file=pages/home/home.html)
 
 ### Example
 
@@ -746,7 +746,7 @@ Determines whether multiple items can be selected.
 `false`
 
 ### Demo
-  * [ionic-select-searchable-is-multiple](https://stackblitz.com/edit/ionic-selectable-is-multiple?file=pages/home/home.html)
+  * [ionic-selectable-is-multiple](https://stackblitz.com/edit/ionic-selectable-is-multiple?file=pages/home/home.html)
 
 ### Example
 
@@ -887,7 +887,7 @@ A placeholder.
 `null`
 
 ### Demo
-  * [ionic-select-searchable-placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
+  * [ionic-selectable-placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
 
 ### Example
 
@@ -982,7 +982,7 @@ Determines whether item value only should be stored in `ngModel`, not the entire
 `false`
 
 ### Demo
-  * [ionic-select-searchable-should-store-item-value](https://stackblitz.com/edit/ionic-selectable-should-store-item-value?file=pages/home/home.html)
+  * [ionic-selectable-should-store-item-value](https://stackblitz.com/edit/ionic-selectable-should-store-item-value?file=pages/home/home.html)
 
 ### Example
 
@@ -1055,7 +1055,7 @@ See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/component
 `Function`  
 
 ### Demo
-  * [ionic-select-searchable-virtual-scroll-groups](https://stackblitz.com/edit/ionic-selectable-virtual-scroll-groups?file=pages/home/home.html)
+  * [ionic-selectable-virtual-scroll-groups](https://stackblitz.com/edit/ionic-selectable-virtual-scroll-groups?file=pages/home/home.html)
 
 ### Example
 
@@ -1091,7 +1091,7 @@ Item to add.
 Promise that resolves when item has been added.
 
 ### Demo
-  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
 
 ## clear()
 Clears value.
@@ -1149,13 +1149,13 @@ Item to delete.
 Promise that resolves when item has been deleted.
 
 ### Demo
-  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
 
 ## disableInfiniteScroll()
 Disables infinite scroll.
 
 ### Demo
-  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -1177,7 +1177,7 @@ TypeScript:
 Enables infinite scroll.
 
 ### Demo
-  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -1199,7 +1199,7 @@ TypeScript:
 Ends infinite scroll.
 
 ### Demo
-  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -1222,7 +1222,7 @@ Ends search process by hiding Loading spinner and refreshing items.
 Use it together with `onSearch` event to indicate search end.
 
 ### Demo
-  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
+  * [ionic-selectable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
 
 ### Example
 
@@ -1383,7 +1383,7 @@ Scrolls to the top of Select page content.
 Promise that resolves when scroll has been completed.
 
 ### Demo
-  * [ionic-select-searchable-scroll-to-top](https://stackblitz.com/edit/ionic-selectable-scroll-to-top?file=pages/home/home.html)
+  * [ionic-selectable-scroll-to-top](https://stackblitz.com/edit/ionic-selectable-scroll-to-top?file=pages/home/home.html)
 
 ### Example
 
@@ -1444,7 +1444,7 @@ Starts search process by showing Loading spinner.
 Use it together with `onSearch` event to indicate search start.
 
 ### Demo
-  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
+  * [ionic-selectable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
 
 ### Example
 
@@ -1477,7 +1477,7 @@ When the button has been clicked `selectSearchableAddItemTemplate` will be shown
 `EventEmitter<{ component: SelectSearchableComponent }>`
 
 ### Demo
-  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
 
 ### Example
 
@@ -1503,7 +1503,7 @@ Fires when the user has clicked Delete item button.
 `EventEmitter<{ component: SelectSearchableComponent, item: any }>`
 
 ### Demo
-  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
 
 ### Example
 
@@ -1572,7 +1572,7 @@ Fires when the user has scrolled to the end of the list.
 `EventEmitter<{ component: SelectSearchableComponent, text: string }>`
 
 ### Demo
-  * [ionic-select-searchable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ## onOpen
 Fires when the user has opened Select page.
@@ -1609,7 +1609,7 @@ When the button has been clicked `selectSearchableAddItemTemplate` will be shown
 `EventEmitter<{ component: SelectSearchableComponent, item: any }>`
 
 ### Demo
-  * [ionic-select-searchable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
 
 ### Example
 
@@ -1635,7 +1635,7 @@ Fires when the user is typing in Searchbar.
 `EventEmitter<{ component: SelectSearchableComponent, text: string }>`
 
 ### Demo
-  * [ionic-select-searchable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
+  * [ionic-selectable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
 
 ### Example
 
@@ -1671,7 +1671,7 @@ Fires when no items have been found.
 `EventEmitter<{ component: SelectSearchableComponent, text: string }>`
 
 ### Demo
-  * [ionic-select-searchable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
+  * [ionic-selectable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
 
 ### Example
 
@@ -1697,7 +1697,7 @@ Fires when some items have been found.
 `EventEmitter<{ component: SelectSearchableComponent, text: string }>`
 
 ### Demo
-  * [ionic-select-searchable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
+  * [ionic-selectable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
 
 ### Example
 
