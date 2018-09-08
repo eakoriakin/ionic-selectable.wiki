@@ -114,6 +114,12 @@
   * [Grouping items](https://stackblitz.com/edit/ionic-selectable-groups?file=pages/home/home.html)
   * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll-groups?file=pages/home/home.html)
 
+# Editing
+  * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-selectable-add-item-async?file=pages/home/home.html)
+  * [Adding item when search fails](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
+  * [Adding item asynchronously when search fails](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail-async?file=pages/home/home.html)
+
 # Templates
 
 ## Close button template
