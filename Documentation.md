@@ -33,7 +33,7 @@
   * [Placeholder template](#placeholder-template)
   * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
   * [Search fail template](https://stackblitz.com/edit/ionic-select-searchable-add-item-on-search-fail?file=pages/home/home.html)
-* Validation
+* [Validation](#validation)
   * [Required](https://stackblitz.com/edit/ionic-select-searchable-form-control?file=pages/home/home.html)
   * [Min/max selection](https://stackblitz.com/edit/ionic-select-searchable-min-max-validation?file=pages/home/home.html)
 * [Fields](#fields)
