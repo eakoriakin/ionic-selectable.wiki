@@ -10,10 +10,10 @@
   * [Ionic InfiniteScroll](https://stackblitz.com/edit/ionic-select-searchable-infinite-scroll?file=pages/home/home.html)
   * [Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll?file=pages/home/home.html)
   * [Cascading selection](https://stackblitz.com/edit/ionic-select-searchable-cascading?file=pages/home/home.html)
+  * [Disabling items](https://stackblitz.com/edit/ionic-select-searchable-disabled-items?file=pages/home/home.html)
 * Grouping
   * [Grouping items](https://stackblitz.com/edit/ionic-select-searchable-groups?file=pages/home/home.html)
   * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-select-searchable-virtual-scroll-groups?file=pages/home/home.html)
-  * [Disabling items](https://stackblitz.com/edit/ionic-select-searchable-disabled-items?file=pages/home/home.html)
 * Editing
   * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-select-searchable-add-item?file=pages/home/home.html)
   * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-select-searchable-add-item-async?file=pages/home/home.html)
