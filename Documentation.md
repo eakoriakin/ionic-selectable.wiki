@@ -1,5 +1,6 @@
 * Use cases
   * [Basic](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
+  * [Multiple item selection](#ismultiple)
   * [Array of objects](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
   * [Array of primitive types](https://stackblitz.com/edit/ionic-selectable-primitive-types?file=pages/home/home.html)
   * [Angular Forms - ngModal](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
