@@ -1146,26 +1146,8 @@ See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/component
 ### Type
 `Function`  
 
-### Demo
-  * See [Grouping items with Ionic VirtualScroll](#grouping-items-with-ionic-virtualscroll)
-
 ### Example
-
-View:
-
-    <select-searchable
-        [virtualScrollHeaderFn]="getGroupText">
-    </select-searchable>
-
-TypeScript:
-
-    getGroupText(port: Port, portIndex: number, ports: Port[]) {
-        if (portIndex === 0 || port.country.id !== ports[portIndex - 1].country.id) {
-            return port.country.name;
-        }
-
-        return null;
-    }
+  * See [Grouping items with Ionic VirtualScroll](#grouping-items-with-ionic-virtualscroll)
 
 # Methods
 
