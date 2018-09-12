@@ -151,7 +151,46 @@ TypeScript:
     }
 
 ## Grouping items with Ionic VirtualScroll
-  * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll-groups?file=pages/home/home.html)
+
+### Demo
+  * [ionic-selectable-grouping-virtual-scroll](https://ionic-selectable.herokuapp.com/#/grouping-virtual-scroll)
+
+### Example
+
+View:
+
+    <ion-item>
+        <ion-label>Port</ion-label>
+        <ionic-selectable
+            item-content
+            [(ngModel)]="port"
+            itemValueField="id"
+            itemTextField="name"
+            [items]="ports"
+            [hasVirtualScroll]="true"
+            [virtualScrollHeaderFn]="getGroupText"
+            [canSearch]="true">
+        </ionic-selectable>
+    </ion-item>
+
+TypeScript:
+
+    ports: Port[];
+    port: Port;
+
+    constructor(
+        private portService: PortService
+    ) {
+        this.ports = this.portService.getPorts();
+    }
+
+    getGroupText(port: Port, portIndex: number, ports: Port[]) {
+        if (portIndex === 0 || port.country.id !== ports[portIndex - 1].country.id) {
+            return port.country.name;
+        }
+
+        return null;
+    }
 
 # Editing
   * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
