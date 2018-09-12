@@ -13,8 +13,8 @@
   * [Cascading selection](https://stackblitz.com/edit/ionic-selectable-cascading?file=pages/home/home.html)
   * [Disabling items](#disableditems)
 * [Grouping](#grouping)
-  * [Grouping items](https://stackblitz.com/edit/ionic-selectable-groups?file=pages/home/home.html)
-  * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll-groups?file=pages/home/home.html)
+  * [Grouping items](#grouping-items)
+  * [Grouping items with Ionic VirtualScroll](#grouping-items-with-ionic-virtualscroll)
 * [Editing](#editing)
   * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
   * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-selectable-add-item-async?file=pages/home/home.html)
@@ -112,7 +112,45 @@
   * [SelectSearchable content cannot be scrolled](#selectsearchable-content-cannot-be-scrolled)
 
 # Grouping
-  * [Grouping items](https://stackblitz.com/edit/ionic-selectable-groups?file=pages/home/home.html)
+
+## Grouping items
+
+### Demo
+  * [ionic-selectable-grouping](https://ionic-selectable.herokuapp.com/#/grouping)
+
+### Example
+
+View:
+
+    <ion-item>
+        <ion-label>Port</ion-label>
+        <ionic-selectable
+            item-content
+            [(ngModel)]="port"
+            itemValueField="id"
+            itemTextField="name"
+            groupValueField="country.id"
+            groupTextField="country.name"
+            [items]="ports"
+            [canSearch]="true">
+            <ng-template ionicSelectableGroupTemplate let-group="group">
+                {{group.text}}
+            </ng-template>
+        </ionic-selectable>
+    </ion-item>
+
+TypeScript:
+
+    ports: Port[];
+    port: Port;
+
+    constructor(
+        private portService: PortService
+    ) {
+        this.ports = this.portService.getPorts();
+    }
+
+## Grouping items with Ionic VirtualScroll
   * [Grouping items with Ionic VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll-groups?file=pages/home/home.html)
 
 # Editing
