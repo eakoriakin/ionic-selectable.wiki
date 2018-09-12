@@ -33,7 +33,7 @@
   * [Message template](#message-template)
   * [Placeholder template](#placeholder-template)
   * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
-  * [Search fail template](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
+  * [Search fail template](#search-fail-template)
 * [Validation](#validation)
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
   * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-min-max-validation?file=pages/home/home.html)
@@ -982,6 +982,11 @@ TypeScript:
     formatPorts(ports: Port[]) {
         return ports.map(port => port.name).join(', ');
     }
+
+## Search fail template
+
+### Demo and example
+  * See [Adding item when search fails](#adding-item-when-search-fails)
 
 # Validation
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
