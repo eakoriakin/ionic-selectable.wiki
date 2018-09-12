@@ -378,7 +378,7 @@ TypeScript:
 ## Adding, editing and deleting items asynchronously
 
 ### Demo
-  * [Adding, editing and deleting items](https://ionic-selectable.herokuapp.com/#/editing)
+  * [Adding, editing and deleting items asynchronously](https://ionic-selectable.herokuapp.com/#/editing-async)
 
 ### Example
 
