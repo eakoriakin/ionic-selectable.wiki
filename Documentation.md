@@ -1718,22 +1718,6 @@ When the button has been clicked `selectSearchableAddItemTemplate` will be shown
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
-### Example
-
-View:
-
-    <select-searchable
-        (onAddItem)="onAddPort($event)">
-    </select-searchable>
-
-TypeScript:
-
-    onAddPort(event: {
-        component: SelectSearchableComponent
-    }) {
-        // Add port.
-    }
-
 ## onDeleteItem
 Fires when the user has clicked Delete item button.  
 **Note**: `canDeleteItem` has to be enabled.
@@ -1743,22 +1727,6 @@ Fires when the user has clicked Delete item button.
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
-
-### Example
-
-View:
-
-    <select-searchable
-        (onDeleteItem)="onDeletePort($event)">
-    </select-searchable>
-
-TypeScript:
-
-    onDeletePort(event: {
-        component: SelectSearchableComponent
-    }) {
-        // Delete port.
-    }
 
 ## onChange
 Fires when the user has selected item/s.
@@ -1849,22 +1817,6 @@ When the button has been clicked `selectSearchableAddItemTemplate` will be shown
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
-
-### Example
-
-View:
-
-    <select-searchable
-        (onSaveItem)="onSavePort($event)">
-    </select-searchable>
-
-TypeScript:
-
-    onSavePort(event: {
-        component: SelectSearchableComponent
-    }) {
-        // Save port.
-    }
 
 ## onSearch
 Fires when the user is typing in Searchbar.  
