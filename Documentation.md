@@ -609,7 +609,7 @@ Group property to use as a unique identifier to group items, e.g. `'country.id'`
 `null`
 
 ### Demo
-  * [ionic-selectable-grouping](#grouping-items)
+  * See [Grouping items](#grouping-items)
 
 ### Example
 
@@ -630,7 +630,7 @@ Group property to display, e.g. `'country.name'`.
 `null`
 
 ### Demo
-  * [ionic-selectable-grouping](#grouping-items)
+  * See [Grouping items](#grouping-items)
 
 ### Example
 
