@@ -25,7 +25,7 @@
   * [Title template](#title-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
-  * [Add item template](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+  * [Add item template](#add-item-template)
   * [Group template](#group-template)
   * [Group right template](#group-right-template)
   * [Value template](#value-template)
@@ -447,6 +447,12 @@ View:
             {{port.country.name}}
         </ng-template>
     </select-searchable>
+
+## Add item template
+A template to add item.
+
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## Group template
 A template to render groups.
@@ -1329,7 +1335,7 @@ See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/component
 ### Type
 `Function`  
 
-### Example & Demo
+### Demo and example
   * See [Grouping items with Ionic VirtualScroll](#grouping-items-with-ionic-virtualscroll)
 
 # Methods
