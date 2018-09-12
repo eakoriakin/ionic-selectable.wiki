@@ -631,16 +631,8 @@ Determines whether to allow adding items.
 ### Default value
 `false`
 
-### Demo
-  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable
-        [canAddItem]="true">
-    </select-searchable>
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## canClear
 Determines whether to show Clear button.
@@ -671,16 +663,8 @@ Determines whether to allow deleting items.
 ### Default value
 `false`
 
-### Demo
-  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable
-        [canDeleteItem]="true">
-    </select-searchable>
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## canSaveItem
 Determines whether to allow editing items.
@@ -691,16 +675,8 @@ Determines whether to allow editing items.
 ### Default value
 `false`
 
-### Demo
-  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable
-        [canSaveItem]="true">
-    </select-searchable>
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## canSearch
 Determines whether to show Searchbar.
@@ -1353,8 +1329,8 @@ Item to add.
 `Promise<any>`  
 Promise that resolves when item has been added.
 
-### Demo
-  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## clear()
 Clears value.
@@ -1411,8 +1387,8 @@ Item to delete.
 `Promise<any>`  
 Promise that resolves when item has been deleted.
 
-### Demo
-  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## disableInfiniteScroll()
 Disables infinite scroll.
@@ -1739,8 +1715,8 @@ When the button has been clicked `selectSearchableAddItemTemplate` will be shown
 ### Type
 `EventEmitter<{ component: SelectSearchableComponent }>`
 
-### Demo
-  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ### Example
 
@@ -1765,8 +1741,8 @@ Fires when the user has clicked Delete item button.
 ### Type
 `EventEmitter<{ component: SelectSearchableComponent, item: any }>`
 
-### Demo
-  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ### Example
 
@@ -1871,8 +1847,8 @@ When the button has been clicked `selectSearchableAddItemTemplate` will be shown
 ### Type
 `EventEmitter<{ component: SelectSearchableComponent, item: any }>`
 
-### Demo
-  * [ionic-selectable-add-item](https://stackblitz.com/edit/ionic-selectable-add-item?file=pages/home/home.html)
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ### Example
 
