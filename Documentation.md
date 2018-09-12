@@ -1146,7 +1146,7 @@ See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/component
 ### Type
 `Function`  
 
-### Example
+### Example & Demo
   * See [Grouping items with Ionic VirtualScroll](#grouping-items-with-ionic-virtualscroll)
 
 # Methods
