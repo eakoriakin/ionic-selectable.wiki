@@ -197,7 +197,7 @@ TypeScript:
 ## Adding, editing and deleting items
 
 ### Demo
-  * [ionic-selectable-editing](https://ionic-selectable.herokuapp.com/#/editing)
+  * [Adding, editing and deleting items](https://ionic-selectable.herokuapp.com/#/editing)
 
 ### Example
 
