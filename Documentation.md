@@ -116,7 +116,7 @@
 ## Grouping items
 
 ### Demo
-  * [ionic-selectable-grouping](https://ionic-selectable.herokuapp.com/#/grouping)
+  * [Grouping items](https://ionic-selectable.herokuapp.com/#/grouping)
 
 ### Example
 
@@ -153,7 +153,7 @@ TypeScript:
 ## Grouping items with Ionic VirtualScroll
 
 ### Demo
-  * [ionic-selectable-grouping-virtual-scroll](https://ionic-selectable.herokuapp.com/#/grouping-virtual-scroll)
+  * [Grouping items with Ionic VirtualScroll](https://ionic-selectable.herokuapp.com/#/grouping-virtual-scroll)
 
 ### Example
 
