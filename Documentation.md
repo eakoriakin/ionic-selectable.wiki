@@ -18,7 +18,7 @@
 * [Editing](#editing)
   * [Adding, editing and deleting items](#adding-editing-and-deleting-items)
   * [Adding, editing and deleting items asynchronously](#adding-editing-and-deleting-items-asynchronously)
-  * [Adding item when search fails](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
+  * [Adding item when search fails](#adding-item-when-search-fails)
   * [Adding item asynchronously when search fails](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail-async?file=pages/home/home.html)
 * [Templates](#templates)
   * [Close button template](#close-button-template)
@@ -610,7 +610,159 @@ TypeScript:
         }, 1000);
     }
 
-  * [Adding item when search fails](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
+## Adding item when search fails
+
+### Demo
+  * [Adding item when search fails](https://ionic-selectable.herokuapp.com/#/adding-on-search-fail)
+
+### Example
+
+View:
+
+    <ion-item>
+        <ion-label>Port</ion-label>
+        <ionic-selectable
+            #portComponent
+            item-content
+            [(ngModel)]="port"
+            itemValueField="id"
+            itemTextField="name"
+            [items]="ports"
+            [canSearch]="true"
+            [canClear]="true"
+            (onSearchFail)="onSearchFail($event)"
+            (onSearchSuccess)="onSearchSuccess($event)">
+            <ng-template ionicSelectableItemTemplate let-port="item">
+                {{port.name}} ({{port.country.name}})
+            </ng-template>
+            <ng-template ionicSelectableAddItemTemplate let-port="item">
+                <form [formGroup]="portForm" novalidate>
+                    <ion-list>
+                        <ion-item-divider>
+                            Add Port
+                        </ion-item-divider>
+                        <ion-item>
+                            No ports found. Would you like to add one?
+                        </ion-item>
+                        <ion-item>
+                            <ion-label>Name</ion-label>
+                            <ion-input
+                                type="text"
+                                formControlName="portName"
+                                autocorrect="off"
+                                autocapitalize="none">
+                            </ion-input>
+                        </ion-item>
+                        <ion-item>
+                            <ion-label>Country</ion-label>
+                            <ionic-selectable
+                                item-content
+                                formControlName="portCountry"
+                                itemValueField="id"
+                                itemTextField="name"
+                                [items]="countries">
+                            </ionic-selectable>
+                        </ion-item>
+                    </ion-list>
+                </form>
+                <ion-footer>
+                    <ion-toolbar>
+                        <ion-row>
+                            <ion-col col-6>
+                                <button ion-button full no-margin
+                                    (click)="portComponent.hideAddItemTemplate()">
+                                    Cancel
+                                </button>
+                            </ion-col>
+                            <ion-col col-6>
+                                <button ion-button full no-margin
+                                    (click)="addPort()"
+                                    [disabled]="!portForm.valid">
+                                    Add
+                                </button>
+                            </ion-col>
+                        </ion-row>
+                    </ion-toolbar>
+                </ion-footer>
+            </ng-template>
+        </ionic-selectable>
+    </ion-item>
+
+TypeScript:
+
+    ports: Port[];
+    countries: Country[];
+    port: Port;
+    portForm: FormGroup;
+    portNameControl: FormControl;
+    portCountryControl: FormControl;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
+
+    constructor(
+        private portService: PortService,
+        private formBuilder: FormBuilder
+    ) {
+        this.ports = this.portService.getPorts();
+        this.countries = this.portService.getCountries();
+
+        // Create port form that will be used to add or save port.
+        this.portNameControl = this.formBuilder.control(null, Validators.required);
+        this.portCountryControl = this.formBuilder.control(null, Validators.required);
+        this.portForm = this.formBuilder.group({
+            portName: this.portNameControl,
+            portCountry: this.portCountryControl
+        });
+    }
+
+    onSearchFail(event: {
+        component: IonicSelectableComponent,
+        text: string
+    }) {
+        // Clean form.
+        this.portNameControl.reset();
+        this.portCountryControl.reset();
+
+        // Copy search text to port name field, so
+        // user doesn't have to type again.
+        this.portNameControl.setValue(event.component.searchText);
+
+        // Show form.
+        event.component.showAddItemTemplate();
+    }
+
+    onSearchSuccess(event: {
+        component: IonicSelectableComponent,
+        text: string
+    }) {
+        // Hide form.
+        event.component.hideAddItemTemplate();
+    }
+
+    addPort() {
+        // Create port.
+        let port = new Port({
+            id: this.portService.getNewPortId(),
+            name: this.portNameControl.value,
+            country: this.portCountryControl.value
+        });
+
+        // Add port to storage.
+        this.portService.addPort(port);
+
+        // Add port to the top of list.
+        this.portComponent.addItem(port).then(() => {
+            this.portComponent.search(port.name);
+        });
+
+        // Clean form.
+        this.portNameControl.reset();
+        this.portCountryControl.reset();
+
+        // Show list.
+        this.portComponent.hideAddItemTemplate();
+    }
+
+
   * [Adding item asynchronously when search fails](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail-async?file=pages/home/home.html)
 
 # Templates
