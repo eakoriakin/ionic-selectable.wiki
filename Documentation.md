@@ -28,10 +28,10 @@
   * [Group right template](#group-right-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
+  * [Message template](#message-template)
   * [Title template](#title-template)
   * [Value template](#value-template)
   * [Multiple values template](#multiple-values-template)
-  * [Message template](#message-template)
   * [Placeholder template](#placeholder-template)
   * [Search fail template](#search-fail-template)
 * [Validation](#validation)
@@ -1090,6 +1090,22 @@ View:
         </ng-template>
     </ionic-selectable>
 
+## Message template
+A template to render message.
+
+### Demo
+  * [Message template](https://ionic-selectable.herokuapp.com/#/message-template)
+
+### Example
+
+View:
+
+    <ionic-selectable>
+        <ng-template ionicSelectableMessageTemplate>
+            Select port.
+        </ng-template>
+    </ionic-selectable>
+
 ## Title template
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
@@ -1120,22 +1136,6 @@ View:
     <select-searchable>
         <ng-template selectSearchableValueTemplate let-port="value">
             {{port.name}} ({{port.country.name}})
-        </ng-template>
-    </select-searchable>
-
-## Message template
-A template to render message.
-
-### Demo
-  * [ionic-selectable-message-template](https://stackblitz.com/edit/ionic-selectable-message-template?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchableMessageTemplate>
-            Select port.
         </ng-template>
     </select-searchable>
 
