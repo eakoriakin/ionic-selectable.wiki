@@ -984,9 +984,42 @@ TypeScript:
     }
 
 ## Search fail template
+A template to render text when no items have been found.
 
-### Demo and example
-  * See [Adding item when search fails](#adding-item-when-search-fails)
+### Demo
+  * [Search fail template](https://ionic-selectable.herokuapp.com/#/search-fail-template)
+
+### Example
+
+View:
+
+    <ion-item>
+        <ion-label>Port</ion-label>
+        <ionic-selectable
+            item-content
+            [(ngModel)]="port"
+            itemValueField="id"
+            itemTextField="name"
+            [items]="ports"
+            [canSearch]="true">
+            <ng-template ionicSelectableSearchFailTemplate>
+                <div padding>
+                    No ports found.
+                </div>
+            </ng-template>
+        </ionic-selectable>
+    </ion-item>
+
+TypeScript:
+
+    ports: Port[];
+    port: Port;
+
+    constructor(
+        private portService: PortService
+    ) {
+        this.ports = this.portService.getPorts();
+    }
 
 # Validation
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
