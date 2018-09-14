@@ -24,10 +24,10 @@
   * [Add item template](#add-item-template)
   * [Close button template](#close-button-template)
   * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
+  * [Group template](#group-template)
   * [Title template](#title-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
-  * [Group template](#group-template)
   * [Group right template](#group-right-template)
   * [Value template](#value-template)
   * [Multiple values template](#multiple-values-template)
@@ -1010,6 +1010,36 @@ TypeScript:
         return ports.map(port => port.name).join(', ');
     }
 
+## Group template
+A template to render group.
+
+### Parameters
+**group**
+```
+{
+    value: any,
+    text?: any,
+    items: any[]
+}
+```
+A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
+
+### Demo
+  * [Group template](https://ionic-selectable.herokuapp.com/#/group-template)
+
+### Example
+
+View:
+
+    <ion-item>
+        <ion-label>Port</ion-label>
+        <ionic-selectable>
+            <ng-template ionicSelectableGroupTemplate let-group="group">
+                {{group.text}} ({{group.items[0].country.flag}})
+            </ng-template>
+        </ionic-selectable>
+    </ion-item>
+
 ## Title template
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
@@ -1056,33 +1086,6 @@ View:
     <select-searchable>
         <ng-template selectSearchableItemRightTemplate let-port="item">
             {{port.country.name}}
-        </ng-template>
-    </select-searchable>
-
-## Group template
-A template to render groups.
-
-### Parameters
-**group**
-```
-{
-    value: any,
-    text?: any,
-    items: any[]
-}
-```
-A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
-
-### Demo
-  * [ionic-selectable-group-template](https://stackblitz.com/edit/ionic-selectable-group-template?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchableGroupTemplate let-group="group">
-            {{group.text}} ({{group.items[0].country.flag}})
         </ng-template>
     </select-searchable>
 
