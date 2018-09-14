@@ -1010,7 +1010,6 @@ TypeScript:
         return ports.map(port => port.name).join(', ');
     }
 
-
 ## Title template
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
