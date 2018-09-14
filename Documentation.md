@@ -1078,17 +1078,17 @@ View:
 A template to render the right part of items.
 
 ### Demo
-  * [ionic-selectable-item-right-template](https://stackblitz.com/edit/ionic-selectable-item-right-template?file=pages/home/home.html)
+  * [Item right template](https://ionic-selectable.herokuapp.com/#/item-right-template)
 
 ### Example
 
 View:
 
-    <select-searchable>
-        <ng-template selectSearchableItemRightTemplate let-port="item">
-            {{port.country.name}}
+    <ionic-selectable>
+        <ng-template ionicSelectableItemRightTemplate let-port="item">
+            <img class="country-flag" [src]="port.country.flagUrl" />
         </ng-template>
-    </select-searchable>
+    </ionic-selectable>
 
 ## Title template
 A template to render title.  
