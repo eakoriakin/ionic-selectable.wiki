@@ -31,9 +31,9 @@
   * [Message template](#message-template)
   * [Multiple values template](#multiple-values-template)
   * [Placeholder template](#placeholder-template)
+  * [Search fail template](#search-fail-template)
   * [Title template](#title-template)
   * [Value template](#value-template)
-  * [Search fail template](#search-fail-template)
 * [Validation](#validation)
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
   * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-min-max-validation?file=pages/home/home.html)
@@ -1164,6 +1164,24 @@ View:
         </ng-template>
     </ionic-selectable>
 
+## Search fail template
+A template to render text when no items have been found.
+
+### Demo
+  * [Search fail template](https://ionic-selectable.herokuapp.com/#/search-fail-template)
+
+### Example
+
+View:
+
+    <ionic-selectable>
+        <ng-template ionicSelectableSearchFailTemplate>
+            <div padding>
+                No ports found.
+            </div>
+        </ng-template>
+    </ionic-selectable>
+
 ## Title template
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
@@ -1196,24 +1214,6 @@ View:
             {{port.name}} ({{port.country.name}})
         </ng-template>
     </select-searchable>
-
-## Search fail template
-A template to render text when no items have been found.
-
-### Demo
-  * [Search fail template](https://ionic-selectable.herokuapp.com/#/search-fail-template)
-
-### Example
-
-View:
-
-    <ionic-selectable>
-        <ng-template ionicSelectableSearchFailTemplate>
-            <div padding>
-                No ports found.
-            </div>
-        </ng-template>
-    </ionic-selectable>
 
 # Validation
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
