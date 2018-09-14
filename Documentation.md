@@ -30,9 +30,9 @@
   * [Item right template](#item-right-template)
   * [Message template](#message-template)
   * [Multiple values template](#multiple-values-template)
+  * [Placeholder template](#placeholder-template)
   * [Title template](#title-template)
   * [Value template](#value-template)
-  * [Placeholder template](#placeholder-template)
   * [Search fail template](#search-fail-template)
 * [Validation](#validation)
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
@@ -1148,6 +1148,22 @@ CSS:
         height: auto;
     }
 
+## Placeholder template
+A template to render placeholder.
+
+### Demo
+  * [Placeholder template](https://ionic-selectable.herokuapp.com/#/placeholder-template)
+
+### Example
+
+View:
+
+    <ionic-selectable>
+        <ng-template ionicSelectablePlaceholderTemplate>
+            Port <span style="color: black;">(Dry)</span>
+        </ng-template>
+    </ionic-selectable>
+
 ## Title template
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
@@ -1178,22 +1194,6 @@ View:
     <select-searchable>
         <ng-template selectSearchableValueTemplate let-port="value">
             {{port.name}} ({{port.country.name}})
-        </ng-template>
-    </select-searchable>
-
-## Placeholder template
-A template to render placeholder.
-
-### Demo
-  * [ionic-selectable-placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchablePlaceholderTemplate>
-            Port
         </ng-template>
     </select-searchable>
 
