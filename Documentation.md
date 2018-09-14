@@ -21,11 +21,11 @@
   * [Adding item when search fails](#adding-item-when-search-fails)
   * [Adding item asynchronously when search fails](#adding-item-asynchronously-when-search-fails)
 * [Templates](#templates)
+  * [Add item template](#add-item-template)
   * [Close button template](#close-button-template)
   * [Title template](#title-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
-  * [Add item template](#add-item-template)
   * [Group template](#group-template)
   * [Group right template](#group-right-template)
   * [Value template](#value-template)
@@ -958,6 +958,12 @@ TypeScript:
 
 # Templates
 
+## Add item template
+A template to add item.
+
+### Demo and example
+  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
+
 ## Close button template
 A template to render Close button.
 
@@ -1025,12 +1031,6 @@ View:
             {{port.country.name}}
         </ng-template>
     </select-searchable>
-
-## Add item template
-A template to add item.
-
-### Demo and example
-  * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## Group template
 A template to render groups.
