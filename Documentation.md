@@ -1040,6 +1040,36 @@ View:
         </ionic-selectable>
     </ion-item>
 
+## Group right template
+A template to render the right part of group.
+
+### Parameters
+**group**
+```
+{
+    value: any,
+    text?: any,
+    items: any[]
+}
+```
+A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
+
+### Demo
+  * [Group right template](https://ionic-selectable.herokuapp.com/#/group-right-template)
+
+### Example
+
+View:
+
+    <ion-item>
+        <ion-label>Port</ion-label>
+        <ionic-selectable>
+            <ng-template ionicSelectableGroupRightTemplate let-group="group">
+                <img class="country-flag" [src]="group.items[0].country.flagUrl" />
+            </ng-template>
+        </ionic-selectable>
+    </ion-item>
+
 ## Title template
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
@@ -1086,33 +1116,6 @@ View:
     <select-searchable>
         <ng-template selectSearchableItemRightTemplate let-port="item">
             {{port.country.name}}
-        </ng-template>
-    </select-searchable>
-
-## Group right template
-A template to render the right part of groups.
-
-### Parameters
-**group**
-```
-{
-    value: any,
-    text?: any,
-    items: any[]
-}
-```
-A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
-
-### Demo
-  * [ionic-selectable-group-right-template](https://stackblitz.com/edit/ionic-selectable-group-right-template?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchableGroupRightTemplate let-group="group">
-            <img class="country-flag" [src]="group.items[0].country.flagUrl" />
         </ng-template>
     </select-searchable>
 
