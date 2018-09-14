@@ -23,6 +23,7 @@
 * [Templates](#templates)
   * [Add item template](#add-item-template)
   * [Close button template](#close-button-template)
+  * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
   * [Title template](#title-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
@@ -32,7 +33,6 @@
   * [Multiple values template](#multiple-values-template)
   * [Message template](#message-template)
   * [Placeholder template](#placeholder-template)
-  * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
   * [Search fail template](#search-fail-template)
 * [Validation](#validation)
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
@@ -983,6 +983,34 @@ View:
         </ionic-selectable>
     </ion-item>
 
+## Displaying multiple values in single line with ellipsis
+
+### Demo
+  * [Displaying multiple values in single line with ellipsis](https://ionic-selectable.herokuapp.com/#/values-ellipsis-template)
+
+### Example
+
+View:
+
+    <ion-item>
+        <ion-label>Port</ion-label>
+        <ionic-selectable
+            [isMultiple]="true">
+            <ng-template ionicSelectableValueTemplate let-ports="value">
+                <div class="ionic-selectable-value-item">
+                    {{formatPorts(ports)}}
+                </div>
+            </ng-template>
+        </ionic-selectable>
+    </ion-item>
+
+TypeScript:
+
+    formatPorts(ports: Port[]) {
+        return ports.map(port => port.name).join(', ');
+    }
+
+
 ## Title template
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
@@ -1152,30 +1180,6 @@ View:
             </div>
         </ng-template>
     </select-searchable>
-
-## Displaying multiple values in single line with ellipsis
-
-### Demo
-  * [ionic-selectable-multiple-values-ellipsis-template](https://stackblitz.com/edit/ionic-selectable-multiple-values-ellipsis-template?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable
-        [isMultiple]="true">
-        <ng-template selectSearchableValueTemplate let-ports="value">
-            <div class="select-searchable-value-item">
-                {{formatPorts(ports)}}
-            </div>
-        </ng-template>
-    </select-searchable>
-
-TypeScript:
-
-    formatPorts(ports: Port[]) {
-        return ports.map(port => port.name).join(', ');
-    }
 
 ## Search fail template
 A template to render text when no items have been found.
