@@ -26,9 +26,9 @@
   * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
   * [Group template](#group-template)
   * [Group right template](#group-right-template)
-  * [Title template](#title-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
+  * [Title template](#title-template)
   * [Value template](#value-template)
   * [Multiple values template](#multiple-values-template)
   * [Message template](#message-template)
@@ -1070,23 +1070,6 @@ View:
         </ionic-selectable>
     </ion-item>
 
-## Title template
-A template to render title.  
-**Note**: If title template is not set, title will be taken from `ion-label`.
-
-### Demo
-  * [ionic-selectable-title-template](https://stackblitz.com/edit/ionic-selectable-title-template?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable>
-        <ng-template selectSearchableTitleTemplate>
-            Port <span style="color: gray;">(Dry)</span>
-        </ng-template>
-    </select-searchable>
-
 ## Item template
 A template to render items.
 
@@ -1116,6 +1099,23 @@ View:
     <select-searchable>
         <ng-template selectSearchableItemRightTemplate let-port="item">
             {{port.country.name}}
+        </ng-template>
+    </select-searchable>
+
+## Title template
+A template to render title.  
+**Note**: If title template is not set, title will be taken from `ion-label`.
+
+### Demo
+  * [ionic-selectable-title-template](https://stackblitz.com/edit/ionic-selectable-title-template?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <select-searchable>
+        <ng-template selectSearchableTitleTemplate>
+            Port <span style="color: gray;">(Dry)</span>
         </ng-template>
     </select-searchable>
 
