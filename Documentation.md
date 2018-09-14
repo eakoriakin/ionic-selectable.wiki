@@ -1359,29 +1359,67 @@ A list of items to disable.
 `[]`
 
 ### Demo
-  * [ionic-selectable-disabled-items](https://stackblitz.com/edit/ionic-selectable-disabled-items?file=pages/home/home.html)
+  * [Disabling items](https://ionic-selectable.herokuapp.com/#/disabling-items)
 
 ### Example
 
 View:
 
-    <select-searchable
-        [isMultiple]="true"
-        [items]="ports"
-        [disabledItems]="disabledPorts">
-    </select-searchable>
+    <ion-item>
+        <ion-label>Loading Ports</ion-label>
+        <ionic-selectable
+            item-content
+            [(ngModel)]="loadingPorts"
+            itemValueField="id"
+            itemTextField="name"
+            [items]="ports"
+            [canClear]="true"
+            [isMultiple]="true"
+            (onChange)="loadingPortChange($event)"
+            [disabledItems]="disabledLoadingPorts">
+        </ionic-selectable>
+    </ion-item>
+    <ion-item>
+        <ion-label>Discharging Ports</ion-label>
+        <ionic-selectable
+            item-content
+            [(ngModel)]="dischargingPorts"
+            itemValueField="id"
+            itemTextField="name"
+            [items]="ports"
+            [canClear]="true"
+            [isMultiple]="true"
+            (onChange)="dischargingPortChange($event)"
+            [disabledItems]="disabledDischargingPorts">
+        </ionic-selectable>
+    </ion-item>
 
 TypeScript:
 
-    ports: Port[] = [];
-    disabledPorts: Port[] = [];
+    ports: Port[];
+    loadingPorts: Port[] = [];
+    dischargingPorts: Port[] = [];
+    disabledLoadingPorts: Port[] = [];
+    disabledDischargingPorts: Port[] = [];
 
-    constructor() {
-        this.ports = [
-            { id: 1, name: 'Tokai', country: 'Japan' },
-            { id: 2, name: 'Vladivostok', country: 'Russia' }
-        ];
-        this.disabledPorts = [this.ports[0]];
+    constructor(
+        private portService: PortService
+    ) {
+        this.ports = this.portService.getPorts();
+    }
+
+    loadingPortChange(event: {
+        component: IonicSelectableComponent,
+        value: any
+    }) {
+        this.disabledDischargingPorts = this.loadingPorts;
+    }
+
+    dischargingPortChange(event: {
+        component: IonicSelectableComponent,
+        value: any
+    }) {
+        this.disabledLoadingPorts = this.dischargingPorts;
     }
 
 ## focusSearchbar
