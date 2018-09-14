@@ -974,14 +974,11 @@ A template to render Close button.
 
 View:
 
-    <ion-item>
-        <ion-label>Port</ion-label>
-        <ionic-selectable>
-            <ng-template ionicSelectableCloseButtonTemplate>
-                <ion-icon name="close-circle" style="font-size: 24px;"></ion-icon>
-            </ng-template>
-        </ionic-selectable>
-    </ion-item>
+    <ionic-selectable>
+        <ng-template ionicSelectableCloseButtonTemplate>
+            <ion-icon name="close-circle" style="font-size: 24px;"></ion-icon>
+        </ng-template>
+    </ionic-selectable>
 
 ## Displaying multiple values in single line with ellipsis
 
@@ -992,17 +989,14 @@ View:
 
 View:
 
-    <ion-item>
-        <ion-label>Port</ion-label>
-        <ionic-selectable
-            [isMultiple]="true">
-            <ng-template ionicSelectableValueTemplate let-ports="value">
-                <div class="ionic-selectable-value-item">
-                    {{formatPorts(ports)}}
-                </div>
-            </ng-template>
-        </ionic-selectable>
-    </ion-item>
+    <ionic-selectable
+        [isMultiple]="true">
+        <ng-template ionicSelectableValueTemplate let-ports="value">
+            <div class="ionic-selectable-value-item">
+                {{formatPorts(ports)}}
+            </div>
+        </ng-template>
+    </ionic-selectable>
 
 TypeScript:
 
@@ -1011,7 +1005,7 @@ TypeScript:
     }
 
 ## Group template
-A template to render group.
+A template to render groups.
 
 ### Parameters
 **group**
@@ -1031,17 +1025,14 @@ A group, where `value` is defined by `groupValueField` and `text` is defined by 
 
 View:
 
-    <ion-item>
-        <ion-label>Port</ion-label>
-        <ionic-selectable>
-            <ng-template ionicSelectableGroupTemplate let-group="group">
-                {{group.text}} ({{group.items[0].country.flag}})
-            </ng-template>
-        </ionic-selectable>
-    </ion-item>
+    <ionic-selectable>
+        <ng-template ionicSelectableGroupTemplate let-group="group">
+            {{group.text}} ({{group.items[0].country.flag}})
+        </ng-template>
+    </ionic-selectable>
 
 ## Group right template
-A template to render the right part of group.
+A template to render the right part of groups.
 
 ### Parameters
 **group**
@@ -1061,30 +1052,27 @@ A group, where `value` is defined by `groupValueField` and `text` is defined by 
 
 View:
 
-    <ion-item>
-        <ion-label>Port</ion-label>
-        <ionic-selectable>
-            <ng-template ionicSelectableGroupRightTemplate let-group="group">
-                <img class="country-flag" [src]="group.items[0].country.flagUrl" />
-            </ng-template>
-        </ionic-selectable>
-    </ion-item>
+    <ionic-selectable>
+        <ng-template ionicSelectableGroupRightTemplate let-group="group">
+            <img class="country-flag" [src]="group.items[0].country.flagUrl" />
+        </ng-template>
+    </ionic-selectable>
 
 ## Item template
 A template to render items.
 
 ### Demo
-  * [ionic-selectable-item-template](https://stackblitz.com/edit/ionic-selectable-item-template?file=pages/home/home.html)
+  * [Item template](https://ionic-selectable.herokuapp.com/#/item-template)
 
 ### Example
 
 View:
 
-    <select-searchable>
-        <ng-template selectSearchableItemTemplate let-port="item">
+    <ionic-selectable>
+        <ng-template ionicSelectableItemTemplate let-port="item">
             {{port.name}} ({{port.country.name}})
         </ng-template>
-    </select-searchable>
+    </ionic-selectable>
 
 ## Item right template
 A template to render the right part of items.
@@ -1196,16 +1184,13 @@ A template to render text when no items have been found.
 
 View:
 
-    <ion-item>
-        <ion-label>Port</ion-label>
-        <ionic-selectable>
-            <ng-template ionicSelectableSearchFailTemplate>
-                <div padding>
-                    No ports found.
-                </div>
-            </ng-template>
-        </ionic-selectable>
-    </ion-item>
+    <ionic-selectable>
+        <ng-template ionicSelectableSearchFailTemplate>
+            <div padding>
+                No ports found.
+            </div>
+        </ng-template>
+    </ionic-selectable>
 
 # Validation
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
