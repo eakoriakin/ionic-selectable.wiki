@@ -1187,17 +1187,17 @@ A template to render title.
 **Note**: If title template is not set, title will be taken from `ion-label`.
 
 ### Demo
-  * [ionic-selectable-title-template](https://stackblitz.com/edit/ionic-selectable-title-template?file=pages/home/home.html)
+  * [Title template](https://ionic-selectable.herokuapp.com/#/title-template)
 
 ### Example
 
 View:
 
-    <select-searchable>
-        <ng-template selectSearchableTitleTemplate>
+    <ionic-selectable>
+        <ng-template ionicSelectableTitleTemplate>
             Port <span style="color: gray;">(Dry)</span>
         </ng-template>
-    </select-searchable>
+    </ionic-selectable>
 
 ## Value template
 A template to render value.
