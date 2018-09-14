@@ -1058,6 +1058,14 @@ View:
         </ng-template>
     </ionic-selectable>
 
+
+CSS:
+
+    .country-flag {
+        display: inline-block;
+        width: 20px;
+    }
+
 ## Item template
 A template to render items.
 
@@ -1089,6 +1097,13 @@ View:
             <img class="country-flag" [src]="port.country.flagUrl" />
         </ng-template>
     </ionic-selectable>
+
+CSS:
+
+    .country-flag {
+        display: inline-block;
+        width: 20px;
+    }
 
 ## Message template
 A template to render message.
