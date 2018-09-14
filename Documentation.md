@@ -1203,17 +1203,17 @@ View:
 A template to render value.
 
 ### Demo
-  * [ionic-selectable-value-template](https://stackblitz.com/edit/ionic-selectable-value-template?file=pages/home/home.html)
+  * [Value template](https://ionic-selectable.herokuapp.com/#/value-template)
 
 ### Example
 
 View:
 
-    <select-searchable>
-        <ng-template selectSearchableValueTemplate let-port="value">
+    <ionic-selectable>
+        <ng-template ionicSelectableValueTemplate let-port="value">
             {{port.name}} ({{port.country.name}})
         </ng-template>
-    </select-searchable>
+    </ionic-selectable>
 
 # Validation
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
