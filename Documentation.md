@@ -962,17 +962,20 @@ TypeScript:
 A template to render Close button.
 
 ### Demo
-  * [ionic-selectable-close-button-template](https://stackblitz.com/edit/ionic-selectable-close-button-template?file=pages/home/home.html)
+  * [Close button template](https://ionic-selectable.herokuapp.com/#/close-button-template)
 
 ### Example
 
 View:
 
-    <select-searchable>
-        <ng-template selectSearchableCloseButtonTemplate>
-            <i class="fas fa-times-circle"></i>
-        </ng-template>
-    </select-searchable>
+    <ion-item>
+        <ion-label>Port</ion-label>
+        <ionic-selectable>
+            <ng-template ionicSelectableCloseButtonTemplate>
+                <ion-icon name="close-circle" style="font-size: 24px;"></ion-icon>
+            </ng-template>
+        </ionic-selectable>
+    </ion-item>
 
 ## Title template
 A template to render title.  
@@ -1186,13 +1189,7 @@ View:
 
     <ion-item>
         <ion-label>Port</ion-label>
-        <ionic-selectable
-            item-content
-            [(ngModel)]="port"
-            itemValueField="id"
-            itemTextField="name"
-            [items]="ports"
-            [canSearch]="true">
+        <ionic-selectable>
             <ng-template ionicSelectableSearchFailTemplate>
                 <div padding>
                     No ports found.
@@ -1200,17 +1197,6 @@ View:
             </ng-template>
         </ionic-selectable>
     </ion-item>
-
-TypeScript:
-
-    ports: Port[];
-    port: Port;
-
-    constructor(
-        private portService: PortService
-    ) {
-        this.ports = this.portService.getPorts();
-    }
 
 # Validation
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
