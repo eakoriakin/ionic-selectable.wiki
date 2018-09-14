@@ -2477,9 +2477,6 @@ Fires when no items have been found.
 ### Type
 `EventEmitter<{ component: SelectSearchableComponent, text: string }>`
 
-### Demo
-  * [ionic-selectable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
-
 ### Example
 
 View:
@@ -2502,9 +2499,6 @@ Fires when some items have been found.
 
 ### Parameters
 `EventEmitter<{ component: SelectSearchableComponent, text: string }>`
-
-### Demo
-  * [ionic-selectable-add-item-on-search-fail](https://stackblitz.com/edit/ionic-selectable-add-item-on-search-fail?file=pages/home/home.html)
 
 ### Example
 
