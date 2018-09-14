@@ -29,9 +29,9 @@
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
   * [Message template](#message-template)
+  * [Multiple values template](#multiple-values-template)
   * [Title template](#title-template)
   * [Value template](#value-template)
-  * [Multiple values template](#multiple-values-template)
   * [Placeholder template](#placeholder-template)
   * [Search fail template](#search-fail-template)
 * [Validation](#validation)
@@ -989,8 +989,7 @@ View:
 
 View:
 
-    <ionic-selectable
-        [isMultiple]="true">
+    <ionic-selectable [isMultiple]="true">
         <ng-template ionicSelectableValueTemplate let-ports="value">
             <div class="ionic-selectable-value-item">
                 {{formatPorts(ports)}}
@@ -1121,6 +1120,34 @@ View:
         </ng-template>
     </ionic-selectable>
 
+## Multiple values template
+A template to render multiple values.
+
+### Demo
+  * [Multiple values template](https://ionic-selectable.herokuapp.com/#/multiple-values-template)
+
+### Example
+
+View:
+
+    <ionic-selectable [isMultiple]="true">
+        <ng-template ionicSelectableValueTemplate let-ports="value">
+            <div class="ionic-selectable-value-item" *ngFor="let port of ports">
+                <img class="value-country-flag" [src]="port.country.flagUrl" />
+                {{port.name}} ({{port.country.name}})
+            </div>
+        </ng-template>
+    </ionic-selectable>
+
+CSS:
+
+    .value-country-flag {
+        display: inline-block;
+        width: 20px;
+        max-width: 100%;
+        height: auto;
+    }
+
 ## Title template
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
@@ -1167,25 +1194,6 @@ View:
     <select-searchable>
         <ng-template selectSearchablePlaceholderTemplate>
             Port
-        </ng-template>
-    </select-searchable>
-
-## Multiple values template
-A template to render multiple values.
-
-### Demo
-  * [ionic-selectable-multiple-values-template](https://stackblitz.com/edit/ionic-selectable-multiple-values-template?file=pages/home/home.html)
-
-### Example
-
-View:
-
-    <select-searchable
-        [isMultiple]="true">
-        <ng-template selectSearchableValueTemplate let-ports="value">
-            <div class="select-searchable-value-item" *ngFor="let port of ports">
-                {{port.name}} ({{port.country.name}})
-            </div>
         </ng-template>
     </select-searchable>
 
