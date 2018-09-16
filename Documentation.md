@@ -1244,8 +1244,7 @@ View:
                 [items]="ports"
                 [canClear]="true"
                 [isMultiple]="true"
-                [isOkButtonEnabled]="portComponent.itemsToConfirm.length >= 1 &&
-portComponent.itemsToConfirm.length <= 3">
+                [isOkButtonEnabled]="portComponent.itemsToConfirm.length >= 1 && portComponent.itemsToConfirm.length <= 3">
                 <ng-template ionicSelectableMessageTemplate>
                     Select between 1 to 3 items.
                 </ng-template>
