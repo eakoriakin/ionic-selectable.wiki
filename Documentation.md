@@ -1312,7 +1312,7 @@ Determines whether to show Clear button.
 `false`
 
 ### Demo
-  * [ionic-selectable-can-clear](https://stackblitz.com/edit/ionic-selectable-can-clear?file=pages/home/home.html)
+  * [canClear](https://stackblitz.com/edit/ionic-selectable-can-clear?file=pages/home/home.html)
 
 ### Example
 
@@ -1391,7 +1391,7 @@ The field is only applicable to **iOS** platform, on **Android** only Cross icon
 `'Cancel'`
 
 ### Demo
-  * [ionic-selectable-close-button-text](https://stackblitz.com/edit/ionic-selectable-close-button-text?file=pages/home/home.html)
+  * [closeButtonText](https://stackblitz.com/edit/ionic-selectable-close-button-text?file=pages/home/home.html)
 
 ### Example
 
@@ -1561,7 +1561,7 @@ Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/co
 `false`
 
 ### Demo
-  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [hasInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 See [onInfiniteScroll](#oninfinitescroll) event.
@@ -1600,7 +1600,7 @@ Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/com
 `false`
 
 ### Demo
-  * [ionic-selectable-virtual-scroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
+  * [hasVirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -1689,7 +1689,7 @@ Determines whether the component is enabled.
 `true`
 
 ### Demo
-  * [ionic-selectable-is-enabled](https://stackblitz.com/edit/ionic-selectable-is-enabled?file=pages/home/home.html)
+  * [isEnabled](https://stackblitz.com/edit/ionic-selectable-is-enabled?file=pages/home/home.html)
 
 ### Example
 
@@ -1709,7 +1709,7 @@ Determines whether multiple items can be selected.
 `false`
 
 ### Demo
-  * [ionic-selectable-is-multiple](https://stackblitz.com/edit/ionic-selectable-is-multiple?file=pages/home/home.html)
+  * [isMultiple](https://stackblitz.com/edit/ionic-selectable-is-multiple?file=pages/home/home.html)
 
 ### Example
 
@@ -1850,7 +1850,7 @@ A placeholder.
 `null`
 
 ### Demo
-  * [ionic-selectable-placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
+  * [placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
 
 ### Example
 
@@ -1945,7 +1945,7 @@ Determines whether item value only should be stored in `ngModel`, not the entire
 `false`
 
 ### Demo
-  * [ionic-selectable-should-store-item-value](https://stackblitz.com/edit/ionic-selectable-should-store-item-value?file=pages/home/home.html)
+  * [shouldStoreItemValue](https://stackblitz.com/edit/ionic-selectable-should-store-item-value?file=pages/home/home.html)
 
 ### Example
 
@@ -2100,7 +2100,7 @@ Promise that resolves when item has been deleted.
 Disables infinite scroll.
 
 ### Demo
-  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [disableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -2122,7 +2122,7 @@ TypeScript:
 Enables infinite scroll.
 
 ### Demo
-  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [enableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -2144,7 +2144,7 @@ TypeScript:
 Ends infinite scroll.
 
 ### Demo
-  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [endInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -2167,7 +2167,7 @@ Ends search process by hiding Loading spinner and refreshing items.
 Use it together with `onSearch` event to indicate search end.
 
 ### Demo
-  * [ionic-selectable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
+  * [endSearch()](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
 
 ### Example
 
@@ -2328,7 +2328,7 @@ Scrolls to the top of Select page content.
 Promise that resolves when scroll has been completed.
 
 ### Demo
-  * [ionic-selectable-scroll-to-top](https://stackblitz.com/edit/ionic-selectable-scroll-to-top?file=pages/home/home.html)
+  * [scrollToTop()](https://stackblitz.com/edit/ionic-selectable-scroll-to-top?file=pages/home/home.html)
 
 ### Example
 
@@ -2389,7 +2389,7 @@ Starts search process by showing Loading spinner.
 Use it together with `onSearch` event to indicate search start.
 
 ### Demo
-  * [ionic-selectable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
+  * [startSearch()](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
 
 ### Example
 
@@ -2485,7 +2485,7 @@ Fires when the user has scrolled to the end of the list.
 `EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Demo
-  * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [onInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ## onOpen
 Fires when the user has opened Select page.
@@ -2532,7 +2532,7 @@ Fires when the user is typing in Searchbar.
 `EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Demo
-  * [ionic-selectable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
+  * [onSearch](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
 
 ### Example
 
