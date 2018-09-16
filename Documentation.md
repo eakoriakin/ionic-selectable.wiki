@@ -35,8 +35,8 @@
   * [Title template](#title-template)
   * [Value template](#value-template)
 * [Validation](#validation)
-  * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
-  * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-min-max-validation?file=pages/home/home.html)
+  * [Required](#required)
+  * [Min/max selection](#minmax-selection)
 * [Fields](#fields)
   * [addButtonText](#addbuttontext)
   * [canAddItem](#canadditem)
@@ -1216,8 +1216,59 @@ View:
     </ionic-selectable>
 
 # Validation
+
+## Required
+
+### Demo and example
   * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
-  * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-min-max-validation?file=pages/home/home.html)
+
+
+## Min/max selection
+
+### Demo
+  * [Min/max selection](https://ionic-selectable.herokuapp.com/#/min-max-validation)
+
+### Example
+
+View:
+
+    <form [formGroup]="form" margin-bottom>
+        <ion-item>
+            <ion-label>Port</ion-label>
+            <ionic-selectable
+                #portComponent
+                item-content
+                formControlName="ports"
+                itemValueField="id"
+                itemTextField="name"
+                [items]="ports"
+                [canClear]="true"
+                [isMultiple]="true"
+                [isOkButtonEnabled]="portComponent.itemsToConfirm.length >= 1 && portComponent.itemsToConfirm.length <= 3">
+                <ng-template ionicSelectableMessageTemplate>
+                    Select between 1 to 3 items.
+                </ng-template>
+            </ionic-selectable>
+        </ion-item>
+        <ion-item>
+            <ion-badge color="danger" *ngIf="!form.valid">Invalid</ion-badge>
+            <ion-badge color="secondary" *ngIf="form.valid">Valid</ion-badge>
+            <button ion-button item-right (click)="reset()" [disabled]="!form.valid">
+                Reset
+            </button>
+        </ion-item>
+    </form>
+
+TypeScript:
+
+    ports: Port[];
+    port: Port;
+
+    constructor(
+        private portService: PortService
+    ) {
+        this.ports = this.portService.getPorts();
+    }
 
 # Fields
 
