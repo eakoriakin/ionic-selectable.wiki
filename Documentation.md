@@ -107,9 +107,9 @@
   * [onSearchFail](#onsearchfail)
   * [onSearchSuccess](#onsearchsuccess)
 * [Errors](#errors)
-  * [SelectSearchable is disabled or already closed](#selectsearchable-is-disabled-or-already-closed)
-  * [SelectSearchable is disabled or already opened](#selectsearchable-is-disabled-or-already-opened)
-  * [SelectSearchable content cannot be scrolled](#selectsearchable-content-cannot-be-scrolled)
+  * [IonicSelectable is disabled or already closed](#ionicselectable-is-disabled-or-already-closed)
+  * [IonicSelectable is disabled or already opened](#ionicselectable-is-disabled-or-already-opened)
+  * [IonicSelectable content cannot be scrolled](#ionicselectable-content-cannot-be-scrolled)
 
 # Grouping
 
@@ -1286,9 +1286,9 @@ Add button text.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         addButtonText="Create">
-    </select-searchable>
+    </ionic-selectable>
 
 ## canAddItem
 Determines whether to allow adding items.
@@ -1318,9 +1318,9 @@ Determines whether to show Clear button.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [canClear]="true">
-    </select-searchable>
+    </ionic-selectable>
 
 ## canDeleteItem
 Determines whether to allow deleting items.
@@ -1359,9 +1359,9 @@ Determines whether to show Searchbar.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [canSearch]="true">
-    </select-searchable>
+    </ionic-selectable>
 
 ## clearButtonText
 Clear button text.
@@ -1376,9 +1376,9 @@ Clear button text.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         clearButtonText="Clear">
-    </select-searchable>
+    </ionic-selectable>
 
 ## closeButtonText
 Close button text.  
@@ -1397,9 +1397,9 @@ The field is only applicable to **iOS** platform, on **Android** only Cross icon
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         closeButtonText="Close">
-    </select-searchable>
+    </ionic-selectable>
 
 ## disabledItems
 A list of items to disable.  
@@ -1487,9 +1487,9 @@ Determines whether Searchbar should receive focus when Select page is opened.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [focusSearchbar]="true">
-    </select-searchable>
+    </ionic-selectable>
 
 ## groupColor
 Group color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
@@ -1504,9 +1504,9 @@ Group color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         groupColor="primary">
-    </select-searchable>
+    </ionic-selectable>
 
 ## groupValueField
 Group property to use as a unique identifier to group items, e.g. `'country.id'`.  
@@ -1525,9 +1525,9 @@ Group property to use as a unique identifier to group items, e.g. `'country.id'`
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         groupValueField="country.id">
-    </select-searchable>
+    </ionic-selectable>
 
 ## groupTextField
 Group property to display, e.g. `'country.name'`.  
@@ -1546,9 +1546,9 @@ Group property to display, e.g. `'country.name'`.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         groupTextField="country.name">
-    </select-searchable>
+    </ionic-selectable>
 
 ## hasInfiniteScroll
 Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/components/infinite-scroll/InfiniteScroll/) is enabled.  
@@ -1579,13 +1579,13 @@ Determines whether user has typed anything in Searchbar.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     let hasSearchText = this.portComponent.hasSearchText;
 
@@ -1606,9 +1606,9 @@ Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/com
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [hasVirtualScroll]="true">
-    </select-searchable>
+    </ionic-selectable>
 
 ## headerColor
 Header color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
@@ -1623,9 +1623,9 @@ Header color. [Ionic colors](https://ionicframework.com/docs/theming/theming-you
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         headerColor="primary">
-    </select-searchable>
+    </ionic-selectable>
 
 ## items
 A list of items.
@@ -1640,9 +1640,9 @@ A list of items.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [items]="ports">
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
@@ -1670,11 +1670,11 @@ After the user has clicked OK button items to confirm are cleared.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent
         [isMultiple]="true"
         [items]="ports">
-    </select-searchable>
+    </ionic-selectable>
     <div>
         Items to confirm: {{portComponent.itemsToConfirm.length}}
     </div>
@@ -1695,9 +1695,9 @@ Determines whether the component is enabled.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [isEnabled]="false">
-    </select-searchable>
+    </ionic-selectable>
 
 ## isMultiple
 Determines whether multiple items can be selected.
@@ -1715,9 +1715,9 @@ Determines whether multiple items can be selected.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [isMultiple]="true">
-    </select-searchable>
+    </ionic-selectable>
 
 ## isOkButtonEnabled
 Determines whether OK button is enabled.
@@ -1732,9 +1732,9 @@ Determines whether OK button is enabled.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [isOkButtonEnabled]="false">
-    </select-searchable>
+    </ionic-selectable>
 
 ## isOnSearchEnabled
 Determines whether `onSearch` event is enabled.  
@@ -1749,9 +1749,9 @@ Determines whether `onSearch` event is enabled.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [isOnSearchEnabled]="false">
-    </select-searchable>
+    </ionic-selectable>
 
 ## isOpened
 Determines whether Select page is opened.
@@ -1766,7 +1766,7 @@ Determines whether Select page is opened.
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     let isOpened = this.portComponent.isOpened;
 
@@ -1783,7 +1783,7 @@ Determines whether search is running.
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     let isSearching = this.portComponent.isSearching;
 
@@ -1801,9 +1801,9 @@ Item property to use as a unique identifier, e.g, `'id'`.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         itemValueField="id">
-    </select-searchable>
+    </ionic-selectable>
 
 ## itemTextField
 Item property to display, e.g, `'name'`.  
@@ -1819,9 +1819,9 @@ Item property to display, e.g, `'name'`.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         itemTextField="name">
-    </select-searchable>
+    </ionic-selectable>
 
 ## okButtonText
 OK button text.
@@ -1836,9 +1836,9 @@ OK button text.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         okButtonText="Select">
-    </select-searchable>
+    </ionic-selectable>
 
 ## placeholder
 A placeholder.
@@ -1856,9 +1856,9 @@ A placeholder.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         placeholder="Port">
-    </select-searchable>
+    </ionic-selectable>
 
 ## searchDebounce
 How long, in milliseconds, to wait to filter items or to trigger `onSearch` event after each keystroke.
@@ -1873,9 +1873,9 @@ How long, in milliseconds, to wait to filter items or to trigger `onSearch` even
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [searchDebounce]="1000">
-    </select-searchable>
+    </ionic-selectable>
 
 ## searchFailText
 Text to display when no items have been found during search.
@@ -1890,9 +1890,9 @@ Text to display when no items have been found during search.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [searchFailText]="'No ports found.'">
-    </select-searchable>
+    </ionic-selectable>
 
 ## searchPlaceholder
 A placeholder for Searchbar.
@@ -1907,9 +1907,9 @@ A placeholder for Searchbar.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         searchPlaceholder="Enter port name">
-    </select-searchable>
+    </ionic-selectable>
 
 ## searchText
 Text that the user has typed in Searchbar.
@@ -1924,13 +1924,13 @@ Text that the user has typed in Searchbar.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     let searchText = this.portComponent.searchText;
 
@@ -1951,9 +1951,9 @@ Determines whether item value only should be stored in `ngModel`, not the entire
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [shouldStoreItemValue]="true">
-    </select-searchable>
+    </ionic-selectable>
 
 
 ## virtualScrollApproxItemHeight
@@ -1970,9 +1970,9 @@ See Ionic VirtualScroll [approxItemHeight](https://ionicframework.com/docs/api/c
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         virtualScrollApproxItemHeight="100px">
-    </select-searchable>
+    </ionic-selectable>
 
 ## virtualScrollApproxItemWidth
 
@@ -1988,9 +1988,9 @@ See Ionic VirtualScroll [approxItemWidth](https://ionicframework.com/docs/api/co
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         virtualScrollApproxItemWidth="100%">
-    </select-searchable>
+    </ionic-selectable>
 
 ## virtualScrollBufferRatio
 
@@ -2006,9 +2006,9 @@ See Ionic VirtualScroll [bufferRatio](https://ionicframework.com/docs/api/compon
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         [virtualScrollBufferRatio]="5">
-    </select-searchable>
+    </ionic-selectable>
 
 ## virtualScrollHeaderFn
 
@@ -2045,13 +2045,13 @@ Clears value.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     clear() {
         this.portComponent.clear();
@@ -2068,13 +2068,13 @@ Promise that resolves when Select page has been closed.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     close() {
         this.portComponent.close();
@@ -2106,13 +2106,13 @@ Disables infinite scroll.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     close() {
         this.portComponent.disableInfiniteScroll();
@@ -2128,13 +2128,13 @@ Enables infinite scroll.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     close() {
         this.portComponent.enableInfiniteScroll();
@@ -2150,13 +2150,13 @@ Ends infinite scroll.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     close() {
         this.portComponent.endInfiniteScroll();
@@ -2173,14 +2173,14 @@ Use it together with `onSearch` event to indicate search end.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         (onSearch)="searchPorts($event)">
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
     searchPorts(event: {
-        component: SelectSearchableComponent,
+        component: IonicSelectableComponent,
         text: string
     }) {
         event.component.startSearch();
@@ -2199,32 +2199,32 @@ Determines whether any item has been selected.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     hasValue() {
         this.portComponent.hasValue();
     }
 
 ## hideAddItemTemplate()
-Hides `selectSearchableAddItemTemplate`.
+Hides `ionicSelectableAddItemTemplate`.
 
 ### Example
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     hideAddItemTemplate() {
         this.portComponent.hideAddItemTemplate();
@@ -2237,13 +2237,13 @@ Hides Loading spinner.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     hideLoading() {
         this.portComponent.hideLoading();
@@ -2260,13 +2260,13 @@ Promise that resolves when Select page has been opened.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     open() {
         this.portComponent.open();
@@ -2285,13 +2285,13 @@ Text to search items by.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     search(text: string) {
         this.portComponent.search(text);
@@ -2308,13 +2308,13 @@ Promise that resolves when scroll has been completed.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     scrollToBottom() {
         this.portComponent.scrollToBottom();
@@ -2334,32 +2334,32 @@ Promise that resolves when scroll has been completed.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     scrollToTop() {
         this.portComponent.scrollToTop();
     }
 
 ## showAddItemTemplate()
-Shows `selectSearchableAddItemTemplate`.
+Shows `ionicSelectableAddItemTemplate`.
 
 ### Example
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     showAddItemTemplate() {
         this.portComponent.showAddItemTemplate();
@@ -2372,13 +2372,13 @@ Shows Loading spinner.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         #portComponent>
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    @ViewChild('portComponent') portComponent: SelectSearchableComponent;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     showLoading() {
         this.portComponent.showLoading();
@@ -2395,14 +2395,14 @@ Use it together with `onSearch` event to indicate search start.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         (onSearch)="searchPorts($event)">
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
     searchPorts(event: {
-        component: SelectSearchableComponent,
+        component: IonicSelectableComponent,
         text: string
     }) {
         event.component.startSearch();
@@ -2415,11 +2415,11 @@ TypeScript:
 
 ## onAddItem
 Fires when the user has clicked Add item button.  
-When the button has been clicked `selectSearchableAddItemTemplate` will be shown. Use the template to create a form to add item.  
+When the button has been clicked `ionicSelectableAddItemTemplate` will be shown. Use the template to create a form to add item.  
 **Note**: `canAddItem` has to be enabled.
 
 ### Type
-`EventEmitter<{ component: SelectSearchableComponent }>`
+`EventEmitter<{ component: IonicSelectableComponent }>`
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
@@ -2429,7 +2429,7 @@ Fires when the user has clicked Delete item button.
 **Note**: `canDeleteItem` has to be enabled.
 
 ### Type
-`EventEmitter<{ component: SelectSearchableComponent, item: any }>`
+`EventEmitter<{ component: IonicSelectableComponent, item: any }>`
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
@@ -2438,20 +2438,20 @@ Fires when the user has clicked Delete item button.
 Fires when the user has selected item/s.
 
 ### Type
-`EventEmitter<{ component: SelectSearchableComponent, value: any }>`
+`EventEmitter<{ component: IonicSelectableComponent, value: any }>`
 
 ### Example
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         (onChange)="portChange($event)">
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
     portChange(event: {
-        component: SelectSearchableComponent,
+        component: IonicSelectableComponent,
         value: any
     }) {
         let port = event.value;
@@ -2461,19 +2461,19 @@ TypeScript:
 Fires when the user has closed Select page.
 
 ### Type
-`EventEmitter<{ component: SelectSearchableComponent }>`
+`EventEmitter<{ component: IonicSelectableComponent }>`
 
 ### Example
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         (onClose)="onClose($event)">
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    onClose(event: { component: SelectSearchableComponent }) {
+    onClose(event: { component: IonicSelectableComponent }) {
 
     }
 
@@ -2482,7 +2482,7 @@ Fires when the user has scrolled to the end of the list.
 **Note**: `hasInfiniteScroll` has to be enabled.
 
 ### Type
-`EventEmitter<{ component: SelectSearchableComponent, text: string }>`
+`EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Demo
   * [ionic-selectable-infinite-scroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
@@ -2494,7 +2494,7 @@ Fires when the user has opened Select page.
 **event**
 ```
 {
-    component: SelectSearchableComponent
+    component: IonicSelectableComponent
 }
 ```
 An object containing a reference to the component.
@@ -2503,23 +2503,23 @@ An object containing a reference to the component.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         (onOpen)="onOpen($event)">
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
-    onOpen(event: { component: SelectSearchableComponent }) {
+    onOpen(event: { component: IonicSelectableComponent }) {
 
     }
 
 ## onSaveItem
 Fires when the user has clicked Edit item button.  
-When the button has been clicked `selectSearchableAddItemTemplate` will be shown. Use the template to create a form to edit item.  
+When the button has been clicked `ionicSelectableAddItemTemplate` will be shown. Use the template to create a form to edit item.  
 **Note**: `canSaveItem` has to be enabled.
 
 ### Type
-`EventEmitter<{ component: SelectSearchableComponent, item: any }>`
+`EventEmitter<{ component: IonicSelectableComponent, item: any }>`
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
@@ -2529,7 +2529,7 @@ Fires when the user is typing in Searchbar.
 **Note**: `canSearch` and `isOnSearchEnabled` has to be enabled.
 
 ### Type
-`EventEmitter<{ component: SelectSearchableComponent, text: string }>`
+`EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Demo
   * [ionic-selectable-on-search](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
@@ -2538,14 +2538,14 @@ Fires when the user is typing in Searchbar.
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         (onSearch)="searchPorts($event)">
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
     searchPorts(event: {
-        component: SelectSearchableComponent,
+        component: IonicSelectableComponent,
         text: string
     }) {
         let portName = event.text;
@@ -2565,20 +2565,20 @@ TypeScript:
 Fires when no items have been found.
 
 ### Type
-`EventEmitter<{ component: SelectSearchableComponent, text: string }>`
+`EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Example
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         (onSearchFail)="onSearchFail($event)">
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
     onSearchFail(event: {
-        component: SelectSearchableComponent,
+        component: IonicSelectableComponent,
         text: string
     }) {
         // Do something.
@@ -2588,20 +2588,20 @@ TypeScript:
 Fires when some items have been found.
 
 ### Parameters
-`EventEmitter<{ component: SelectSearchableComponent, text: string }>`
+`EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Example
 
 View:
 
-    <select-searchable
+    <ionic-selectable
         (onSearchSuccess)="onSearchSuccess($event)">
-    </select-searchable>
+    </ionic-selectable>
 
 TypeScript:
 
     onSearchSuccess(event: {
-        component: SelectSearchableComponent,
+        component: IonicSelectableComponent,
         text: string
     }) {
         // Do something.
@@ -2609,9 +2609,9 @@ TypeScript:
 
 # Errors
 
-## SelectSearchable is disabled or already closed
+## IonicSelectable is disabled or already closed
 ```
-ERROR Error: Uncaught (in promise): SelectSearchable is disabled or already closed.
+ERROR Error: Uncaught (in promise): IonicSelectable is disabled or already closed.
 ```
 
 The error occurs when `close()` method is invoked while component is disabled or closed.  
@@ -2630,9 +2630,9 @@ if (this.portComponent.isEnabled && this.portComponent.isOpened) {
 }
 ```
 
-## SelectSearchable is disabled or already opened
+## IonicSelectable is disabled or already opened
 ```
-ERROR Error: Uncaught (in promise): SelectSearchable is disabled or already opened.
+ERROR Error: Uncaught (in promise): IonicSelectable is disabled or already opened.
 ```
 
 The error occurs when `open()` method is invoked while component is disabled or opened.  
@@ -2651,9 +2651,9 @@ if (this.portComponent.isEnabled && !this.portComponent.isOpened) {
 }
 ```
 
-## SelectSearchable content cannot be scrolled
+## IonicSelectable content cannot be scrolled
 ```
-ERROR Error: Uncaught (in promise): SelectSearchable content cannot be scrolled.
+ERROR Error: Uncaught (in promise): IonicSelectable content cannot be scrolled.
 ```
 
 The error occurs when `scrollToTop()` or `scrollToBottom()` method is invoked while component is not opened.  
