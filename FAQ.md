@@ -1,10 +1,10 @@
-## 1. Why do I get error `Can't bind to 'items' since it isn't a known property of 'select-searchable'`?
+## 1. Why do I get error `Can't bind to 'items' since it isn't a known property of 'ionic-selectable'`?
 
-The error occurs when `SelectSearchableModule` isn't imported to your app module. In case of using lazy loading you need to import `SelectSearchableModule` to every page module.
+The error occurs when `IonicSelectableModule` isn't imported to your app module. In case of using lazy loading you need to import `IonicSelectableModule` to every page module.
 
 ```
 import { LazyPage } from './lazy';
-import { SelectSearchableModule } from 'ionic-select-searchable';
+import { IonicSelectableModule } from 'ionic-selectable';
 
 @NgModule({
     declarations: [
@@ -12,7 +12,7 @@ import { SelectSearchableModule } from 'ionic-select-searchable';
     ],
     imports: [
         IonicPageModule.forChild(LazyPage),
-        SelectSearchableModule
+        IonicSelectableModule
     ]
 })
 export class LazyPageModule { }
@@ -40,9 +40,9 @@ This approach relies on Ionic [VirtualScroll](https://ionicframework.com/docs/ap
 See [demo](https://stackblitz.com/edit/ionic-selectable-virtual-scroll).
 
 ## 3. Why I can only see label but the component does not appear/render?
-Since [2.7.0](../releases/tag/2.7.0) `<select-searchable>` requires Ionic `item-content` attribute to work.
+Since [2.7.0](../releases/tag/2.7.0) `<ionic-selectable>` requires Ionic `item-content` attribute to work.
 ```
-<select-searchable item-content>
-</select-searchable>
+<ionic-selectable item-content>
+</ionic-selectable>
 ```
 
