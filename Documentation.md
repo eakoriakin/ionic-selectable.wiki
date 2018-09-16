@@ -1226,7 +1226,8 @@ View:
 ## Min/max selection
 
 ### Demo
-  * [Min/max selection](https://ionic-selectable.herokuapp.com/#/min-max-validation)
+  * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-min-max-validation?file=pages/home/home.html) (Free - without message template)
+  * [Min/max selection](https://ionic-selectable.herokuapp.com/#/min-max-validation) (Pro - with message template)
 
 ### Example
 
