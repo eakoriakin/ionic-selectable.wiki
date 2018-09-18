@@ -1,21 +1,38 @@
 ## 1. Why do I get error `Can't bind to 'items' since it isn't a known property of 'ionic-selectable'`?
 
-The error occurs when `IonicSelectableModule` isn't imported to your app module. In case of using lazy loading you need to import `IonicSelectableModule` to every page module.
+The error occurs when `IonicSelectableModule` isn't imported to your app or page module.
+
+First, check that `IonicSelectableModule` is imported to your `app.module.ts` that is normally located in `src\app\app.module.ts`.
 
 ```
-import { LazyPage } from './lazy';
 import { IonicSelectableModule } from 'ionic-selectable';
 
 @NgModule({
-    declarations: [
-        LazyPage
-    ],
     imports: [
-        IonicPageModule.forChild(LazyPage),
         IonicSelectableModule
     ]
 })
-export class LazyPageModule { }
+export class AppModule { }
+
+```
+
+Then if you use Ionic 3+ you might be as well using lazy loaded pages. Check if your pages have a module file, for example, `home.module.ts`, and if they do then import `IonicSelectableModule` to each page module too.
+
+```
+import { IonicSelectableModule } from 'ionic-selectable';
+import { HomePage } from './home';
+
+@NgModule({
+    declarations: [
+        HomePage
+    ],
+    imports: [
+        IonicPageModule.forChild(HomePage),
+        IonicSelectableModule
+    ]
+})
+export class HomePageModule { }
+
 ```
 
 ## 2. What's the best way to handle a large amount of items? 
