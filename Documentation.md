@@ -8,6 +8,7 @@
   * [Inside Ionic Modal page](https://stackblitz.com/edit/ionic-selectable-inside-modal?file=pages/home/home.html)
   * [Setting initial value](https://stackblitz.com/edit/ionic-selectable-initial-value?file=pages/home/home.html)
   * [Search items asynchronously](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
+  * [Search by several item fields](https://stackblitz.com/edit/ionic-selectable-on-search?file=pages/home/home.html)
   * [Ionic InfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
   * [Ionic VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
   * [Cascading selection](https://stackblitz.com/edit/ionic-selectable-cascading?file=pages/home/home.html)
