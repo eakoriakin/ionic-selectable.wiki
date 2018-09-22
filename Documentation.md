@@ -74,8 +74,6 @@
   * [searchText](#searchtext)
   * [shouldStoreItemValue](#shouldstoreitemvalue)
   * [virtualScrollApproxItemHeight](#virtualscrollapproxitemheight)
-  * [virtualScrollApproxItemWidth](#virtualscrollapproxitemwidth)
-  * [virtualScrollBufferRatio](#virtualscrollbufferratio)
   * [virtualScrollHeaderFn](#virtualscrollheaderfn)
 * [Methods](#methods)
   * [addItem()](#additem)
@@ -2010,42 +2008,6 @@ View:
 
     <ionic-selectable
         virtualScrollApproxItemHeight="100px">
-    </ionic-selectable>
-
-## virtualScrollApproxItemWidth
-
-See Ionic VirtualScroll [approxItemWidth](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
-
-### Type
-`string`  
-
-### Default value
-`'100%'`
-
-### Example
-
-View:
-
-    <ionic-selectable
-        virtualScrollApproxItemWidth="100%">
-    </ionic-selectable>
-
-## virtualScrollBufferRatio
-
-See Ionic VirtualScroll [bufferRatio](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
-
-### Type
-`number`  
-
-### Default value
-`3`
-
-### Example
-
-View:
-
-    <ionic-selectable
-        [virtualScrollBufferRatio]="5">
     </ionic-selectable>
 
 ## virtualScrollHeaderFn
