@@ -2073,7 +2073,7 @@ Adds item.
 Item to add.
 
 ### Returns
-`Promise<any>`  
+`Promise<void>`  
 Promise that resolves when item has been added.
 
 ### Demo and example
@@ -2102,7 +2102,7 @@ TypeScript:
 Closes Select page.
 
 ### Returns
-`Promise<any>`  
+`Promise<void>`  
 Promise that resolves when Select page has been closed.
 
 ### Example
@@ -2133,7 +2133,7 @@ Deletes item.
 Item to delete.
 
 ### Returns
-`Promise<any>`  
+`Promise<void>`  
 Promise that resolves when item has been deleted.
 
 ### Demo and example
@@ -2298,7 +2298,7 @@ TypeScript:
 Opens Select page.
 
 ### Returns
-`Promise<any>`  
+`Promise<void>`  
 Promise that resolves when Select page has been opened.
 
 ### Example
@@ -2346,7 +2346,7 @@ TypeScript:
 Scrolls to the bottom of Select page content.
 
 ### Returns
-`Promise<any>`  
+`Promise<void>`  
 Promise that resolves when scroll has been completed.
 
 ### Example
@@ -2369,7 +2369,7 @@ TypeScript:
 Scrolls to the top of Select page content.
 
 ### Returns
-`Promise<any>`  
+`Promise<void>`  
 Promise that resolves when scroll has been completed.
 
 ### Demo
