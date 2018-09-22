@@ -1415,8 +1415,7 @@ View:
     </ionic-selectable>
 
 ## closeButtonText
-Close button text.  
-The field is only applicable to **iOS** platform, on **Android** only Cross icon is displayed.
+Close button text.
 
 ### Type
 `string`  
