@@ -48,7 +48,7 @@
   * [clearButtonText](#clearbuttontext)
   * [closeButtonText](#closebuttontext)
   * [disabledItems](#disableditems)
-  * [focusSearchbar](#focussearchbar)
+  * [shouldFocusSearchbar](#shouldfocussearchbar)
   * [groupColor](#groupcolor)
   * [groupValueField](#groupvaluefield)
   * [groupTextField](#grouptextfield)
@@ -1509,7 +1509,7 @@ TypeScript:
         this.disabledLoadingPorts = this.dischargingPorts;
     }
 
-## focusSearchbar
+## shouldFocusSearchbar
 Determines whether Searchbar should receive focus when Select page is opened.
 
 ### Type
@@ -1523,7 +1523,7 @@ Determines whether Searchbar should receive focus when Select page is opened.
 View:
 
     <ionic-selectable
-        [focusSearchbar]="true">
+        [shouldFocusSearchbar]="true">
     </ionic-selectable>
 
 ## groupColor
