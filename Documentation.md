@@ -36,7 +36,7 @@
   * [Title template](#title-template)
   * [Value template](#value-template)
 * [Forms](#forms)
-  * [Required](#required)
+  * [FormControl](#form-control)
   * [Min/max selection](#minmax-selection)
 * [Fields](#fields)
   * [addButtonText](#addbuttontext)
@@ -1245,10 +1245,10 @@ View:
 
 # Forms
 
-## Required
+## FormControl
 
 ### Demo and example
-  * [Required](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
+  * [FormControl](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
 
 
 ## Min/max selection
