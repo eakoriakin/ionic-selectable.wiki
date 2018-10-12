@@ -24,13 +24,13 @@
 * [Templates](#templates)
   * [Add item template](#add-item-template)
   * [Close button template](#close-button-template)
-  * [Displaying multiple values in single line with ellipsis](#displaying-multiple-values-in-single-line-with-ellipsis)
   * [Group template](#group-template)
   * [Group right template](#group-right-template)
   * [Item template](#item-template)
   * [Item right template](#item-right-template)
   * [Message template](#message-template)
   * [Multiple values template](#multiple-values-template)
+  * [Multiple values in single line with ellipsis](#multiple-values-in-single-line-with-ellipsis)
   * [Placeholder template](#placeholder-template)
   * [Search fail template](#search-fail-template)
   * [Title template](#title-template)
@@ -987,30 +987,6 @@ View:
         </ng-template>
     </ionic-selectable>
 
-## Displaying multiple values in single line with ellipsis
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
-### Demo
-  * [Displaying multiple values in single line with ellipsis](https://ionic-selectable.herokuapp.com/#/values-ellipsis-template)
-
-### Example
-
-View:
-
-    <ionic-selectable [isMultiple]="true">
-        <ng-template ionicSelectableValueTemplate let-ports="value">
-            <div class="ionic-selectable-value-item">
-                {{formatPorts(ports)}}
-            </div>
-        </ng-template>
-    </ionic-selectable>
-
-TypeScript:
-
-    formatPorts(ports: Port[]) {
-        return ports.map(port => port.name).join(', ');
-    }
-
 ## Group template
 <a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
 
@@ -1166,6 +1142,30 @@ CSS:
         width: 20px;
         max-width: 100%;
         height: auto;
+    }
+
+## Multiple values in single line with ellipsis
+<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
+
+### Demo
+  * [Multiple values in single line with ellipsis](https://ionic-selectable.herokuapp.com/#/values-ellipsis-template)
+
+### Example
+
+View:
+
+    <ionic-selectable [isMultiple]="true">
+        <ng-template ionicSelectableValueTemplate let-ports="value">
+            <div class="ionic-selectable-value-item">
+                {{formatPorts(ports)}}
+            </div>
+        </ng-template>
+    </ionic-selectable>
+
+TypeScript:
+
+    formatPorts(ports: Port[]) {
+        return ports.map(port => port.name).join(', ');
     }
 
 ## Placeholder template
