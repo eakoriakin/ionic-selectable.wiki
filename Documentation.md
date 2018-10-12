@@ -11,7 +11,7 @@
   * [VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
 * [Grouping](#grouping)
   * [Grouping items](#grouping-items)
-  * [Grouping items with Ionic VirtualScroll](#grouping-items-with-ionic-virtualscroll)
+  * [Grouping items with VirtualScroll](#grouping-items-with-virtualscroll)
 * [Editing](#editing)
   * [Adding, editing and deleting items](#adding-editing-and-deleting-items)
   * [Adding, editing and deleting items asynchronously](#adding-editing-and-deleting-items-asynchronously)
@@ -146,11 +146,11 @@ TypeScript:
         this.ports = this.portService.getPorts();
     }
 
-## Grouping items with Ionic VirtualScroll
+## Grouping items with VirtualScroll
 <a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
 
 ### Demo
-  * [Grouping items with Ionic VirtualScroll](https://ionic-selectable.herokuapp.com/#/grouping-virtual-scroll)
+  * [Grouping items with VirtualScroll](https://ionic-selectable.herokuapp.com/#/grouping-virtual-scroll)
 
 ### Example
 
@@ -2014,7 +2014,7 @@ See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/component
 `Function`  
 
 ### Demo and example
-  * See [Grouping items with Ionic VirtualScroll](#grouping-items-with-ionic-virtualscroll)
+  * See [Grouping items with VirtualScroll](#grouping-items-with-ionic-virtualscroll)
 
 # Methods
 
