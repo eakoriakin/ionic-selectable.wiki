@@ -36,7 +36,7 @@
   * [Title template](#title-template)
   * [Value template](#value-template)
 * [Forms](#forms)
-  * [FormControl](#form-control)
+  * [FormControl](#formcontrol)
   * [Min/max selection](#minmax-selection)
 * [Fields](#fields)
   * [addButtonText](#addbuttontext)
