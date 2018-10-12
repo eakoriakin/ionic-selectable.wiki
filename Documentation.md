@@ -35,7 +35,7 @@
   * [Search fail template](#search-fail-template)
   * [Title template](#title-template)
   * [Value template](#value-template)
-* [Validation](#validation)
+* [Forms](#forms)
   * [Required](#required)
   * [Min/max selection](#minmax-selection)
 * [Fields](#fields)
@@ -1243,7 +1243,7 @@ View:
         </ng-template>
     </ionic-selectable>
 
-# Validation
+# Forms
 
 ## Required
 
