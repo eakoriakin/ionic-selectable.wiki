@@ -30,7 +30,7 @@
   * [Item right template](#item-right-template)
   * [Message template](#message-template)
   * [Multiple values template](#multiple-values-template)
-  * [Multiple values in single line with ellipsis](#multiple-values-in-single-line-with-ellipsis)
+  * [Multiple values with ellipsis template](#multiple-values-with-ellipsis-template)
   * [Placeholder template](#placeholder-template)
   * [Search fail template](#search-fail-template)
   * [Title template](#title-template)
@@ -1144,11 +1144,11 @@ CSS:
         height: auto;
     }
 
-## Multiple values in single line with ellipsis
+## Multiple values with ellipsis template
 <a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
 
 ### Demo
-  * [Multiple values in single line with ellipsis](https://ionic-selectable.herokuapp.com/#/values-ellipsis-template)
+  * [Multiple values with ellipsis template](https://ionic-selectable.herokuapp.com/#/values-ellipsis-template)
 
 ### Example
 
