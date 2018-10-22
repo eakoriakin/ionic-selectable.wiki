@@ -109,8 +109,6 @@
 # Grouping
 
 ## Grouping items
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 ### Demo
   * [Grouping items](https://ionic-selectable.herokuapp.com/#/grouping)
 
@@ -147,8 +145,6 @@ TypeScript:
     }
 
 ## Grouping items with VirtualScroll
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 ### Demo
   * [Grouping items with VirtualScroll](https://ionic-selectable.herokuapp.com/#/grouping-virtual-scroll)
 
@@ -192,8 +188,6 @@ TypeScript:
 # Editing
 
 ## Adding, editing and deleting items
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 ### Demo
   * [Adding, editing and deleting items](https://ionic-selectable.herokuapp.com/#/editing)
 
@@ -374,8 +368,6 @@ TypeScript:
     }
 
 ## Adding, editing and deleting items asynchronously
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 ### Demo
   * [Adding, editing and deleting items asynchronously](https://ionic-selectable.herokuapp.com/#/editing-async)
 
@@ -610,8 +602,6 @@ TypeScript:
     }
 
 ## Adding item when search fails
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 ### Demo
   * [Adding item when search fails](https://ionic-selectable.herokuapp.com/#/adding-on-search-fail)
 
@@ -763,8 +753,6 @@ TypeScript:
     }
 
 ## Adding item asynchronously when search fails
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 ### Demo
   * [Adding item asynchronously when search fails](https://ionic-selectable.herokuapp.com/#/adding-on-search-fail-async)
 
@@ -960,8 +948,6 @@ TypeScript:
 # Templates
 
 ## Add item template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to add item.
 
 ### Demo and example
@@ -984,8 +970,6 @@ View:
     </ionic-selectable>
 
 ## Group template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render groups.
 
 ### Parameters
@@ -1013,8 +997,6 @@ View:
     </ionic-selectable>
 
 ## Group right template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render the right part of groups.
 
 ### Parameters
@@ -1050,8 +1032,6 @@ CSS:
     }
 
 ## Item template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render items.
 
 ### Demo
@@ -1068,8 +1048,6 @@ View:
     </ionic-selectable>
 
 ## Item right template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render the right part of items.
 
 ### Demo
@@ -1093,8 +1071,6 @@ CSS:
     }
 
 ## Message template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render message.
 
 ### Demo
@@ -1111,8 +1087,6 @@ View:
     </ionic-selectable>
 
 ## Multiple values template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render multiple values.
 
 ### Demo
@@ -1141,8 +1115,6 @@ CSS:
     }
 
 ## Multiple values with ellipsis template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 ### Demo
   * [Multiple values with ellipsis template](https://ionic-selectable.herokuapp.com/#/values-ellipsis-template)
 
@@ -1165,8 +1137,6 @@ TypeScript:
     }
 
 ## Placeholder template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render placeholder.
 
 ### Demo
@@ -1183,8 +1153,6 @@ View:
     </ionic-selectable>
 
 ## Search fail template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render text when no items have been found.
 
 ### Demo
@@ -1203,8 +1171,6 @@ View:
     </ionic-selectable>
 
 ## Title template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
 
@@ -1222,8 +1188,6 @@ View:
     </ionic-selectable>
 
 ## Value template
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A template to render value.
 
 ### Demo
@@ -1315,8 +1279,6 @@ View:
     </ionic-selectable>
 
 ## canAddItem
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Determines whether to allow adding items.
 
 ### Type
@@ -1349,8 +1311,6 @@ View:
     </ionic-selectable>
 
 ## canDeleteItem
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Determines whether to allow deleting items.
 
 ### Type
@@ -1363,8 +1323,6 @@ Determines whether to allow deleting items.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## canSaveItem
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Determines whether to allow editing items.
 
 ### Type
@@ -1431,8 +1389,6 @@ View:
     </ionic-selectable>
 
 ## disabledItems
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 A list of items to disable.  
 
 ### Type
@@ -2006,8 +1962,6 @@ View:
     </ionic-selectable>
 
 ## virtualScrollHeaderFn
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
 
 ### Type
@@ -2019,8 +1973,6 @@ See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/component
 # Methods
 
 ## addItem()
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Adds item.  
 **Note**: If you want an item to be added to the original array as well use two-way data binding syntax on `[(items)]` field.
 
@@ -2079,8 +2031,6 @@ TypeScript:
     }
 
 ## deleteItem()
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Deletes item.  
 **Note**: If you want an item to be deleted from the original array as well use two-way data binding syntax on `[(items)]` field.
 
@@ -2212,8 +2162,6 @@ TypeScript:
     }
 
 ## hideAddItemTemplate()
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Hides `ionicSelectableAddItemTemplate`.
 
 ### Example
@@ -2349,8 +2297,6 @@ TypeScript:
     }
 
 ## showAddItemTemplate()
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Shows `ionicSelectableAddItemTemplate`.
 
 ### Example
@@ -2418,8 +2364,6 @@ TypeScript:
 # Events
 
 ## onAddItem
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Fires when the user has clicked Add item button.  
 When the button has been clicked `ionicSelectableAddItemTemplate` will be shown. Use the template to create a form to add item.  
 **Note**: `canAddItem` has to be enabled.
@@ -2431,8 +2375,6 @@ When the button has been clicked `ionicSelectableAddItemTemplate` will be shown.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## onDeleteItem
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Fires when the user has clicked Delete item button.  
 **Note**: `canDeleteItem` has to be enabled.
 
@@ -2522,8 +2464,6 @@ TypeScript:
     }
 
 ## onSaveItem
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Fires when the user has clicked Edit item button.  
 When the button has been clicked `ionicSelectableAddItemTemplate` will be shown. Use the template to create a form to edit item.  
 **Note**: `canSaveItem` has to be enabled.
@@ -2572,8 +2512,6 @@ TypeScript:
     }
 
 ## onSearchFail
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Fires when no items have been found.
 
 ### Type
@@ -2597,8 +2535,6 @@ TypeScript:
     }
 
 ## onSearchSuccess
-<a href="https://market.ionicframework.com/plugins/ionic-selectable-pro" title="Available in Ionic Selectable Pro"><img src="https://raw.githubusercontent.com/wiki/eakoriakin/ionic-selectable/pro.png"></a>
-
 Fires when some items have been found.
 
 ### Parameters
