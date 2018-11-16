@@ -119,7 +119,7 @@ View:
     <ion-item>
         <ion-label>Port</ion-label>
         <ionic-selectable
-            item-content
+            item-content // Required for Ionic 3 only.
             [(ngModel)]="port"
             itemValueField="id"
             itemTextField="name"
@@ -155,7 +155,7 @@ View:
     <ion-item>
         <ion-label>Port</ion-label>
         <ionic-selectable
-            item-content
+            item-content // Required for Ionic 3 only.
             [(ngModel)]="port"
             itemValueField="id"
             itemTextField="name"
@@ -203,7 +203,7 @@ View:
         -->
         <ionic-selectable
             #portComponent
-            item-content
+            item-content // Required for Ionic 3 only.
             [(ngModel)]="port"
             itemValueField="id"
             itemTextField="name"
@@ -238,7 +238,7 @@ View:
                         <ion-item>
                             <ion-label>Country</ion-label>
                             <ionic-selectable
-                                item-content
+                                item-content // Required for Ionic 3 only.
                                 formControlName="portCountry"
                                 itemValueField="id"
                                 itemTextField="name"
@@ -383,7 +383,7 @@ View:
         -->
         <ionic-selectable
             #portComponent
-            item-content
+            item-content // Required for Ionic 3 only.
             [(ngModel)]="port"
             itemValueField="id"
             itemTextField="name"
@@ -419,7 +419,7 @@ View:
                         <ion-item>
                             <ion-label>Country</ion-label>
                             <ionic-selectable
-                                item-content
+                                item-content // Required for Ionic 3 only.
                                 formControlName="portCountry"
                                 itemValueField="id"
                                 itemTextField="name"
@@ -613,7 +613,7 @@ View:
         <ion-label>Port</ion-label>
         <ionic-selectable
             #portComponent
-            item-content
+            item-content // Required for Ionic 3 only.
             [(ngModel)]="port"
             itemValueField="id"
             itemTextField="name"
@@ -646,7 +646,7 @@ View:
                         <ion-item>
                             <ion-label>Country</ion-label>
                             <ionic-selectable
-                                item-content
+                                item-content // Required for Ionic 3 only.
                                 formControlName="portCountry"
                                 itemValueField="id"
                                 itemTextField="name"
@@ -764,7 +764,7 @@ View:
         <ion-label>Port</ion-label>
         <ionic-selectable
             #portComponent
-            item-content
+            item-content // Required for Ionic 3 only.
             [(ngModel)]="port"
             itemValueField="id"
             itemTextField="name"
@@ -798,7 +798,7 @@ View:
                         <ion-item>
                             <ion-label>Country</ion-label>
                             <ionic-selectable
-                                item-content
+                                item-content // Required for Ionic 3 only.
                                 formControlName="portCountry"
                                 itemValueField="id"
                                 itemTextField="name"
@@ -1226,7 +1226,7 @@ View:
             <ion-label>Port</ion-label>
             <ionic-selectable
                 #portComponent
-                item-content
+                item-content // Required for Ionic 3 only.
                 formControlName="ports"
                 itemValueField="id"
                 itemTextField="name"
@@ -1407,7 +1407,7 @@ View:
     <ion-item>
         <ion-label>Loading Ports</ion-label>
         <ionic-selectable
-            item-content
+            item-content // Required for Ionic 3 only.
             [(ngModel)]="loadingPorts"
             itemValueField="id"
             itemTextField="name"
@@ -1421,7 +1421,7 @@ View:
     <ion-item>
         <ion-label>Discharging Ports</ion-label>
         <ionic-selectable
-            item-content
+            item-content // Required for Ionic 3 only.
             [(ngModel)]="dischargingPorts"
             itemValueField="id"
             itemTextField="name"
