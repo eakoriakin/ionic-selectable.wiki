@@ -102,6 +102,7 @@
   * [onSearch](#onsearch)
   * [onSearchFail](#onsearchfail)
   * [onSearchSuccess](#onsearchsuccess)
+  * [onSelect](#onselect)
 * [Errors](#errors)
   * [IonicSelectable is disabled or already closed](#ionicselectable-is-disabled-or-already-closed)
   * [IonicSelectable is disabled or already opened](#ionicselectable-is-disabled-or-already-opened)
@@ -2553,7 +2554,7 @@ TypeScript:
         component: IonicSelectableComponent,
         text: string
     }) {
-        // Do something.
+
     }
 
 ## onSearchSuccess
@@ -2576,7 +2577,33 @@ TypeScript:
         component: IonicSelectableComponent,
         text: string
     }) {
-        // Do something.
+
+    }
+
+## onSelect
+`Version added: 3.2.0, 4.2.0`  
+
+Fires when an item has been selected or unselected.
+
+### Parameters
+`EventEmitter<{ component: IonicSelectableComponent, item: any, isSelected: boolean }>`
+
+### Example
+
+View:
+
+    <ionic-selectable
+        (onSelect)="onSelect($event)">
+    </ionic-selectable>
+
+TypeScript:
+
+    onSelect(event: {
+        component: IonicSelectableComponent,
+        item: any,
+        isSelected: boolean
+    }) {
+
     }
 
 # Errors
