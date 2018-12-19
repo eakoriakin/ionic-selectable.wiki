@@ -54,6 +54,7 @@
   * [headerColor](#headercolor)
   * [items](#items)
   * [itemsToConfirm](#itemstoconfirm)
+  * [isBackdropCloseEnabled](#isbackdropcloseenabled)
   * [isEnabled](#isenabled)
   * [isMultiple](#ismultiple)
   * [isOkButtonEnabled](#isokbuttonenabled)
@@ -1665,6 +1666,23 @@ View:
     <div>
         Items to confirm: {{portComponent.itemsToConfirm.length}}
     </div>
+
+## isBackdropCloseEnabled
+Determines whether Select page should be closed when backdrop is clicked.
+
+### Type
+`boolean`
+
+### Default value
+`true`
+
+### Example
+
+View:
+
+    <ionic-selectable
+        [isBackdropCloseEnabled]="false">
+    </ionic-selectable>
 
 ## isEnabled
 Determines whether the component is enabled.
