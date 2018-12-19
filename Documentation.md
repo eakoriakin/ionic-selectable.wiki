@@ -2387,7 +2387,7 @@ TypeScript:
 # Events
 
 ## onAddItem
-Fires when the user has clicked Add item button.  
+Fires when Add item button has been clicked.  
 When the button has been clicked `ionicSelectableAddItemTemplate` will be shown. Use the template to create a form to add item.  
 **Note**: `canAddItem` has to be enabled.
 
@@ -2398,7 +2398,7 @@ When the button has been clicked `ionicSelectableAddItemTemplate` will be shown.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## onDeleteItem
-Fires when the user has clicked Delete item button.  
+Fires when Delete item button has been clicked.  
 **Note**: `canDeleteItem` has to be enabled.
 
 ### Type
@@ -2408,7 +2408,7 @@ Fires when the user has clicked Delete item button.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## onChange
-Fires when the user has selected item/s.
+Fires when item/s has been selected and Select page closed.
 
 ### Type
 `EventEmitter<{ component: IonicSelectableComponent, value: any }>`
@@ -2431,7 +2431,7 @@ TypeScript:
     }
 
 ## onClose
-Fires when the user has closed Select page.
+Fires when Select page has been closed.
 
 ### Type
 `EventEmitter<{ component: IonicSelectableComponent }>`
@@ -2461,7 +2461,7 @@ Fires when the user has scrolled to the end of the list.
   * [onInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ## onOpen
-Fires when the user has opened Select page.
+Fires when Select page has been opened.
 
 ### Parameters
 **event**
@@ -2487,7 +2487,7 @@ TypeScript:
     }
 
 ## onSaveItem
-Fires when the user has clicked Edit item button.  
+Fires when Edit item button has been clicked.  
 When the button has been clicked `ionicSelectableAddItemTemplate` will be shown. Use the template to create a form to edit item.  
 **Note**: `canSaveItem` has to be enabled.
 
