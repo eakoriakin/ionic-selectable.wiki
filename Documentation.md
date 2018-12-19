@@ -95,6 +95,7 @@
   * [onAddItem](#onadditem)
   * [onDeleteItem](#ondeleteitem)
   * [onChange](#onchange)
+  * [onClear](#onclear)
   * [onClose](#onclose)
   * [onInfiniteScroll](#oninfinitescroll)
   * [onOpen](#onopen)
@@ -2430,6 +2431,26 @@ TypeScript:
         let port = event.value;
     }
 
+## onClear
+Fires when Clear button has been clicked.
+
+### Type
+`EventEmitter<{ component: IonicSelectableComponent, items: any[] }>`
+
+### Example
+
+View:
+
+    <ionic-selectable
+        (onClear)="onClear($event)">
+    </ionic-selectable>
+
+TypeScript:
+
+    onClear(event: { component: IonicSelectableComponent, items: any[] }) {
+
+    }
+
 ## onClose
 Fires when Select page has been closed.
 
@@ -2463,14 +2484,8 @@ Fires when the user has scrolled to the end of the list.
 ## onOpen
 Fires when Select page has been opened.
 
-### Parameters
-**event**
-```
-{
-    component: IonicSelectableComponent
-}
-```
-An object containing a reference to the component.
+### Type
+`EventEmitter<{ component: IonicSelectableComponent }>`
 
 ### Example
 
@@ -2560,7 +2575,7 @@ TypeScript:
 ## onSearchSuccess
 Fires when some items have been found.
 
-### Parameters
+### Type
 `EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Example
@@ -2585,7 +2600,7 @@ TypeScript:
 
 Fires when an item has been selected or unselected.
 
-### Parameters
+### Type
 `EventEmitter<{ component: IonicSelectableComponent, item: any, isSelected: boolean }>`
 
 ### Example
