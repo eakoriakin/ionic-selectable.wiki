@@ -1668,6 +1668,7 @@ View:
     </div>
 
 ## isBackdropCloseEnabled
+_Vesrion added: 3.2.0, 4.2.0_  
 Determines whether Select page should be closed when backdrop is clicked.
 
 ### Type
