@@ -2447,7 +2447,10 @@ View:
 
 TypeScript:
 
-    onClear(event: { component: IonicSelectableComponent, items: any[] }) {
+    onClear(event: {
+        component: IonicSelectableComponent,
+        items: any[]
+    }) {
 
     }
 
