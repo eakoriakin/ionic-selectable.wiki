@@ -49,6 +49,7 @@
   * [groupValueField](#groupvaluefield)
   * [groupTextField](#grouptextfield)
   * [hasInfiniteScroll](#hasinfinitescroll)
+  * [hasOkButton](#hasokbutton)
   * [hasSearchText](#hassearchtext)
   * [hasVirtualScroll](#hasvirtualscroll)
   * [headerColor](#headercolor)
@@ -1554,6 +1555,25 @@ Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/co
 
 ### Example
 See [onInfiniteScroll](#oninfinitescroll) event.
+
+## hasOkButton
+Determines whether OK button is visible for single selection.  
+By default OK button is visible only for multiple selection.  
+**Note**: It is always true for multiple selection and cannot be changed.
+
+### Type
+`boolean`
+
+### Default value
+`false`
+
+### Example
+
+View:
+
+    <ionic-selectable
+        [hasOkButton]="true">
+    </ionic-selectable>
 
 ## hasSearchText
 Determines whether user has typed anything in Searchbar.
