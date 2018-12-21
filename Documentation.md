@@ -1267,11 +1267,8 @@ TypeScript:
 ## addButtonText
 Add button text.
 
-### Type
-`string`  
-
-### Default value
-`'Add'`
+### Type and default value
+`string` | `'Add'`
 
 ### Example
 
