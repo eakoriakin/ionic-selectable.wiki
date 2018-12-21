@@ -1281,11 +1281,8 @@ View:
 ## canAddItem
 Determines whether to allow adding items.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
@@ -1293,11 +1290,8 @@ Determines whether to allow adding items.
 ## canClear
 Determines whether to show Clear button.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Demo
   * [canClear](https://stackblitz.com/edit/ionic-selectable-can-clear?file=pages/home/home.html)
@@ -1313,11 +1307,8 @@ View:
 ## canDeleteItem
 Determines whether to allow deleting items.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
@@ -1325,11 +1316,8 @@ Determines whether to allow deleting items.
 ## canSaveItem
 Determines whether to allow editing items.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
@@ -1337,11 +1325,8 @@ Determines whether to allow editing items.
 ## canSearch
 Determines whether to show Searchbar.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Example
 
@@ -1354,11 +1339,8 @@ View:
 ## clearButtonText
 Clear button text.
 
-### Type
-`string`  
-
-### Default value
-`'Clear'`
+### Type and default value
+`string` | `'Clear'`
 
 ### Example
 
@@ -1371,11 +1353,8 @@ View:
 ## closeButtonText
 Close button text.
 
-### Type
-`string`  
-
-### Default value
-`'Cancel'`
+### Type and default value
+`string` | `'Cancel'`
 
 ### Demo
   * [closeButtonText](https://stackblitz.com/edit/ionic-selectable-close-button-text?file=pages/home/home.html)
@@ -1391,11 +1370,8 @@ View:
 ## disabledItems
 A list of items to disable.  
 
-### Type
-`Array`  
-
-### Default value
-`[]`
+### Type and default value
+`Array` | `[]`
 
 ### Demo
   * [Disabling items](https://stackblitz.com/edit/ionic-selectable-disabled-items?file=pages/home/home.html)
@@ -1464,11 +1440,8 @@ TypeScript:
 ## shouldFocusSearchbar
 Determines whether Searchbar should receive focus when Select page is opened.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Example
 
@@ -1481,11 +1454,8 @@ View:
 ## groupColor
 Group color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
 
-### Type
-`string`  
-
-### Default value
-`null`
+### Type and default value
+`string` | `null`
 
 ### Example
 
@@ -1499,11 +1469,8 @@ View:
 Group property to use as a unique identifier to group items, e.g. `'country.id'`.  
 **Note**: `items` should be an object array.
 
-### Type
-`string`  
-
-### Default value
-`null`
+### Type and default value
+`string` | `null`
 
 ### Demo
   * See [Grouping items](#grouping-items)
@@ -1520,11 +1487,8 @@ View:
 Group property to display, e.g. `'country.name'`.  
 **Note**: `items` should be an object array.
 
-### Type
-`string`  
-
-### Default value
-`null`
+### Type and default value
+`string` | `null`
 
 ### Demo
   * See [Grouping items](#grouping-items)
@@ -1541,11 +1505,8 @@ View:
 Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/components/infinite-scroll/InfiniteScroll/) is enabled.  
 **Note**: Infinite scroll cannot be used together with virtual scroll.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Demo
   * [hasInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
@@ -1558,11 +1519,8 @@ Determines whether OK button is visible for single selection.
 By default OK button is visible only for multiple selection.  
 **Note**: It is always true for multiple selection and cannot be changed.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Example
 
@@ -1575,11 +1533,8 @@ View:
 ## hasSearchText
 Determines whether user has typed anything in Searchbar.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Example
 
@@ -1599,11 +1554,8 @@ TypeScript:
 Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/) is enabled.  
 **Note**: Virtual scroll cannot be used together with infinite scroll.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Demo
   * [hasVirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
@@ -1619,11 +1571,8 @@ View:
 ## headerColor
 Header color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
 
-### Type
-`string`  
-
-### Default value
-`null`
+### Type and default value
+`string` | `null`
 
 ### Example
 
@@ -1636,11 +1585,8 @@ View:
 ## items
 A list of items.
 
-### Type
-`Array`  
-
-### Default value
-`[]`
+### Type and default value
+`Array` | `[]`
 
 ### Example
 
@@ -1666,11 +1612,8 @@ A list of items that are selected and awaiting confirmation by user, when he has
 After the user has clicked OK button items to confirm are cleared.  
 **Note**: `isMultiple` has to be enabled.
 
-### Type
-`Array`  
-
-### Default value
-`[]`
+### Type and default value
+`Array` | `[]`
 
 ### Example
 
@@ -1690,11 +1633,8 @@ View:
   
 Determines whether Select page should be closed when backdrop is clicked.
 
-### Type
-`boolean`
-
-### Default value
-`true`
+### Type and default value
+`boolean` | `true`
 
 ### Example
 
@@ -1707,11 +1647,8 @@ View:
 ## isEnabled
 Determines whether the component is enabled.
 
-### Type
-`boolean`
-
-### Default value
-`true`
+### Type and default value
+`boolean` | `true`
 
 ### Demo
   * [isEnabled](https://stackblitz.com/edit/ionic-selectable-is-enabled?file=pages/home/home.html)
@@ -1727,11 +1664,8 @@ View:
 ## isMultiple
 Determines whether multiple items can be selected.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Demo
   * [isMultiple](https://stackblitz.com/edit/ionic-selectable-is-multiple?file=pages/home/home.html)
@@ -1747,11 +1681,8 @@ View:
 ## isOkButtonEnabled
 Determines whether OK button is enabled.
 
-### Type
-`boolean`
-
-### Default value
-`true`
+### Type and default value
+`boolean` | `true`
 
 ### Example
 
@@ -1764,11 +1695,8 @@ View:
 ## isOnSearchEnabled
 Determines whether `onSearch` event is enabled.  
 
-### Type
-`boolean`
-
-### Default value
-`true`
+### Type and default value
+`boolean` | `true`
 
 ### Example
 
@@ -1781,11 +1709,8 @@ View:
 ## isOpened
 Determines whether Select page is opened.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Example
 
@@ -1798,11 +1723,8 @@ TypeScript:
 ## isSearching
 Determines whether search is running.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Example
 
@@ -1816,11 +1738,8 @@ TypeScript:
 Item property to use as a unique identifier, e.g, `'id'`.  
 **Note**: `items` should be an object array.
 
-### Type
-`string`  
-
-### Default value
-`null`
+### Type and default value
+`string` | `null`
 
 ### Example
 
@@ -1834,11 +1753,8 @@ View:
 Item property to display, e.g, `'name'`.  
 **Note**: `items` should be an object array.
 
-### Type
-`string`  
-
-### Default value
-`null`
+### Type and default value
+`string` | `null`
 
 ### Example
 
@@ -1851,11 +1767,8 @@ View:
 ## okButtonText
 OK button text.
 
-### Type
-`string`  
-
-### Default value
-`'OK'`
+### Type and default value
+`string` | `'OK'`
 
 ### Example
 
@@ -1868,11 +1781,8 @@ View:
 ## placeholder
 A placeholder.
 
-### Type
-`string`  
-
-### Default value
-`null`
+### Type and default value
+`string` | `null`
 
 ### Demo
   * [placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
@@ -1888,11 +1798,8 @@ View:
 ## searchDebounce
 How long, in milliseconds, to wait to filter items or to trigger `onSearch` event after each keystroke.
 
-### Type
-`number`  
-
-### Default value
-`250`
+### Type and default value
+`number` | `250`
 
 ### Example
 
@@ -1905,11 +1812,8 @@ View:
 ## searchFailText
 Text to display when no items have been found during search.
 
-### Type
-`string`  
-
-### Default value
-`'No items found.'`
+### Type and default value
+`string` | `'No items found.'`
 
 ### Example
 
@@ -1922,11 +1826,8 @@ View:
 ## searchPlaceholder
 A placeholder for Searchbar.
 
-### Type
-`string`  
-
-### Default value
-`'Search'`
+### Type and default value
+`string` | `'Search'`
 
 ### Example
 
@@ -1941,11 +1842,8 @@ View:
 
 Text that the user has typed in Searchbar.
 
-### Type
-`string`
-
-### Default value
-`''`
+### Type and default value
+`string` | `''`
 
 ### Example
 
@@ -1965,11 +1863,8 @@ TypeScript:
 Determines whether item value only should be stored in `ngModel`, not the entire item.  
 **Note**: Item value is defined by `itemValueField`.
 
-### Type
-`boolean`
-
-### Default value
-`false`
+### Type and default value
+`boolean` | `false`
 
 ### Demo
   * [shouldStoreItemValue](https://stackblitz.com/edit/ionic-selectable-should-store-item-value?file=pages/home/home.html)
@@ -1987,11 +1882,8 @@ View:
 
 See Ionic VirtualScroll [approxItemHeight](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
 
-### Type
-`string`  
-
-### Default value
-`'40px'`
+### Type and default value
+`string` | `'40px'`
 
 ### Example
 
@@ -2005,7 +1897,7 @@ View:
 See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
 
 ### Type
-`Function`  
+`Function`
 
 ### Demo and example
   * See [Grouping items with VirtualScroll](#grouping-items-with-ionic-virtualscroll)
