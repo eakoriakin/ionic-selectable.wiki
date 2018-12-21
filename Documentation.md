@@ -1400,7 +1400,7 @@ A list of items to disable.
 `[]`
 
 ### Demo
-  * [Disabling items](https://ionic-selectable.herokuapp.com/#/disabling-items)
+  * [Disabling items](https://stackblitz.com/edit/ionic-selectable-disabled-items?file=pages/home/home.html)
 
 ### Example
 
