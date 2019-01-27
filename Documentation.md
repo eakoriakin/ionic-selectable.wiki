@@ -193,7 +193,7 @@ TypeScript:
 
 ## Adding, editing and deleting items
 ### Demo
-  * [Adding, editing and deleting items](https://ionic-selectable.herokuapp.com/#/editing)
+  * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-selectable-editing?file=app/pages/home/home.html)
 
 ### Example
 
@@ -373,7 +373,7 @@ TypeScript:
 
 ## Adding, editing and deleting items asynchronously
 ### Demo
-  * [Adding, editing and deleting items asynchronously](https://ionic-selectable.herokuapp.com/#/editing-async)
+  * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-selectable-editing-async?file=app/pages/home/home.html)
 
 ### Example
 
@@ -607,7 +607,7 @@ TypeScript:
 
 ## Adding item when search fails
 ### Demo
-  * [Adding item when search fails](https://ionic-selectable.herokuapp.com/#/adding-on-search-fail)
+  * [Adding item when search fails](https://stackblitz.com/edit/ionic-selectable-adding-on-search-fail?file=app/pages/home/home.html)
 
 ### Example
 
@@ -758,7 +758,7 @@ TypeScript:
 
 ## Adding item asynchronously when search fails
 ### Demo
-  * [Adding item asynchronously when search fails](https://ionic-selectable.herokuapp.com/#/adding-on-search-fail-async)
+  * [Adding item asynchronously when search fails](https://stackblitz.com/edit/ionic-selectable-adding-on-search-fail-async?file=app/pages/home/home.html)
 
 ### Example
 
