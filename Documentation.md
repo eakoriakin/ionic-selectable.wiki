@@ -34,6 +34,7 @@
   * [Value template](#value-template)
 * [Forms](#forms)
   * [FormControl](#formcontrol)
+  * [FormArray](https://stackblitz.com/edit/ionic-selectable-form-array?file=app/pages/home/home.ts)
   * [Min/max selection](#minmax-selection)
 * [Fields](#fields)
   * [addButtonText](#addbuttontext)
