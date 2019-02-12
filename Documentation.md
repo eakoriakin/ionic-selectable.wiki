@@ -1,7 +1,7 @@
 * [FAQ](#faq)
   * [Why do I get error `Can't bind to 'items' since it isn't a known property of 'ionic-selectable'`?](#why-do-i-get-error-cant-bind-to-items-since-it-isnt-a-known-property-of-ionic-selectable)
-  * [What is the best way to handle a large amount of items?]()
-  * [Why the component does not appear and only label is visible?]()
+  * [What is the best way to handle a large amount of items?](#what-is-the-best-way-to-handle-a-large-amount-of-items)
+  * [Why the component does not appear and only label is visible?](#why-the-component-does-not-appear-and-only-label-is-visible)
 * Use cases
   * [Basic](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
   * [Cascading](https://stackblitz.com/edit/ionic-selectable-cascading?file=pages/home/home.html)
@@ -176,7 +176,7 @@ This approach relies on Ionic [VirtualScroll](https://ionicframework.com/docs/ap
 See [demo](https://stackblitz.com/edit/ionic-selectable-virtual-scroll).
 
 ## Why the component does not appear and only label is visible?
-Versions from [2.7.0](../releases/tag/2.7.0) to `3.*.*` requires Ionic `item-content` attribute.
+Versions from [2.7.0](../releases/tag/2.7.0) to `3.*.*` require Ionic `item-content` attribute.
 Version `4.*.*` doesn't need it.
 ```
 <ionic-selectable item-content>
