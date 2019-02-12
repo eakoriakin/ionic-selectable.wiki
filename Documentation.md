@@ -1,5 +1,5 @@
 * [FAQ](#faq)
-  * [Why do I get error `Can't bind to 'items' since it isn't a known property of 'ionic-selectable'`?]()
+  * [Why do I get error `Can't bind to 'items' since it isn't a known property of 'ionic-selectable'`?](why-do-i-get-error-cant-bind-to-items-since-it-isnt-a-known-property-of-ionic-selectable)
 * Use cases
   * [Basic](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
   * [Cascading](https://stackblitz.com/edit/ionic-selectable-cascading?file=pages/home/home.html)
