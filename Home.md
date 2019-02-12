@@ -129,12 +129,11 @@ First, check that `IonicSelectableModule` is imported to your `app.module.ts` th
 import { IonicSelectableModule } from 'ionic-selectable';
 
 @NgModule({
-    imports: [
-        IonicSelectableModule
-    ]
+  imports: [
+    IonicSelectableModule
+  ]
 })
 export class AppModule { }
-
 ```
 
 Then if you use Ionic 3+ you might be as well using lazy loaded pages. Check if your pages have a module file, for example, `home.module.ts`, and if they do then import `IonicSelectableModule` to each page module too.
@@ -144,13 +143,13 @@ import { IonicSelectableModule } from 'ionic-selectable';
 import { HomePage } from './home';
 
 @NgModule({
-    declarations: [
-        HomePage
-    ],
-    imports: [
-        IonicPageModule.forChild(HomePage),
-        IonicSelectableModule
-    ]
+  declarations: [
+    HomePage
+  ],
+  imports: [
+    IonicPageModule.forChild(HomePage),
+    IonicSelectableModule
+  ]
 })
 export class HomePageModule { }
 ```
@@ -195,20 +194,20 @@ Version `4.*.*` doesn't need it.
 View:
 
     <ion-item>
-        <ion-label>Port</ion-label>
-        <ionic-selectable
-            item-content // Required for Ionic 3 only.
-            [(ngModel)]="port"
-            itemValueField="id"
-            itemTextField="name"
-            groupValueField="country.id"
-            groupTextField="country.name"
-            [items]="ports"
-            [canSearch]="true">
-            <ng-template ionicSelectableGroupTemplate let-group="group">
-                {{group.text}}
-            </ng-template>
-        </ionic-selectable>
+      <ion-label>Port</ion-label>
+      <ionic-selectable
+        item-content // Required for Ionic 3 only.
+        [(ngModel)]="port"
+        itemValueField="id"
+        itemTextField="name"
+        groupValueField="country.id"
+        groupTextField="country.name"
+        [items]="ports"
+        [canSearch]="true">
+        <ng-template ionicSelectableGroupTemplate let-group="group">
+          {{group.text}}
+        </ng-template>
+      </ionic-selectable>
     </ion-item>
 
 TypeScript:
@@ -217,9 +216,9 @@ TypeScript:
     port: Port;
 
     constructor(
-        private portService: PortService
+      private portService: PortService
     ) {
-        this.ports = this.portService.getPorts();
+      this.ports = this.portService.getPorts();
     }
 
 ## Grouping items with VirtualScroll
