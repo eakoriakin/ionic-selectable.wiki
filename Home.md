@@ -230,17 +230,17 @@ TypeScript:
 View:
 
     <ion-item>
-        <ion-label>Port</ion-label>
-        <ionic-selectable
-            item-content // Required for Ionic 3 only.
-            [(ngModel)]="port"
-            itemValueField="id"
-            itemTextField="name"
-            [items]="ports"
-            [hasVirtualScroll]="true"
-            [virtualScrollHeaderFn]="getGroupText"
-            [canSearch]="true">
-        </ionic-selectable>
+      <ion-label>Port</ion-label>
+      <ionic-selectable
+        item-content // Required for Ionic 3 only.
+        [(ngModel)]="port"
+        itemValueField="id"
+        itemTextField="name"
+        [items]="ports"
+        [hasVirtualScroll]="true"
+        [virtualScrollHeaderFn]="getGroupText"
+        [canSearch]="true">
+      </ionic-selectable>
     </ion-item>
 
 TypeScript:
@@ -249,17 +249,17 @@ TypeScript:
     port: Port;
 
     constructor(
-        private portService: PortService
+      private portService: PortService
     ) {
-        this.ports = this.portService.getPorts();
+      this.ports = this.portService.getPorts();
     }
 
     getGroupText(port: Port, portIndex: number, ports: Port[]) {
-        if (portIndex === 0 || port.country.id !== ports[portIndex - 1].country.id) {
-            return port.country.name;
-        }
+      if (portIndex === 0 || port.country.id !== ports[portIndex - 1].country.id) {
+        return port.country.name;
+      }
 
-        return null;
+      return null;
     }
 
 # Editing
@@ -273,78 +273,78 @@ TypeScript:
 View:
 
     <ion-item>
-        <ion-label>Port</ion-label>
-        <!--
-            Use two-way data binding syntax on [(items)] field for
-            a port to be deleted from original array as well.
-        -->
-        <ionic-selectable
-            #portComponent
-            item-content // Required for Ionic 3 only.
-            [(ngModel)]="port"
-            itemValueField="id"
-            itemTextField="name"
-            [(items)]="ports"
-            [canSearch]="true"
-            [canClear]="true"
-            [canAddItem]="true"
-            [canSaveItem]="true"
-            [canDeleteItem]="true"
-            (onAddItem)="onAddPort($event)"
-            (onSaveItem)="onSavePort($event)"
-            (onDeleteItem)="onDeletePort($event)">
-            <ng-template ionicSelectableItemTemplate let-port="item">
-                {{port.name}} ({{port.country.name}})
-            </ng-template>
-            <ng-template ionicSelectableAddItemTemplate let-port="item"
-                let-isAdd="isAdd">
-                <form [formGroup]="portForm" novalidate>
-                    <ion-list>
-                        <ion-item-divider>
-                            {{isAdd ? 'Add' : 'Edit'}} Port
-                        </ion-item-divider>
-                        <ion-item>
-                            <ion-label>Name</ion-label>
-                            <ion-input
-                                type="text"
-                                formControlName="portName"
-                                autocorrect="off"
-                                autocapitalize="none">
-                            </ion-input>
-                        </ion-item>
-                        <ion-item>
-                            <ion-label>Country</ion-label>
-                            <ionic-selectable
-                                item-content // Required for Ionic 3 only.
-                                formControlName="portCountry"
-                                itemValueField="id"
-                                itemTextField="name"
-                                [items]="countries">
-                            </ionic-selectable>
-                        </ion-item>
-                    </ion-list>
-                </form>
-                <ion-footer>
-                    <ion-toolbar>
-                        <ion-row>
-                            <ion-col col-6>
-                                <button ion-button full no-margin
-                                    (click)="portComponent.hideAddItemTemplate()">
-                                    Cancel
-                                </button>
-                            </ion-col>
-                            <ion-col col-6>
-                                <button ion-button full no-margin
-                                    (click)="isAdd ? addPort() : savePort(port)"
-                                    [disabled]="!portForm.valid">
-                                    {{isAdd ? 'Add' : 'Save'}}
-                                </button>
-                            </ion-col>
-                        </ion-row>
-                    </ion-toolbar>
-                </ion-footer>
-            </ng-template>
-        </ionic-selectable>
+      <ion-label>Port</ion-label>
+      <!--
+        Use two-way data binding syntax on [(items)] field for
+        a port to be deleted from original array as well.
+      -->
+      <ionic-selectable
+        #portComponent
+        item-content // Required for Ionic 3 only.
+        [(ngModel)]="port"
+        itemValueField="id"
+        itemTextField="name"
+        [(items)]="ports"
+        [canSearch]="true"
+        [canClear]="true"
+        [canAddItem]="true"
+        [canSaveItem]="true"
+        [canDeleteItem]="true"
+        (onAddItem)="onAddPort($event)"
+        (onSaveItem)="onSavePort($event)"
+        (onDeleteItem)="onDeletePort($event)">
+        <ng-template ionicSelectableItemTemplate let-port="item">
+          {{port.name}} ({{port.country.name}})
+        </ng-template>
+        <ng-template ionicSelectableAddItemTemplate let-port="item"
+          let-isAdd="isAdd">
+          <form [formGroup]="portForm" novalidate>
+            <ion-list>
+              <ion-item-divider>
+                {{isAdd ? 'Add' : 'Edit'}} Port
+              </ion-item-divider>
+              <ion-item>
+                <ion-label>Name</ion-label>
+                <ion-input
+                  type="text"
+                  formControlName="portName"
+                  autocorrect="off"
+                  autocapitalize="none">
+                </ion-input>
+              </ion-item>
+              <ion-item>
+                <ion-label>Country</ion-label>
+                <ionic-selectable
+                  item-content // Required for Ionic 3 only.
+                  formControlName="portCountry"
+                  itemValueField="id"
+                  itemTextField="name"
+                  [items]="countries">
+                </ionic-selectable>
+              </ion-item>
+            </ion-list>
+          </form>
+          <ion-footer>
+            <ion-toolbar>
+              <ion-row>
+                <ion-col col-6>
+                  <button ion-button full no-margin
+                    (click)="portComponent.hideAddItemTemplate()">
+                    Cancel
+                  </button>
+                </ion-col>
+                <ion-col col-6>
+                  <button ion-button full no-margin
+                    (click)="isAdd ? addPort() : savePort(port)"
+                    [disabled]="!portForm.valid">
+                    {{isAdd ? 'Add' : 'Save'}}
+                  </button>
+                </ion-col>
+              </ion-row>
+            </ion-toolbar>
+          </ion-footer>
+        </ng-template>
+      </ionic-selectable>
     </ion-item>
 
 TypeScript:
@@ -358,90 +358,90 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     constructor(
-        private portService: PortService,
-        private formBuilder: FormBuilder
+      private portService: PortService,
+      private formBuilder: FormBuilder
     ) {
-        this.ports = this.portService.getPorts();
-        this.countries = this.portService.getCountries();
+      this.ports = this.portService.getPorts();
+      this.countries = this.portService.getCountries();
 
-        // Create port form that will be used to add or save port.
-        this.portNameControl = this.formBuilder.control(null, Validators.required);
-        this.portCountryControl = this.formBuilder.control(null, Validators.required);
-        this.portForm = this.formBuilder.group({
-            portName: this.portNameControl,
-            portCountry: this.portCountryControl
-        });
+      // Create port form that will be used to add or save port.
+      this.portNameControl = this.formBuilder.control(null, Validators.required);
+      this.portCountryControl = this.formBuilder.control(null, Validators.required);
+      this.portForm = this.formBuilder.group({
+        portName: this.portNameControl,
+        portCountry: this.portCountryControl
+      });
     }
 
     onAddPort(event: {
-        component: IonicSelectableComponent
+      component: IonicSelectableComponent
     }) {
-        // Clean form.
-        this.portNameControl.reset();
-        this.portCountryControl.reset();
+      // Clean form.
+      this.portNameControl.reset();
+      this.portCountryControl.reset();
 
-        // Copy search text to port name field, so
-        // user doesn't have to type again.
-        this.portNameControl.setValue(event.component.searchText);
+      // Copy search text to port name field, so
+      // user doesn't have to type again.
+      this.portNameControl.setValue(event.component.searchText);
 
-        // Show form.
-        event.component.showAddItemTemplate();
+      // Show form.
+      event.component.showAddItemTemplate();
     }
 
     onSavePort(event: {
-        component: IonicSelectableComponent,
-        item: Port
+      component: IonicSelectableComponent,
+      item: Port
     }) {
-        // Fill form.
-        this.portNameControl.setValue(event.item.name);
-        this.portCountryControl.setValue(event.item.country);
+      // Fill form.
+      this.portNameControl.setValue(event.item.name);
+      this.portCountryControl.setValue(event.item.country);
 
-        // Show form.
-        event.component.showAddItemTemplate();
+      // Show form.
+      event.component.showAddItemTemplate();
     }
 
     onDeletePort(event: {
-        component: IonicSelectableComponent,
-        item: Port
+      component: IonicSelectableComponent,
+      item: Port
     }) {
-        // Delete port from storage.
-        this.portService.deletePort(event.item);
+      // Delete port from storage.
+      this.portService.deletePort(event.item);
 
-        // Delete port from list.
-        event.component.deleteItem(event.item);
+      // Delete port from list.
+      event.component.deleteItem(event.item);
     }
 
     addPort() {
-        // Create port.
-        let port = new Port({
-            id: this.portService.getNewPortId(),
-            name: this.portNameControl.value,
-            country: this.portCountryControl.value
-        });
+      // Create port.
+      let port = new Port({
+        id: this.portService.getNewPortId(),
+        name: this.portNameControl.value,
+        country: this.portCountryControl.value
+      });
 
-        // Add port to storage.
-        this.portService.addPort(port);
+      // Add port to storage.
+      this.portService.addPort(port);
 
-        // Add port to the top of list.
-        this.portComponent.addItem(port).then(() => {
-            this.portComponent.search(port.name);
-        });
+      // Add port to the top of list.
+      this.portComponent.addItem(port).then(() => {
+        this.portComponent.search(port.name);
+      });
 
-        // Clean form.
-        this.portNameControl.reset();
-        this.portCountryControl.reset();
+      // Clean form.
+      this.portNameControl.reset();
+      this.portCountryControl.reset();
 
-        // Show list.
-        this.portComponent.hideAddItemTemplate();
+      // Show list.
+      this.portComponent.hideAddItemTemplate();
     }
 
     savePort(port: Port) {
-        // Change port.
-        port.name = this.portNameControl.value;
-        port.country = this.portCountryControl.value;
+      // Change port.
+      port.name = this.portNameControl.value;
+      port.country = this.portCountryControl.value;
 
-        // Show list.
-        this.portComponent.hideAddItemTemplate();
+      // Show list.
+      this.portComponent.hideAddItemTemplate();
     }
 
 ## Adding, editing and deleting items asynchronously
@@ -453,79 +453,79 @@ TypeScript:
 View:
 
     <ion-item>
-        <ion-label>Port</ion-label>
-        <!--
-            Use two-way data binding syntax on [(items)] field for
-            a port to be deleted from original array as well.
-        -->
-        <ionic-selectable
-            #portComponent
-            item-content // Required for Ionic 3 only.
-            [(ngModel)]="port"
-            itemValueField="id"
-            itemTextField="name"
-            [(items)]="ports"
-            [canSearch]="true"
-            [canClear]="true"
-            [canAddItem]="true"
-            [canSaveItem]="true"
-            [canDeleteItem]="true"
-            (onSearch)="searchPorts($event)"
-            (onAddItem)="onAddPort($event)"
-            (onSaveItem)="onSavePort($event)"
-            (onDeleteItem)="onDeletePort($event)">
-            <ng-template ionicSelectableItemTemplate let-port="item">
-                {{port.name}} ({{port.country.name}})
-            </ng-template>
-            <ng-template ionicSelectableAddItemTemplate let-port="item"
-                let-isAdd="isAdd">
-                <form [formGroup]="portForm" novalidate>
-                    <ion-list>
-                        <ion-item-divider>
-                            {{isAdd ? 'Add' : 'Edit'}} Port
-                        </ion-item-divider>
-                        <ion-item>
-                            <ion-label>Name</ion-label>
-                            <ion-input
-                                type="text"
-                                formControlName="portName"
-                                autocorrect="off"
-                                autocapitalize="none">
-                            </ion-input>
-                        </ion-item>
-                        <ion-item>
-                            <ion-label>Country</ion-label>
-                            <ionic-selectable
-                                item-content // Required for Ionic 3 only.
-                                formControlName="portCountry"
-                                itemValueField="id"
-                                itemTextField="name"
-                                [items]="countries">
-                            </ionic-selectable>
-                        </ion-item>
-                    </ion-list>
-                </form>
-                <ion-footer>
-                    <ion-toolbar>
-                        <ion-row>
-                            <ion-col col-6>
-                                <button ion-button full no-margin
-                                    (click)="portComponent.hideAddItemTemplate()">
-                                    Cancel
-                                </button>
-                            </ion-col>
-                            <ion-col col-6>
-                                <button ion-button full no-margin
-                                    (click)="isAdd ? addPort() : savePort(port)"
-                                    [disabled]="!portForm.valid">
-                                    {{isAdd ? 'Add' : 'Save'}}
-                                </button>
-                            </ion-col>
-                        </ion-row>
-                    </ion-toolbar>
-                </ion-footer>
-            </ng-template>
-        </ionic-selectable>
+      <ion-label>Port</ion-label>
+      <!--
+        Use two-way data binding syntax on [(items)] field for
+        a port to be deleted from original array as well.
+      -->
+      <ionic-selectable
+        #portComponent
+        item-content // Required for Ionic 3 only.
+        [(ngModel)]="port"
+        itemValueField="id"
+        itemTextField="name"
+        [(items)]="ports"
+        [canSearch]="true"
+        [canClear]="true"
+        [canAddItem]="true"
+        [canSaveItem]="true"
+        [canDeleteItem]="true"
+        (onSearch)="searchPorts($event)"
+        (onAddItem)="onAddPort($event)"
+        (onSaveItem)="onSavePort($event)"
+        (onDeleteItem)="onDeletePort($event)">
+        <ng-template ionicSelectableItemTemplate let-port="item">
+          {{port.name}} ({{port.country.name}})
+        </ng-template>
+        <ng-template ionicSelectableAddItemTemplate let-port="item"
+          let-isAdd="isAdd">
+          <form [formGroup]="portForm" novalidate>
+            <ion-list>
+              <ion-item-divider>
+                {{isAdd ? 'Add' : 'Edit'}} Port
+              </ion-item-divider>
+              <ion-item>
+                <ion-label>Name</ion-label>
+                <ion-input
+                  type="text"
+                  formControlName="portName"
+                  autocorrect="off"
+                  autocapitalize="none">
+                </ion-input>
+              </ion-item>
+              <ion-item>
+                <ion-label>Country</ion-label>
+                <ionic-selectable
+                  item-content // Required for Ionic 3 only.
+                  formControlName="portCountry"
+                  itemValueField="id"
+                  itemTextField="name"
+                  [items]="countries">
+                </ionic-selectable>
+              </ion-item>
+            </ion-list>
+          </form>
+          <ion-footer>
+            <ion-toolbar>
+              <ion-row>
+                <ion-col col-6>
+                  <button ion-button full no-margin
+                    (click)="portComponent.hideAddItemTemplate()">
+                    Cancel
+                  </button>
+                </ion-col>
+                <ion-col col-6>
+                  <button ion-button full no-margin
+                    (click)="isAdd ? addPort() : savePort(port)"
+                    [disabled]="!portForm.valid">
+                    {{isAdd ? 'Add' : 'Save'}}
+                  </button>
+                </ion-col>
+              </ion-row>
+            </ion-toolbar>
+          </ion-footer>
+        </ng-template>
+      </ionic-selectable>
     </ion-item>
 
 TypeScript:
@@ -540,142 +540,142 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     constructor(
-        private portService: PortService,
-        private formBuilder: FormBuilder
+      private portService: PortService,
+      private formBuilder: FormBuilder
     ) {
-        this.countries = this.portService.getCountries();
+      this.countries = this.portService.getCountries();
 
-        // Create port form that will be used to add or save port.
-        this.portNameControl = this.formBuilder.control(null, Validators.required);
-        this.portCountryControl = this.formBuilder.control(null, Validators.required);
-        this.portForm = this.formBuilder.group({
-            portName: this.portNameControl,
-            portCountry: this.portCountryControl
-        });
+      // Create port form that will be used to add or save port.
+      this.portNameControl = this.formBuilder.control(null, Validators.required);
+      this.portCountryControl = this.formBuilder.control(null, Validators.required);
+      this.portForm = this.formBuilder.group({
+        portName: this.portNameControl,
+        portCountry: this.portCountryControl
+      });
     }
 
     searchPorts(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
-        let text = event.text.trim().toLowerCase();
-        event.component.startSearch();
+      let text = event.text.trim().toLowerCase();
+      event.component.startSearch();
 
+      // Close any running subscription.
+      if (this.portsSubscription) {
+        this.portsSubscription.unsubscribe();
+      }
+
+      if (!text) {
         // Close any running subscription.
         if (this.portsSubscription) {
-            this.portsSubscription.unsubscribe();
+          this.portsSubscription.unsubscribe();
         }
 
-        if (!text) {
-            // Close any running subscription.
-            if (this.portsSubscription) {
-                this.portsSubscription.unsubscribe();
-            }
+        event.component.items = [];
+        event.component.endSearch();
+        return;
+      }
 
-            event.component.items = [];
-            event.component.endSearch();
-            return;
+      this.portsSubscription = this.portService.getPortsAsync().subscribe(ports => {
+        // Subscription will be closed when unsubscribed manually.
+        if (this.portsSubscription.closed) {
+          return;
         }
 
-        this.portsSubscription = this.portService.getPortsAsync().subscribe(ports => {
-            // Subscription will be closed when unsubscribed manually.
-            if (this.portsSubscription.closed) {
-                return;
-            }
-
-            event.component.items = this.portService.filterPorts(ports, text);
-            event.component.endSearch();
-        });
+        event.component.items = this.portService.filterPorts(ports, text);
+        event.component.endSearch();
+      });
     }
 
     onAddPort(event: {
-        component: IonicSelectableComponent
+      component: IonicSelectableComponent
     }) {
-        // Clean form.
-        this.portNameControl.reset();
-        this.portCountryControl.reset();
+      // Clean form.
+      this.portNameControl.reset();
+      this.portCountryControl.reset();
 
-        // Copy search text to port name field, so
-        // user doesn't have to type again.
-        this.portNameControl.setValue(event.component.searchText);
+      // Copy search text to port name field, so
+      // user doesn't have to type again.
+      this.portNameControl.setValue(event.component.searchText);
 
-        // Show form.
-        event.component.showAddItemTemplate();
+      // Show form.
+      event.component.showAddItemTemplate();
     }
 
     onSavePort(event: {
-        component: IonicSelectableComponent,
-        item: Port
+      component: IonicSelectableComponent,
+      item: Port
     }) {
-        // Fill form.
-        this.portNameControl.setValue(event.item.name);
-        this.portCountryControl.setValue(event.item.country);
+      // Fill form.
+      this.portNameControl.setValue(event.item.name);
+      this.portCountryControl.setValue(event.item.country);
 
-        // Show form.
-        event.component.showAddItemTemplate();
+      // Show form.
+      event.component.showAddItemTemplate();
     }
 
     onDeletePort(event: {
-        component: IonicSelectableComponent,
-        item: Port
+      component: IonicSelectableComponent,
+      item: Port
     }) {
-        // Show loading while port is being added to storage.
-        event.component.showLoading();
+      // Show loading while port is being added to storage.
+      event.component.showLoading();
 
-        // Delete port from storage.
-        this.portService.deletePortAsync(event.item).subscribe(() => {
-            // Delete port from list.
-            event.component.deleteItem(event.item).then(() => {
-                // Hide loading.
-                event.component.hideLoading();
-            });
+      // Delete port from storage.
+      this.portService.deletePortAsync(event.item).subscribe(() => {
+        // Delete port from list.
+        event.component.deleteItem(event.item).then(() => {
+          // Hide loading.
+          event.component.hideLoading();
         });
+      });
     }
 
     addPort() {
-        // Create port.
-        let port = new Port({
-            id: this.portService.getNewPortId(),
-            name: this.portNameControl.value,
-            country: this.portCountryControl.value
+      // Create port.
+      let port = new Port({
+        id: this.portService.getNewPortId(),
+        name: this.portNameControl.value,
+        country: this.portCountryControl.value
+      });
+
+      // Show loading while port is being added to storage.
+      this.portComponent.showLoading();
+
+      // Add port to storage.
+      this.portService.addPortAsync(port).subscribe(() => {
+        // Search for added port.
+        this.portComponent.search(port.name);
+
+        // Wait for search to complete before showing list.
+        this.portsSubscription.add(() => {
+          // Show list.
+          this.portComponent.hideAddItemTemplate();
+
+          // Clean form.
+          this.portNameControl.reset();
+          this.portCountryControl.reset();
         });
-
-        // Show loading while port is being added to storage.
-        this.portComponent.showLoading();
-
-        // Add port to storage.
-        this.portService.addPortAsync(port).subscribe(() => {
-            // Search for added port.
-            this.portComponent.search(port.name);
-
-            // Wait for search to complete before showing list.
-            this.portsSubscription.add(() => {
-                // Show list.
-                this.portComponent.hideAddItemTemplate();
-
-                // Clean form.
-                this.portNameControl.reset();
-                this.portCountryControl.reset();
-            });
-        });
+      });
     }
 
     savePort(port: Port) {
-        // Show loading while port is being saved to storage.
-        this.portComponent.showLoading();
+      // Show loading while port is being saved to storage.
+      this.portComponent.showLoading();
 
-        // Simulate async request.
-        setTimeout(() => {
-            // Change port.
-            port.name = this.portNameControl.value;
-            port.country = this.portCountryControl.value;
+      // Simulate async request.
+      setTimeout(() => {
+        // Change port.
+        port.name = this.portNameControl.value;
+        port.country = this.portCountryControl.value;
 
-            // Show list.
-            this.portComponent.hideAddItemTemplate();
+        // Show list.
+        this.portComponent.hideAddItemTemplate();
 
-            // Hide loading.
-            this.portComponent.hideLoading();
-        }, 1000);
+        // Hide loading.
+        this.portComponent.hideLoading();
+      }, 1000);
     }
 
 ## Adding item when search fails
@@ -687,72 +687,72 @@ TypeScript:
 View:
 
     <ion-item>
-        <ion-label>Port</ion-label>
-        <ionic-selectable
-            #portComponent
-            item-content // Required for Ionic 3 only.
-            [(ngModel)]="port"
-            itemValueField="id"
-            itemTextField="name"
-            [items]="ports"
-            [canSearch]="true"
-            [canClear]="true"
-            (onSearchFail)="onSearchFail($event)"
-            (onSearchSuccess)="onSearchSuccess($event)">
-            <ng-template ionicSelectableItemTemplate let-port="item">
-                {{port.name}} ({{port.country.name}})
-            </ng-template>
-            <ng-template ionicSelectableAddItemTemplate let-port="item">
-                <form [formGroup]="portForm" novalidate>
-                    <ion-list>
-                        <ion-item-divider>
-                            Add Port
-                        </ion-item-divider>
-                        <ion-item>
-                            No ports found. Would you like to add one?
-                        </ion-item>
-                        <ion-item>
-                            <ion-label>Name</ion-label>
-                            <ion-input
-                                type="text"
-                                formControlName="portName"
-                                autocorrect="off"
-                                autocapitalize="none">
-                            </ion-input>
-                        </ion-item>
-                        <ion-item>
-                            <ion-label>Country</ion-label>
-                            <ionic-selectable
-                                item-content // Required for Ionic 3 only.
-                                formControlName="portCountry"
-                                itemValueField="id"
-                                itemTextField="name"
-                                [items]="countries">
-                            </ionic-selectable>
-                        </ion-item>
-                    </ion-list>
-                </form>
-                <ion-footer>
-                    <ion-toolbar>
-                        <ion-row>
-                            <ion-col col-6>
-                                <button ion-button full no-margin
-                                    (click)="portComponent.hideAddItemTemplate()">
-                                    Cancel
-                                </button>
-                            </ion-col>
-                            <ion-col col-6>
-                                <button ion-button full no-margin
-                                    (click)="addPort()"
-                                    [disabled]="!portForm.valid">
-                                    Add
-                                </button>
-                            </ion-col>
-                        </ion-row>
-                    </ion-toolbar>
-                </ion-footer>
-            </ng-template>
-        </ionic-selectable>
+      <ion-label>Port</ion-label>
+      <ionic-selectable
+        #portComponent
+        item-content // Required for Ionic 3 only.
+        [(ngModel)]="port"
+        itemValueField="id"
+        itemTextField="name"
+        [items]="ports"
+        [canSearch]="true"
+        [canClear]="true"
+        (onSearchFail)="onSearchFail($event)"
+        (onSearchSuccess)="onSearchSuccess($event)">
+        <ng-template ionicSelectableItemTemplate let-port="item">
+          {{port.name}} ({{port.country.name}})
+        </ng-template>
+        <ng-template ionicSelectableAddItemTemplate let-port="item">
+          <form [formGroup]="portForm" novalidate>
+            <ion-list>
+              <ion-item-divider>
+                Add Port
+              </ion-item-divider>
+              <ion-item>
+                No ports found. Would you like to add one?
+              </ion-item>
+              <ion-item>
+                <ion-label>Name</ion-label>
+                <ion-input
+                  type="text"
+                  formControlName="portName"
+                  autocorrect="off"
+                  autocapitalize="none">
+                </ion-input>
+              </ion-item>
+              <ion-item>
+                <ion-label>Country</ion-label>
+                <ionic-selectable
+                  item-content // Required for Ionic 3 only.
+                  formControlName="portCountry"
+                  itemValueField="id"
+                  itemTextField="name"
+                  [items]="countries">
+                </ionic-selectable>
+              </ion-item>
+            </ion-list>
+          </form>
+          <ion-footer>
+            <ion-toolbar>
+              <ion-row>
+                <ion-col col-6>
+                  <button ion-button full no-margin
+                    (click)="portComponent.hideAddItemTemplate()">
+                    Cancel
+                  </button>
+                </ion-col>
+                <ion-col col-6>
+                  <button ion-button full no-margin
+                    (click)="addPort()"
+                    [disabled]="!portForm.valid">
+                    Add
+                  </button>
+                </ion-col>
+              </ion-row>
+            </ion-toolbar>
+          </ion-footer>
+        </ng-template>
+      </ionic-selectable>
     </ion-item>
 
 TypeScript:
@@ -766,67 +766,67 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     constructor(
-        private portService: PortService,
-        private formBuilder: FormBuilder
+      private portService: PortService,
+      private formBuilder: FormBuilder
     ) {
-        this.ports = this.portService.getPorts();
-        this.countries = this.portService.getCountries();
+      this.ports = this.portService.getPorts();
+      this.countries = this.portService.getCountries();
 
-        // Create port form that will be used to add or save port.
-        this.portNameControl = this.formBuilder.control(null, Validators.required);
-        this.portCountryControl = this.formBuilder.control(null, Validators.required);
-        this.portForm = this.formBuilder.group({
-            portName: this.portNameControl,
-            portCountry: this.portCountryControl
-        });
+      // Create port form that will be used to add or save port.
+      this.portNameControl = this.formBuilder.control(null, Validators.required);
+      this.portCountryControl = this.formBuilder.control(null, Validators.required);
+      this.portForm = this.formBuilder.group({
+        portName: this.portNameControl,
+        portCountry: this.portCountryControl
+      });
     }
 
     onSearchFail(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
-        // Clean form.
-        this.portNameControl.reset();
-        this.portCountryControl.reset();
+      // Clean form.
+      this.portNameControl.reset();
+      this.portCountryControl.reset();
 
-        // Copy search text to port name field, so
-        // user doesn't have to type again.
-        this.portNameControl.setValue(event.component.searchText);
+      // Copy search text to port name field, so
+      // user doesn't have to type again.
+      this.portNameControl.setValue(event.component.searchText);
 
-        // Show form.
-        event.component.showAddItemTemplate();
+      // Show form.
+      event.component.showAddItemTemplate();
     }
 
     onSearchSuccess(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
-        // Hide form.
-        event.component.hideAddItemTemplate();
+      // Hide form.
+      event.component.hideAddItemTemplate();
     }
 
     addPort() {
-        // Create port.
-        let port = new Port({
-            id: this.portService.getNewPortId(),
-            name: this.portNameControl.value,
-            country: this.portCountryControl.value
-        });
+      // Create port.
+      let port = new Port({
+        id: this.portService.getNewPortId(),
+        name: this.portNameControl.value,
+        country: this.portCountryControl.value
+      });
 
-        // Add port to storage.
-        this.portService.addPort(port);
+      // Add port to storage.
+      this.portService.addPort(port);
 
-        // Add port to the top of list.
-        this.portComponent.addItem(port).then(() => {
-            this.portComponent.search(port.name);
-        });
+      // Add port to the top of list.
+      this.portComponent.addItem(port).then(() => {
+        this.portComponent.search(port.name);
+      });
 
-        // Clean form.
-        this.portNameControl.reset();
-        this.portCountryControl.reset();
+      // Clean form.
+      this.portNameControl.reset();
+      this.portCountryControl.reset();
 
-        // Show list.
-        this.portComponent.hideAddItemTemplate();
+      // Show list.
+      this.portComponent.hideAddItemTemplate();
     }
 
 ## Adding item asynchronously when search fails
@@ -838,73 +838,73 @@ TypeScript:
 View:
 
     <ion-item>
-        <ion-label>Port</ion-label>
-        <ionic-selectable
-            #portComponent
-            item-content // Required for Ionic 3 only.
-            [(ngModel)]="port"
-            itemValueField="id"
-            itemTextField="name"
-            [items]="ports"
-            [canSearch]="true"
-            [canClear]="true"
-            (onSearch)="searchPorts($event)"
-            (onSearchFail)="onSearchFail($event)"
-            (onSearchSuccess)="onSearchSuccess($event)">
-            <ng-template ionicSelectableItemTemplate let-port="item">
-                {{port.name}} ({{port.country.name}})
-            </ng-template>
-            <ng-template ionicSelectableAddItemTemplate let-port="item">
-                <form [formGroup]="portForm" novalidate>
-                    <ion-list>
-                        <ion-item-divider>
-                            Add Port
-                        </ion-item-divider>
-                        <ion-item>
-                            No ports found. Would you like to add one?
-                        </ion-item>
-                        <ion-item>
-                            <ion-label>Name</ion-label>
-                            <ion-input
-                                type="text"
-                                formControlName="portName"
-                                autocorrect="off"
-                                autocapitalize="none">
-                            </ion-input>
-                        </ion-item>
-                        <ion-item>
-                            <ion-label>Country</ion-label>
-                            <ionic-selectable
-                                item-content // Required for Ionic 3 only.
-                                formControlName="portCountry"
-                                itemValueField="id"
-                                itemTextField="name"
-                                [items]="countries">
-                            </ionic-selectable>
-                        </ion-item>
-                    </ion-list>
-                </form>
-                <ion-footer>
-                    <ion-toolbar>
-                        <ion-row>
-                            <ion-col col-6>
-                                <button ion-button full no-margin
-                                    (click)="portComponent.hideAddItemTemplate()">
-                                    Cancel
-                                </button>
-                            </ion-col>
-                            <ion-col col-6>
-                                <button ion-button full no-margin
-                                    (click)="addPort()"
-                                    [disabled]="!portForm.valid">
-                                    Add
-                                </button>
-                            </ion-col>
-                        </ion-row>
-                    </ion-toolbar>
-                </ion-footer>
-            </ng-template>
-        </ionic-selectable>
+      <ion-label>Port</ion-label>
+      <ionic-selectable
+        #portComponent
+        item-content // Required for Ionic 3 only.
+        [(ngModel)]="port"
+        itemValueField="id"
+        itemTextField="name"
+        [items]="ports"
+        [canSearch]="true"
+        [canClear]="true"
+        (onSearch)="searchPorts($event)"
+        (onSearchFail)="onSearchFail($event)"
+        (onSearchSuccess)="onSearchSuccess($event)">
+        <ng-template ionicSelectableItemTemplate let-port="item">
+          {{port.name}} ({{port.country.name}})
+        </ng-template>
+        <ng-template ionicSelectableAddItemTemplate let-port="item">
+          <form [formGroup]="portForm" novalidate>
+            <ion-list>
+              <ion-item-divider>
+                Add Port
+              </ion-item-divider>
+              <ion-item>
+                No ports found. Would you like to add one?
+              </ion-item>
+              <ion-item>
+                <ion-label>Name</ion-label>
+                <ion-input
+                  type="text"
+                  formControlName="portName"
+                  autocorrect="off"
+                  autocapitalize="none">
+                </ion-input>
+              </ion-item>
+              <ion-item>
+                <ion-label>Country</ion-label>
+                <ionic-selectable
+                  item-content // Required for Ionic 3 only.
+                  formControlName="portCountry"
+                  itemValueField="id"
+                  itemTextField="name"
+                  [items]="countries">
+                </ionic-selectable>
+              </ion-item>
+            </ion-list>
+          </form>
+          <ion-footer>
+            <ion-toolbar>
+              <ion-row>
+                <ion-col col-6>
+                  <button ion-button full no-margin
+                    (click)="portComponent.hideAddItemTemplate()">
+                    Cancel
+                  </button>
+                </ion-col>
+                <ion-col col-6>
+                  <button ion-button full no-margin
+                    (click)="addPort()"
+                    [disabled]="!portForm.valid">
+                    Add
+                  </button>
+                </ion-col>
+              </ion-row>
+            </ion-toolbar>
+          </ion-footer>
+        </ng-template>
+      </ionic-selectable>
     </ion-item>
 
 TypeScript:
@@ -919,107 +919,107 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     constructor(
-        private portService: PortService,
-        private formBuilder: FormBuilder
+      private portService: PortService,
+      private formBuilder: FormBuilder
     ) {
-        this.ports = this.portService.getPorts();
-        this.countries = this.portService.getCountries();
+      this.ports = this.portService.getPorts();
+      this.countries = this.portService.getCountries();
 
-        // Create port form that will be used to add or save port.
-        this.portNameControl = this.formBuilder.control(null, Validators.required);
-        this.portCountryControl = this.formBuilder.control(null, Validators.required);
-        this.portForm = this.formBuilder.group({
-            portName: this.portNameControl,
-            portCountry: this.portCountryControl
-        });
+      // Create port form that will be used to add or save port.
+      this.portNameControl = this.formBuilder.control(null, Validators.required);
+      this.portCountryControl = this.formBuilder.control(null, Validators.required);
+      this.portForm = this.formBuilder.group({
+        portName: this.portNameControl,
+        portCountry: this.portCountryControl
+      });
     }
 
     searchPorts(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
-        let text = event.text.trim().toLowerCase();
-        event.component.startSearch();
+      let text = event.text.trim().toLowerCase();
+      event.component.startSearch();
 
+      // Close any running subscription.
+      if (this.portsSubscription) {
+        this.portsSubscription.unsubscribe();
+      }
+
+      if (!text) {
         // Close any running subscription.
         if (this.portsSubscription) {
-            this.portsSubscription.unsubscribe();
+          this.portsSubscription.unsubscribe();
         }
 
-        if (!text) {
-            // Close any running subscription.
-            if (this.portsSubscription) {
-                this.portsSubscription.unsubscribe();
-            }
+        event.component.items = [];
+        event.component.endSearch();
+        return;
+      }
 
-            event.component.items = [];
-            event.component.endSearch();
-            return;
+      this.portsSubscription = this.portService.getPortsAsync().subscribe(ports => {
+        // Subscription will be closed when unsubscribed manually.
+        if (this.portsSubscription.closed) {
+          return;
         }
 
-        this.portsSubscription = this.portService.getPortsAsync().subscribe(ports => {
-            // Subscription will be closed when unsubscribed manually.
-            if (this.portsSubscription.closed) {
-                return;
-            }
-
-            event.component.items = this.portService.filterPorts(ports, text);
-            event.component.endSearch();
-        });
+        event.component.items = this.portService.filterPorts(ports, text);
+        event.component.endSearch();
+      });
     }
 
     onSearchFail(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
-        if (event.component.hasSearchText) {
-            // Clean form.
-            this.portNameControl.reset();
-            this.portCountryControl.reset();
+      if (event.component.hasSearchText) {
+        // Clean form.
+        this.portNameControl.reset();
+        this.portCountryControl.reset();
 
-            // Copy search text to port name field, so
-            // user doesn't have to type again.
-            this.portNameControl.setValue(event.component.searchText);
+        // Copy search text to port name field, so
+        // user doesn't have to type again.
+        this.portNameControl.setValue(event.component.searchText);
 
-            // Show form.
-            event.component.showAddItemTemplate();
-        }
+        // Show form.
+        event.component.showAddItemTemplate();
+      }
     }
 
     onSearchSuccess(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
-        // Hide form.
-        event.component.hideAddItemTemplate();
+      // Hide form.
+      event.component.hideAddItemTemplate();
     }
 
     addPort() {
-        // Create port.
-        let port = new Port({
-            id: this.portService.getNewPortId(),
-            name: this.portNameControl.value,
-            country: this.portCountryControl.value
+      // Create port.
+      let port = new Port({
+        id: this.portService.getNewPortId(),
+        name: this.portNameControl.value,
+        country: this.portCountryControl.value
+      });
+
+      // Show loading while port is being added to storage.
+      this.portComponent.showLoading();
+
+      // Add port to storage.
+      this.portService.addPortAsync(port).subscribe(() => {
+        // Search for added port.
+        this.portComponent.search(port.name);
+
+        // Wait for search to complete before showing list.
+        this.portsSubscription.add(() => {
+          // Show list.
+          this.portComponent.hideAddItemTemplate();
+
+          // Clean form.
+          this.portNameControl.reset();
+          this.portCountryControl.reset();
         });
-
-        // Show loading while port is being added to storage.
-        this.portComponent.showLoading();
-
-        // Add port to storage.
-        this.portService.addPortAsync(port).subscribe(() => {
-            // Search for added port.
-            this.portComponent.search(port.name);
-
-            // Wait for search to complete before showing list.
-            this.portsSubscription.add(() => {
-                // Show list.
-                this.portComponent.hideAddItemTemplate();
-
-                // Clean form.
-                this.portNameControl.reset();
-                this.portCountryControl.reset();
-            });
-        });
+      });
     }
 
 # Templates
@@ -1041,9 +1041,9 @@ A template to render Close button.
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectableCloseButtonTemplate>
-            <ion-icon name="close-circle" style="font-size: 24px;"></ion-icon>
-        </ng-template>
+      <ng-template ionicSelectableCloseButtonTemplate>
+        <ion-icon name="close-circle" style="font-size: 24px;"></ion-icon>
+      </ng-template>
     </ionic-selectable>
 
 ## Group template
@@ -1053,9 +1053,9 @@ A template to render groups.
 **group**
 ```
 {
-    value: any,
-    text?: any,
-    items: any[]
+  value: any,
+  text?: any,
+  items: any[]
 }
 ```
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
@@ -1068,9 +1068,9 @@ A group, where `value` is defined by `groupValueField` and `text` is defined by 
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectableGroupTemplate let-group="group">
-            {{group.text}} ({{group.items[0].country.flag}})
-        </ng-template>
+      <ng-template ionicSelectableGroupTemplate let-group="group">
+        {{group.text}} ({{group.items[0].country.flag}})
+      </ng-template>
     </ionic-selectable>
 
 ## Group right template
@@ -1080,9 +1080,9 @@ A template to render the right part of groups.
 **group**
 ```
 {
-    value: any,
-    text?: any,
-    items: any[]
+  value: any,
+  text?: any,
+  items: any[]
 }
 ```
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
@@ -1095,17 +1095,17 @@ A group, where `value` is defined by `groupValueField` and `text` is defined by 
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectableGroupRightTemplate let-group="group">
-            <img class="country-flag" [src]="group.items[0].country.flagUrl" />
-        </ng-template>
+      <ng-template ionicSelectableGroupRightTemplate let-group="group">
+        <img class="country-flag" [src]="group.items[0].country.flagUrl" />
+      </ng-template>
     </ionic-selectable>
 
 
 CSS:
 
     .country-flag {
-        display: inline-block;
-        width: 20px;
+      display: inline-block;
+      width: 20px;
     }
 
 ## Item template
@@ -1119,9 +1119,9 @@ A template to render items.
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectableItemTemplate let-port="item">
-            {{port.name}} ({{port.country.name}})
-        </ng-template>
+      <ng-template ionicSelectableItemTemplate let-port="item">
+        {{port.name}} ({{port.country.name}})
+      </ng-template>
     </ionic-selectable>
 
 ## Item right template
@@ -1135,16 +1135,16 @@ A template to render the right part of items.
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectableItemRightTemplate let-port="item">
-            <img class="country-flag" [src]="port.country.flagUrl" />
-        </ng-template>
+      <ng-template ionicSelectableItemRightTemplate let-port="item">
+        <img class="country-flag" [src]="port.country.flagUrl" />
+      </ng-template>
     </ionic-selectable>
 
 CSS:
 
     .country-flag {
-        display: inline-block;
-        width: 20px;
+      display: inline-block;
+      width: 20px;
     }
 
 ## Message template
@@ -1158,9 +1158,9 @@ A template to render message.
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectableMessageTemplate>
-            Select port.
-        </ng-template>
+      <ng-template ionicSelectableMessageTemplate>
+        Select port.
+      </ng-template>
     </ionic-selectable>
 
 ## Multiple values template
@@ -1174,21 +1174,21 @@ A template to render multiple values.
 View:
 
     <ionic-selectable [isMultiple]="true">
-        <ng-template ionicSelectableValueTemplate let-ports="value">
-            <div class="ionic-selectable-value-item" *ngFor="let port of ports">
-                <img class="value-country-flag" [src]="port.country.flagUrl" />
-                {{port.name}} ({{port.country.name}})
-            </div>
-        </ng-template>
+      <ng-template ionicSelectableValueTemplate let-ports="value">
+        <div class="ionic-selectable-value-item" *ngFor="let port of ports">
+          <img class="value-country-flag" [src]="port.country.flagUrl" />
+          {{port.name}} ({{port.country.name}})
+        </div>
+      </ng-template>
     </ionic-selectable>
 
 CSS:
 
     .value-country-flag {
-        display: inline-block;
-        width: 20px;
-        max-width: 100%;
-        height: auto;
+      display: inline-block;
+      width: 20px;
+      max-width: 100%;
+      height: auto;
     }
 
 ## Multiple values with ellipsis template
@@ -1200,17 +1200,17 @@ CSS:
 View:
 
     <ionic-selectable [isMultiple]="true">
-        <ng-template ionicSelectableValueTemplate let-ports="value">
-            <div class="ionic-selectable-value-item">
-                {{formatPorts(ports)}}
-            </div>
-        </ng-template>
+      <ng-template ionicSelectableValueTemplate let-ports="value">
+        <div class="ionic-selectable-value-item">
+          {{formatPorts(ports)}}
+        </div>
+      </ng-template>
     </ionic-selectable>
 
 TypeScript:
 
     formatPorts(ports: Port[]) {
-        return ports.map(port => port.name).join(', ');
+      return ports.map(port => port.name).join(', ');
     }
 
 ## Placeholder template
@@ -1224,9 +1224,9 @@ A template to render placeholder.
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectablePlaceholderTemplate>
-            Port <span style="color: black;">(Dry)</span>
-        </ng-template>
+      <ng-template ionicSelectablePlaceholderTemplate>
+        Port <span style="color: black;">(Dry)</span>
+      </ng-template>
     </ionic-selectable>
 
 ## Search fail template
@@ -1240,11 +1240,11 @@ A template to render text when no items have been found.
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectableSearchFailTemplate>
-            <div padding>
-                No ports found.
-            </div>
-        </ng-template>
+      <ng-template ionicSelectableSearchFailTemplate>
+        <div padding>
+          No ports found.
+        </div>
+      </ng-template>
     </ionic-selectable>
 
 ## Title template
@@ -1259,9 +1259,9 @@ A template to render title.
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectableTitleTemplate>
-            Port <span style="color: gray;">(Dry)</span>
-        </ng-template>
+      <ng-template ionicSelectableTitleTemplate>
+        Port <span style="color: gray;">(Dry)</span>
+      </ng-template>
     </ionic-selectable>
 
 ## Value template
@@ -1275,9 +1275,9 @@ A template to render value.
 View:
 
     <ionic-selectable>
-        <ng-template ionicSelectableValueTemplate let-port="value">
-            {{port.name}} ({{port.country.name}})
-        </ng-template>
+      <ng-template ionicSelectableValueTemplate let-port="value">
+        {{port.name}} ({{port.country.name}})
+      </ng-template>
     </ionic-selectable>
 
 # Forms
@@ -1298,30 +1298,30 @@ View:
 View:
 
     <form [formGroup]="form" margin-bottom>
-        <ion-item>
-            <ion-label>Port</ion-label>
-            <ionic-selectable
-                #portComponent
-                item-content // Required for Ionic 3 only.
-                formControlName="ports"
-                itemValueField="id"
-                itemTextField="name"
-                [items]="ports"
-                [canClear]="true"
-                [isMultiple]="true"
-                [isOkButtonEnabled]="portComponent.itemsToConfirm.length >= 1 && portComponent.itemsToConfirm.length <= 3">
-                <ng-template ionicSelectableMessageTemplate>
-                    Select between 1 to 3 items.
-                </ng-template>
-            </ionic-selectable>
-        </ion-item>
-        <ion-item>
-            <ion-badge color="danger" *ngIf="!form.valid">Invalid</ion-badge>
-            <ion-badge color="secondary" *ngIf="form.valid">Valid</ion-badge>
-            <button ion-button item-right (click)="reset()" [disabled]="!form.valid">
-                Reset
-            </button>
-        </ion-item>
+      <ion-item>
+        <ion-label>Port</ion-label>
+        <ionic-selectable
+          #portComponent
+          item-content // Required for Ionic 3 only.
+          formControlName="ports"
+          itemValueField="id"
+          itemTextField="name"
+          [items]="ports"
+          [canClear]="true"
+          [isMultiple]="true"
+          [isOkButtonEnabled]="portComponent.itemsToConfirm.length >= 1 && portComponent.itemsToConfirm.length <= 3">
+          <ng-template ionicSelectableMessageTemplate>
+            Select between 1 to 3 items.
+          </ng-template>
+        </ionic-selectable>
+      </ion-item>
+      <ion-item>
+        <ion-badge color="danger" *ngIf="!form.valid">Invalid</ion-badge>
+        <ion-badge color="secondary" *ngIf="form.valid">Valid</ion-badge>
+        <button ion-button item-right (click)="reset()" [disabled]="!form.valid">
+          Reset
+        </button>
+      </ion-item>
     </form>
 
 TypeScript:
@@ -1330,9 +1330,9 @@ TypeScript:
     port: Port;
 
     constructor(
-        private portService: PortService
+      private portService: PortService
     ) {
-        this.ports = this.portService.getPorts();
+      this.ports = this.portService.getPorts();
     }
 
 # Fields
@@ -1348,7 +1348,7 @@ Add button text.
 View:
 
     <ionic-selectable
-        addButtonText="Create">
+      addButtonText="Create">
     </ionic-selectable>
 
 ## canAddItem
@@ -1374,7 +1374,7 @@ Determines whether to show Clear button.
 View:
 
     <ionic-selectable
-        [canClear]="true">
+      [canClear]="true">
     </ionic-selectable>
 
 ## canDeleteItem
@@ -1406,7 +1406,7 @@ Determines whether to show Searchbar.
 View:
 
     <ionic-selectable
-        [canSearch]="true">
+      [canSearch]="true">
     </ionic-selectable>
 
 ## clearButtonText
@@ -1420,7 +1420,7 @@ Clear button text.
 View:
 
     <ionic-selectable
-        clearButtonText="Clear">
+      clearButtonText="Clear">
     </ionic-selectable>
 
 ## closeButtonText
@@ -1437,7 +1437,7 @@ Close button text.
 View:
 
     <ionic-selectable
-        closeButtonText="Close">
+      closeButtonText="Close">
     </ionic-selectable>
 
 ## disabledItems
@@ -1454,32 +1454,32 @@ A list of items to disable.
 View:
 
     <ion-item>
-        <ion-label>Loading Ports</ion-label>
-        <ionic-selectable
-            item-content // Required for Ionic 3 only.
-            [(ngModel)]="loadingPorts"
-            itemValueField="id"
-            itemTextField="name"
-            [items]="ports"
-            [canClear]="true"
-            [isMultiple]="true"
-            (onChange)="loadingPortChange($event)"
-            [disabledItems]="disabledLoadingPorts">
-        </ionic-selectable>
+      <ion-label>Loading Ports</ion-label>
+      <ionic-selectable
+        item-content // Required for Ionic 3 only.
+        [(ngModel)]="loadingPorts"
+        itemValueField="id"
+        itemTextField="name"
+        [items]="ports"
+        [canClear]="true"
+        [isMultiple]="true"
+        (onChange)="loadingPortChange($event)"
+        [disabledItems]="disabledLoadingPorts">
+      </ionic-selectable>
     </ion-item>
     <ion-item>
-        <ion-label>Discharging Ports</ion-label>
-        <ionic-selectable
-            item-content // Required for Ionic 3 only.
-            [(ngModel)]="dischargingPorts"
-            itemValueField="id"
-            itemTextField="name"
-            [items]="ports"
-            [canClear]="true"
-            [isMultiple]="true"
-            (onChange)="dischargingPortChange($event)"
-            [disabledItems]="disabledDischargingPorts">
-        </ionic-selectable>
+      <ion-label>Discharging Ports</ion-label>
+      <ionic-selectable
+        item-content // Required for Ionic 3 only.
+        [(ngModel)]="dischargingPorts"
+        itemValueField="id"
+        itemTextField="name"
+        [items]="ports"
+        [canClear]="true"
+        [isMultiple]="true"
+        (onChange)="dischargingPortChange($event)"
+        [disabledItems]="disabledDischargingPorts">
+      </ionic-selectable>
     </ion-item>
 
 TypeScript:
@@ -1491,23 +1491,23 @@ TypeScript:
     disabledDischargingPorts: Port[] = [];
 
     constructor(
-        private portService: PortService
+      private portService: PortService
     ) {
-        this.ports = this.portService.getPorts();
+      this.ports = this.portService.getPorts();
     }
 
     loadingPortChange(event: {
-        component: IonicSelectableComponent,
-        value: any
+      component: IonicSelectableComponent,
+      value: any
     }) {
-        this.disabledDischargingPorts = this.loadingPorts;
+      this.disabledDischargingPorts = this.loadingPorts;
     }
 
     dischargingPortChange(event: {
-        component: IonicSelectableComponent,
-        value: any
+      component: IonicSelectableComponent,
+      value: any
     }) {
-        this.disabledLoadingPorts = this.dischargingPorts;
+      this.disabledLoadingPorts = this.dischargingPorts;
     }
 
 ## shouldFocusSearchbar
@@ -1521,7 +1521,7 @@ Determines whether Searchbar should receive focus when Select page is opened.
 View:
 
     <ionic-selectable
-        [shouldFocusSearchbar]="true">
+      [shouldFocusSearchbar]="true">
     </ionic-selectable>
 
 ## groupColor
@@ -1535,7 +1535,7 @@ Group color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your
 View:
 
     <ionic-selectable
-        groupColor="primary">
+      groupColor="primary">
     </ionic-selectable>
 
 ## groupValueField
@@ -1553,7 +1553,7 @@ Group property to use as a unique identifier to group items, e.g. `'country.id'`
 View:
 
     <ionic-selectable
-        groupValueField="country.id">
+      groupValueField="country.id">
     </ionic-selectable>
 
 ## groupTextField
@@ -1571,7 +1571,7 @@ Group property to display, e.g. `'country.name'`.
 View:
 
     <ionic-selectable
-        groupTextField="country.name">
+      groupTextField="country.name">
     </ionic-selectable>
 
 ## hasInfiniteScroll
@@ -1600,7 +1600,7 @@ By default OK button is visible only for multiple selection.
 View:
 
     <ionic-selectable
-        [hasOkButton]="true">
+      [hasOkButton]="true">
     </ionic-selectable>
 
 ## hasSearchText
@@ -1614,7 +1614,7 @@ Determines whether user has typed anything in Searchbar.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -1638,7 +1638,7 @@ Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/com
 View:
 
     <ionic-selectable
-        [hasVirtualScroll]="true">
+      [hasVirtualScroll]="true">
     </ionic-selectable>
 
 ## headerColor
@@ -1652,7 +1652,7 @@ Header color. [Ionic colors](https://ionicframework.com/docs/theming/theming-you
 View:
 
     <ionic-selectable
-        headerColor="primary">
+      headerColor="primary">
     </ionic-selectable>
 
 ## items
@@ -1666,7 +1666,7 @@ A list of items.
 View:
 
     <ionic-selectable
-        [items]="ports">
+      [items]="ports">
     </ionic-selectable>
 
 TypeScript:
@@ -1674,10 +1674,10 @@ TypeScript:
     ports: Port[] = [];
 
     constructor() {
-        this.ports = [
-            { id: 1, name: 'Tokai', country: 'Japan' },
-            { id: 2, name: 'Vladivostok', country: 'Russia' }
-        ];
+      this.ports = [
+        { id: 1, name: 'Tokai', country: 'Japan' },
+        { id: 2, name: 'Vladivostok', country: 'Russia' }
+      ];
     }
 
 ## itemsToConfirm
@@ -1693,12 +1693,12 @@ After the user has clicked OK button items to confirm are cleared.
 View:
 
     <ionic-selectable
-        #portComponent
-        [isMultiple]="true"
-        [items]="ports">
+      #portComponent
+      [isMultiple]="true"
+      [items]="ports">
     </ionic-selectable>
     <div>
-        Items to confirm: {{portComponent.itemsToConfirm.length}}
+      Items to confirm: {{portComponent.itemsToConfirm.length}}
     </div>
 
 ## isBackdropCloseEnabled
@@ -1714,7 +1714,7 @@ Determines whether Select page should be closed when backdrop is clicked.
 View:
 
     <ionic-selectable
-        [isBackdropCloseEnabled]="false">
+      [isBackdropCloseEnabled]="false">
     </ionic-selectable>
 
 ## isEnabled
@@ -1731,7 +1731,7 @@ Determines whether the component is enabled.
 View:
 
     <ionic-selectable
-        [isEnabled]="false">
+      [isEnabled]="false">
     </ionic-selectable>
 
 ## isMultiple
@@ -1748,7 +1748,7 @@ Determines whether multiple items can be selected.
 View:
 
     <ionic-selectable
-        [isMultiple]="true">
+      [isMultiple]="true">
     </ionic-selectable>
 
 ## isOkButtonEnabled
@@ -1762,7 +1762,7 @@ Determines whether OK button is enabled.
 View:
 
     <ionic-selectable
-        [isOkButtonEnabled]="false">
+      [isOkButtonEnabled]="false">
     </ionic-selectable>
 
 ## isOnSearchEnabled
@@ -1776,7 +1776,7 @@ Determines whether `onSearch` event is enabled.
 View:
 
     <ionic-selectable
-        [isOnSearchEnabled]="false">
+      [isOnSearchEnabled]="false">
     </ionic-selectable>
 
 ## isOpened
@@ -1819,7 +1819,7 @@ Item property to use as a unique identifier, e.g, `'id'`.
 View:
 
     <ionic-selectable
-        itemValueField="id">
+      itemValueField="id">
     </ionic-selectable>
 
 ## itemTextField
@@ -1834,7 +1834,7 @@ Item property to display, e.g, `'name'`.
 View:
 
     <ionic-selectable
-        itemTextField="name">
+      itemTextField="name">
     </ionic-selectable>
 
 ## okButtonText
@@ -1848,7 +1848,7 @@ OK button text.
 View:
 
     <ionic-selectable
-        okButtonText="Select">
+      okButtonText="Select">
     </ionic-selectable>
 
 ## placeholder
@@ -1865,7 +1865,7 @@ A placeholder.
 View:
 
     <ionic-selectable
-        placeholder="Port">
+      placeholder="Port">
     </ionic-selectable>
 
 ## searchDebounce
@@ -1879,7 +1879,7 @@ How long, in milliseconds, to wait to filter items or to trigger `onSearch` even
 View:
 
     <ionic-selectable
-        [searchDebounce]="1000">
+      [searchDebounce]="1000">
     </ionic-selectable>
 
 ## searchFailText
@@ -1893,7 +1893,7 @@ Text to display when no items have been found during search.
 View:
 
     <ionic-selectable
-        [searchFailText]="'No ports found.'">
+      [searchFailText]="'No ports found.'">
     </ionic-selectable>
 
 ## searchPlaceholder
@@ -1907,7 +1907,7 @@ A placeholder for Searchbar.
 View:
 
     <ionic-selectable
-        searchPlaceholder="Enter port name">
+      searchPlaceholder="Enter port name">
     </ionic-selectable>
 
 ## searchText
@@ -1923,7 +1923,7 @@ Text that the user has typed in Searchbar.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -1947,7 +1947,7 @@ Determines whether item value only should be stored in `ngModel`, not the entire
 View:
 
     <ionic-selectable
-        [shouldStoreItemValue]="true">
+      [shouldStoreItemValue]="true">
     </ionic-selectable>
 
 
@@ -1963,7 +1963,7 @@ See Ionic VirtualScroll [approxItemHeight](https://ionicframework.com/docs/api/c
 View:
 
     <ionic-selectable
-        virtualScrollApproxItemHeight="100px">
+      virtualScrollApproxItemHeight="100px">
     </ionic-selectable>
 
 ## virtualScrollHeaderFn
@@ -2001,7 +2001,7 @@ Clears value.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2009,7 +2009,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     clear() {
-        this.portComponent.clear();
+      this.portComponent.clear();
     }
 
 ## close()
@@ -2024,7 +2024,7 @@ Promise that resolves when Select page has been closed.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2032,7 +2032,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     close() {
-        this.portComponent.close();
+      this.portComponent.close();
     }
 
 ## deleteItem()
@@ -2062,7 +2062,7 @@ Disables infinite scroll.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2070,7 +2070,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     close() {
-        this.portComponent.disableInfiniteScroll();
+      this.portComponent.disableInfiniteScroll();
     }
 
 ## enableInfiniteScroll()
@@ -2084,7 +2084,7 @@ Enables infinite scroll.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2092,7 +2092,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     close() {
-        this.portComponent.enableInfiniteScroll();
+      this.portComponent.enableInfiniteScroll();
     }
 
 ## endInfiniteScroll()
@@ -2106,7 +2106,7 @@ Ends infinite scroll.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2114,7 +2114,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     close() {
-        this.portComponent.endInfiniteScroll();
+      this.portComponent.endInfiniteScroll();
     }
 
 ## endSearch()
@@ -2129,19 +2129,19 @@ Use it together with `onSearch` event to indicate search end.
 View:
 
     <ionic-selectable
-        (onSearch)="searchPorts($event)">
+      (onSearch)="searchPorts($event)">
     </ionic-selectable>
 
 TypeScript:
 
     searchPorts(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
-        event.component.startSearch();
+      event.component.startSearch();
 
-        // Get ports from a storage and stop searching.
-        event.component.endSearch();
+      // Get ports from a storage and stop searching.
+      event.component.endSearch();
     }
 
 ## hasValue()
@@ -2155,7 +2155,7 @@ Determines whether any item has been selected.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2163,7 +2163,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     hasValue() {
-        this.portComponent.hasValue();
+      this.portComponent.hasValue();
     }
 
 ## hideAddItemTemplate()
@@ -2174,7 +2174,7 @@ Hides `ionicSelectableAddItemTemplate`.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2182,7 +2182,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     hideAddItemTemplate() {
-        this.portComponent.hideAddItemTemplate();
+      this.portComponent.hideAddItemTemplate();
     }
 
 ## hideLoading()
@@ -2193,7 +2193,7 @@ Hides Loading spinner.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2201,7 +2201,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     hideLoading() {
-        this.portComponent.hideLoading();
+      this.portComponent.hideLoading();
     }
 
 ## open()
@@ -2216,7 +2216,7 @@ Promise that resolves when Select page has been opened.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2224,7 +2224,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     open() {
-        this.portComponent.open();
+      this.portComponent.open();
     }
 
 ## search()
@@ -2241,7 +2241,7 @@ Text to search items by.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2249,7 +2249,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     search(text: string) {
-        this.portComponent.search(text);
+      this.portComponent.search(text);
     }
 
 ## scrollToBottom()
@@ -2264,7 +2264,7 @@ Promise that resolves when scroll has been completed.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2272,7 +2272,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     scrollToBottom() {
-        this.portComponent.scrollToBottom();
+      this.portComponent.scrollToBottom();
     }
 
 ## scrollToTop()
@@ -2290,7 +2290,7 @@ Promise that resolves when scroll has been completed.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2298,7 +2298,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     scrollToTop() {
-        this.portComponent.scrollToTop();
+      this.portComponent.scrollToTop();
     }
 
 ## showAddItemTemplate()
@@ -2309,7 +2309,7 @@ Shows `ionicSelectableAddItemTemplate`.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2317,7 +2317,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     showAddItemTemplate() {
-        this.portComponent.showAddItemTemplate();
+      this.portComponent.showAddItemTemplate();
     }
 
 ## showLoading()
@@ -2328,7 +2328,7 @@ Shows Loading spinner.
 View:
 
     <ionic-selectable
-        #portComponent>
+      #portComponent>
     </ionic-selectable>
 
 TypeScript:
@@ -2336,7 +2336,7 @@ TypeScript:
     @ViewChild('portComponent') portComponent: IonicSelectableComponent;
 
     showLoading() {
-        this.portComponent.showLoading();
+      this.portComponent.showLoading();
     }
 
 ## startSearch()
@@ -2351,19 +2351,19 @@ Use it together with `onSearch` event to indicate search start.
 View:
 
     <ionic-selectable
-        (onSearch)="searchPorts($event)">
+      (onSearch)="searchPorts($event)">
     </ionic-selectable>
 
 TypeScript:
 
     searchPorts(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
-        event.component.startSearch();
+      event.component.startSearch();
 
-        // Get ports from a storage and stop searching.
-        event.component.endSearch();
+      // Get ports from a storage and stop searching.
+      event.component.endSearch();
     }
 
 # Events
@@ -2400,16 +2400,16 @@ Fires when item/s has been selected and Select page closed.
 View:
 
     <ionic-selectable
-        (onChange)="portChange($event)">
+      (onChange)="portChange($event)">
     </ionic-selectable>
 
 TypeScript:
 
     portChange(event: {
-        component: IonicSelectableComponent,
-        value: any
+      component: IonicSelectableComponent,
+      value: any
     }) {
-        let port = event.value;
+      let port = event.value;
     }
 
 ## onClear
@@ -2425,14 +2425,14 @@ Fires when Clear button has been clicked.
 View:
 
     <ionic-selectable
-        (onClear)="onClear($event)">
+      (onClear)="onClear($event)">
     </ionic-selectable>
 
 TypeScript:
 
     onClear(event: {
-        component: IonicSelectableComponent,
-        items: any[]
+      component: IonicSelectableComponent,
+      items: any[]
     }) {
 
     }
@@ -2448,7 +2448,7 @@ Fires when Select page has been closed.
 View:
 
     <ionic-selectable
-        (onClose)="onClose($event)">
+      (onClose)="onClose($event)">
     </ionic-selectable>
 
 TypeScript:
@@ -2478,7 +2478,7 @@ Fires when Select page has been opened.
 View:
 
     <ionic-selectable
-        (onOpen)="onOpen($event)">
+      (onOpen)="onOpen($event)">
     </ionic-selectable>
 
 TypeScript:
@@ -2513,26 +2513,26 @@ Fires when the user is typing in Searchbar.
 View:
 
     <ionic-selectable
-        (onSearch)="searchPorts($event)">
+      (onSearch)="searchPorts($event)">
     </ionic-selectable>
 
 TypeScript:
 
     searchPorts(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
-        let portName = event.text;
-        event.component.startSearch();
+      let portName = event.text;
+      event.component.startSearch();
 
-        // Assume that we already have some PortService that return ports
-        // filtered by name from our server.
-        this.portService.getPorts(portName).subscribe(ports => {
-            event.component.items = ports;
-        
-            // Get ports from a storage and stop searching.
-            event.component.endSearch();
-        });
+      // Assume that we already have some PortService that return ports
+      // filtered by name from our server.
+      this.portService.getPorts(portName).subscribe(ports => {
+        event.component.items = ports;
+    
+        // Get ports from a storage and stop searching.
+        event.component.endSearch();
+      });
     }
 
 ## onSearchFail
@@ -2546,14 +2546,14 @@ Fires when no items have been found.
 View:
 
     <ionic-selectable
-        (onSearchFail)="onSearchFail($event)">
+      (onSearchFail)="onSearchFail($event)">
     </ionic-selectable>
 
 TypeScript:
 
     onSearchFail(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
 
     }
@@ -2569,14 +2569,14 @@ Fires when some items have been found.
 View:
 
     <ionic-selectable
-        (onSearchSuccess)="onSearchSuccess($event)">
+      (onSearchSuccess)="onSearchSuccess($event)">
     </ionic-selectable>
 
 TypeScript:
 
     onSearchSuccess(event: {
-        component: IonicSelectableComponent,
-        text: string
+      component: IonicSelectableComponent,
+      text: string
     }) {
 
     }
@@ -2594,15 +2594,15 @@ Fires when an item has been selected or unselected.
 View:
 
     <ionic-selectable
-        (onSelect)="onSelect($event)">
+      (onSelect)="onSelect($event)">
     </ionic-selectable>
 
 TypeScript:
 
     onSelect(event: {
-        component: IonicSelectableComponent,
-        item: any,
-        isSelected: boolean
+      component: IonicSelectableComponent,
+      item: any,
+      isSelected: boolean
     }) {
 
     }
@@ -2649,7 +2649,7 @@ this.portComponent.close().catch(() => { });
 or by checking `isEnabled` and `isOpened` fields.
 ```
 if (this.portComponent.isEnabled && this.portComponent.isOpened) {
-    this.portComponent.close();
+  this.portComponent.close();
 }
 ```
 
@@ -2670,7 +2670,7 @@ this.portComponent.open().catch(() => { });
 or by checking `isEnabled` and `isOpened` fields.
 ```
 if (this.portComponent.isEnabled && !this.portComponent.isOpened) {
-    this.portComponent.open();
+  this.portComponent.open();
 }
 ```
 
@@ -2691,6 +2691,6 @@ this.portComponent.scrollToTop().catch(() => { });
 or by checking `isOpened` field.
 ```
 if (this.portComponent.isOpened) {
-    this.portComponent.scrollToTop();
+  this.portComponent.scrollToTop();
 }
 ```
