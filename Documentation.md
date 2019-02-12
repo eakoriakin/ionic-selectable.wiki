@@ -1,3 +1,5 @@
+* [FAQ](#faq)
+  * [Why do I get error `Can't bind to 'items' since it isn't a known property of 'ionic-selectable'`?]()
 * Use cases
   * [Basic](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
   * [Cascading](https://stackblitz.com/edit/ionic-selectable-cascading?file=pages/home/home.html)
@@ -111,6 +113,44 @@
   * [IonicSelectable is disabled or already closed](#ionicselectable-is-disabled-or-already-closed)
   * [IonicSelectable is disabled or already opened](#ionicselectable-is-disabled-or-already-opened)
   * [IonicSelectable content cannot be scrolled](#ionicselectable-content-cannot-be-scrolled)
+
+# FAQ
+
+## Why do I get error `Can't bind to 'items' since it isn't a known property of 'ionic-selectable'`?
+
+The error occurs when `IonicSelectableModule` isn't imported to your app or page module.
+
+First, check that `IonicSelectableModule` is imported to your `app.module.ts` that is normally located in `src\app\app.module.ts`.
+
+```
+import { IonicSelectableModule } from 'ionic-selectable';
+
+@NgModule({
+    imports: [
+        IonicSelectableModule
+    ]
+})
+export class AppModule { }
+
+```
+
+Then if you use Ionic 3+ you might be as well using lazy loaded pages. Check if your pages have a module file, for example, `home.module.ts`, and if they do then import `IonicSelectableModule` to each page module too.
+
+```
+import { IonicSelectableModule } from 'ionic-selectable';
+import { HomePage } from './home';
+
+@NgModule({
+    declarations: [
+        HomePage
+    ],
+    imports: [
+        IonicPageModule.forChild(HomePage),
+        IonicSelectableModule
+    ]
+})
+export class HomePageModule { }
+```
 
 # Grouping
 
