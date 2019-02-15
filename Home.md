@@ -1054,7 +1054,7 @@ View:
 A template to render footer.
 
 ### Demo
-  * [Footer template](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
+  * [Footer template](https://stackblitz.com/edit/ionic-selectable-footer-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2101,7 +2101,7 @@ TypeScript:
 Confirms selected items by updating value.
 
 ### Demo
-  * [confirm()](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
+  * [confirm()](https://stackblitz.com/edit/ionic-selectable-footer-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2456,7 +2456,7 @@ TypeScript:
 Selects or deselects all or specific items.
 
 ### Demo
-  * [toggleItems()](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
+  * [toggleItems()](https://stackblitz.com/edit/ionic-selectable-footer-template?file=app/pages/home/home.html)
 
 ### Example
 
