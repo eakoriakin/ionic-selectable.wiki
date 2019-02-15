@@ -55,7 +55,7 @@
   * [groupValueField](#groupvaluefield)
   * [groupTextField](#grouptextfield)
   * [hasInfiniteScroll](#hasinfinitescroll)
-  * [hasOkButton](#hasokbutton)
+  * [hasConfirmButton](#hasconfirmbutton)
   * [hasSearchText](#hassearchtext)
   * [hasVirtualScroll](#hasvirtualscroll)
   * [headerColor](#headercolor)
@@ -64,13 +64,13 @@
   * [isBackdropCloseEnabled](#isbackdropcloseenabled)
   * [isEnabled](#isenabled)
   * [isMultiple](#ismultiple)
-  * [isOkButtonEnabled](#isokbuttonenabled)
+  * [isConfirmButtonEnabled](#isconfirmbuttonenabled)
   * [isOnSearchEnabled](#isonsearchenabled)
   * [isOpened](#isopened)
   * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
   * [itemTextField](#itemtextfield)
-  * [okButtonText](#okbuttontext)
+  * [confirmButtonText](#confirmbuttontext)
   * [placeholder](#placeholder)
   * [searchDebounce](#searchdebounce)
   * [searchFailText](#searchfailtext)
@@ -83,6 +83,7 @@
   * [addItem()](#additem)
   * [clear()](#clear)
   * [close()](#close)
+  * [confirm()](#confirm)
   * [deleteItem()](#deleteitem)
   * [disableInfiniteScroll()](#disableinfinitescroll)
   * [enableInfiniteScroll()](#enableinfinitescroll)
@@ -98,6 +99,7 @@
   * [showAddItemTemplate()](#showadditemtemplate)
   * [showLoading()](#showloading)
   * [startSearch()](#startsearch)
+  * [toggleItems()](#toggleitems)
 * [Events](#events)
   * [onAddItem](#onadditem)
   * [onDeleteItem](#ondeleteitem)
@@ -1309,7 +1311,7 @@ View:
           [items]="ports"
           [canClear]="true"
           [isMultiple]="true"
-          [isOkButtonEnabled]="portComponent.itemsToConfirm.length >= 1 && portComponent.itemsToConfirm.length <= 3">
+          [isConfirmButtonEnabled]="portComponent.itemsToConfirm.length >= 1 && portComponent.itemsToConfirm.length <= 3">
           <ng-template ionicSelectableMessageTemplate>
             Select between 1 to 3 items.
           </ng-template>
@@ -1587,9 +1589,9 @@ Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/co
 ### Example
 See [onInfiniteScroll](#oninfinitescroll) event.
 
-## hasOkButton
-Determines whether OK button is visible for single selection.  
-By default OK button is visible only for multiple selection.  
+## hasConfirmButton
+Determines whether Confirm button is visible for single selection.  
+By default Confirm button is visible only for multiple selection.  
 **Note**: It is always true for multiple selection and cannot be changed.
 
 ### Type and default value
@@ -1600,7 +1602,7 @@ By default OK button is visible only for multiple selection.
 View:
 
     <ionic-selectable
-      [hasOkButton]="true">
+      [hasConfirmButton]="true">
     </ionic-selectable>
 
 ## hasSearchText
@@ -1681,8 +1683,8 @@ TypeScript:
     }
 
 ## itemsToConfirm
-A list of items that are selected and awaiting confirmation by user, when he has clicked OK button.  
-After the user has clicked OK button items to confirm are cleared.  
+A list of items that are selected and awaiting confirmation by user, when he has clicked Confirm button.  
+After the user has clicked Confirm button items to confirm are cleared.  
 **Note**: `isMultiple` has to be enabled.
 
 ### Type and default value
@@ -1751,8 +1753,8 @@ View:
       [isMultiple]="true">
     </ionic-selectable>
 
-## isOkButtonEnabled
-Determines whether OK button is enabled.
+## isConfirmButtonEnabled
+Determines whether Confirm button is enabled.
 
 ### Type and default value
 `boolean` | `true`
@@ -1762,7 +1764,7 @@ Determines whether OK button is enabled.
 View:
 
     <ionic-selectable
-      [isOkButtonEnabled]="false">
+      [isConfirmButtonEnabled]="false">
     </ionic-selectable>
 
 ## isOnSearchEnabled
@@ -1837,8 +1839,8 @@ View:
       itemTextField="name">
     </ionic-selectable>
 
-## okButtonText
-OK button text.
+## confirmButtonText
+Confirm button text.
 
 ### Type and default value
 `string` | `'OK'`
@@ -1848,7 +1850,7 @@ OK button text.
 View:
 
     <ionic-selectable
-      okButtonText="Select">
+      confirmButtonText="Select">
     </ionic-selectable>
 
 ## placeholder
@@ -2033,6 +2035,30 @@ TypeScript:
 
     close() {
       this.portComponent.close();
+    }
+
+## confirm()
+`Version added: 3.3.0, 4.3.0`  
+
+Confirms selected items by updating value.
+
+### Demo
+  * [Footer template](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <ionic-selectable
+      #portComponent>
+    </ionic-selectable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
+
+    confirm() {
+      this.portComponent.confirm();
     }
 
 ## deleteItem()
@@ -2364,6 +2390,30 @@ TypeScript:
 
       // Get ports from a storage and stop searching.
       event.component.endSearch();
+    }
+
+## toggleItems()
+`Version added: 3.3.0, 4.3.0`  
+
+Selects or deselects all or specific items.
+
+### Demo
+  * [Footer template](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <ionic-selectable
+      #portComponent>
+    </ionic-selectable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
+
+    toggleItems(isSelect: boolean) {
+      this.portComponent.toggleItems(isSelect);
     }
 
 # Events
