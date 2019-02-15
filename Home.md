@@ -5,6 +5,7 @@
 * Use cases
   * [Basic](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
   * [Cascading](https://stackblitz.com/edit/ionic-selectable-cascading?file=pages/home/home.html)
+  * [Customizing footer buttons](#footer-template)
   * [Disabling items](#disableditems)
   * [Inside Modal](https://stackblitz.com/edit/ionic-selectable-inside-modal?file=pages/home/home.html)
   * [Initial value](https://stackblitz.com/edit/ionic-selectable-initial-value?file=pages/home/home.html)
@@ -25,6 +26,7 @@
 * [Templates](#templates)
   * [Add item template](#add-item-template)
   * [Close button template](#close-button-template)
+  * [Footer template](#footer-template)
   * [Group template](#group-template)
   * [Group right template](#group-right-template)
   * [Item template](#item-template)
@@ -1048,6 +1050,62 @@ View:
       </ng-template>
     </ionic-selectable>
 
+## Footer template
+A template to render footer.
+
+### Demo
+  * [Footer template](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
+
+### Example
+
+View:
+
+    <ionic-selectable #portComponent [(ngModel)]="port"
+      itemValueField="id" itemTextField="name" [items]="ports"
+      [isMultiple]="true">
+      <ng-template ionicSelectableFooterTemplate>
+        <ion-toolbar>
+          <ion-row>
+            <ion-col>
+              <button ion-button full (click)="toggleItems()">
+                {{portComponent.itemsToConfirm.length ? 'Deselect' : 'Select'}}
+                All
+              </button>
+            </ion-col>
+            <ion-col>
+              <button ion-button full (click)="confirm()">
+                {{portComponent.confirmButtonText}}
+              </button>
+            </ion-col>
+          </ion-row>
+        </ion-toolbar>
+      </ng-template>
+    </ionic-selectable>
+
+TypeScript:
+
+    ports: Port[];
+    port: Port;
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
+
+    constructor(
+      private portService: PortService
+    ) { }
+
+    ngOnInit() {
+      this.ports = this.portService.getPorts();
+    }
+
+    toggleItems() {
+      this.portComponent.toggleItems(this.portComponent.itemsToConfirm.length ? false : true);
+      this.confirm();
+    }
+
+    confirm() {
+      this.portComponent.confirm();
+      this.portComponent.close();
+    }
+
 ## Group template
 A template to render groups.
 
@@ -2043,7 +2101,7 @@ TypeScript:
 Confirms selected items by updating value.
 
 ### Demo
-  * [Footer template](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
+  * [confirm()](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
 
 ### Example
 
@@ -2398,7 +2456,7 @@ TypeScript:
 Selects or deselects all or specific items.
 
 ### Demo
-  * [Footer template](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
+  * [toggleItems()](https://stackblitz.com/edit/ionic-selectable-footer-template?file=pages/home/home.html)
 
 ### Example
 
