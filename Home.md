@@ -52,7 +52,6 @@
   * [clearButtonText](#clearbuttontext)
   * [closeButtonText](#closebuttontext)
   * [disabledItems](#disableditems)
-  * [shouldFocusSearchbar](#shouldfocussearchbar)
   * [groupColor](#groupcolor)
   * [groupValueField](#groupvaluefield)
   * [groupTextField](#grouptextfield)
@@ -78,6 +77,7 @@
   * [searchFailText](#searchfailtext)
   * [searchPlaceholder](#searchplaceholder)
   * [searchText](#searchtext)
+  * [shouldFocusSearchbar](#shouldfocussearchbar)
   * [shouldStoreItemValue](#shouldstoreitemvalue)
   * [virtualScrollApproxItemHeight](#virtualscrollapproxitemheight)
   * [virtualScrollHeaderFn](#virtualscrollheaderfn)
@@ -1029,12 +1029,16 @@ TypeScript:
 # Templates
 
 ## Add item template
+`Version added: 3.0.1, 4.0.0`
+
 A template to add item.
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## Close button template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render Close button.
 
 ### Demo
@@ -1051,6 +1055,8 @@ View:
     </ionic-selectable>
 
 ## Footer template
+`Version added: 3.3.0, 4.3.0`
+
 A template to render footer.
 
 ### Demo
@@ -1107,6 +1113,8 @@ TypeScript:
     }
 
 ## Group template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render groups.
 
 ### Parameters
@@ -1134,6 +1142,8 @@ View:
     </ionic-selectable>
 
 ## Group right template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render the right part of groups.
 
 ### Parameters
@@ -1169,6 +1179,8 @@ CSS:
     }
 
 ## Item template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render items.
 
 ### Demo
@@ -1185,6 +1197,8 @@ View:
     </ionic-selectable>
 
 ## Item right template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render the right part of items.
 
 ### Demo
@@ -1208,6 +1222,8 @@ CSS:
     }
 
 ## Message template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render message.
 
 ### Demo
@@ -1252,6 +1268,8 @@ CSS:
     }
 
 ## Multiple values with ellipsis template
+`Version added: 3.0.1, 4.0.0`
+
 ### Demo
   * [Multiple values with ellipsis template](https://ionic-selectable.herokuapp.com/#/values-ellipsis-template)
 
@@ -1274,6 +1292,8 @@ TypeScript:
     }
 
 ## Placeholder template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render placeholder.
 
 ### Demo
@@ -1290,6 +1310,8 @@ View:
     </ionic-selectable>
 
 ## Search fail template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render text when no items have been found.
 
 ### Demo
@@ -1308,6 +1330,8 @@ View:
     </ionic-selectable>
 
 ## Title template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render title.  
 **Note**: If title template is not set, title will be taken from `ion-label`.
 
@@ -1325,6 +1349,8 @@ View:
     </ionic-selectable>
 
 ## Value template
+`Version added: 3.0.1, 4.0.0`
+
 A template to render value.
 
 ### Demo
@@ -1398,6 +1424,8 @@ TypeScript:
 # Fields
 
 ## addButtonText
+`Version added: 3.0.1, 4.0.0`
+
 Add button text.
 
 ### Type and default value
@@ -1412,6 +1440,8 @@ View:
     </ionic-selectable>
 
 ## canAddItem
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether to allow adding items.
 
 ### Type and default value
@@ -1421,6 +1451,8 @@ Determines whether to allow adding items.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## canClear
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether to show Clear button.
 
 ### Type and default value
@@ -1438,6 +1470,8 @@ View:
     </ionic-selectable>
 
 ## canDeleteItem
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether to allow deleting items.
 
 ### Type and default value
@@ -1447,6 +1481,8 @@ Determines whether to allow deleting items.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## canSaveItem
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether to allow editing items.
 
 ### Type and default value
@@ -1456,6 +1492,8 @@ Determines whether to allow editing items.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## canSearch
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether to show Searchbar.
 
 ### Type and default value
@@ -1470,6 +1508,8 @@ View:
     </ionic-selectable>
 
 ## clearButtonText
+`Version added: 3.0.1, 4.0.0`
+
 Clear button text.
 
 ### Type and default value
@@ -1484,6 +1524,8 @@ View:
     </ionic-selectable>
 
 ## closeButtonText
+`Version added: 3.0.1, 4.0.0`
+
 Close button text.
 
 ### Type and default value
@@ -1501,6 +1543,8 @@ View:
     </ionic-selectable>
 
 ## disabledItems
+`Version added: 3.0.1, 4.0.0`
+
 A list of items to disable.  
 
 ### Type and default value
@@ -1570,21 +1614,9 @@ TypeScript:
       this.disabledLoadingPorts = this.dischargingPorts;
     }
 
-## shouldFocusSearchbar
-Determines whether Searchbar should receive focus when Select page is opened.
-
-### Type and default value
-`boolean` | `false`
-
-### Example
-
-View:
-
-    <ionic-selectable
-      [shouldFocusSearchbar]="true">
-    </ionic-selectable>
-
 ## groupColor
+`Version added: 3.0.1, 4.0.0`
+
 Group color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
 
 ### Type and default value
@@ -1599,6 +1631,8 @@ View:
     </ionic-selectable>
 
 ## groupValueField
+`Version added: 3.0.1, 4.0.0`
+
 Group property to use as a unique identifier to group items, e.g. `'country.id'`.  
 **Note**: `items` should be an object array.
 
@@ -1617,6 +1651,8 @@ View:
     </ionic-selectable>
 
 ## groupTextField
+`Version added: 3.0.1, 4.0.0`
+
 Group property to display, e.g. `'country.name'`.  
 **Note**: `items` should be an object array.
 
@@ -1635,6 +1671,8 @@ View:
     </ionic-selectable>
 
 ## hasInfiniteScroll
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/components/infinite-scroll/InfiniteScroll/) is enabled.  
 **Note**: Infinite scroll cannot be used together with virtual scroll.
 
@@ -1648,6 +1686,8 @@ Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/co
 See [onInfiniteScroll](#oninfinitescroll) event.
 
 ## hasConfirmButton
+`Version added: 3.2.0, 4.2.0`
+
 Determines whether Confirm button is visible for single selection.  
 By default Confirm button is visible only for multiple selection.  
 **Note**: It is always true for multiple selection and cannot be changed.
@@ -1664,6 +1704,8 @@ View:
     </ionic-selectable>
 
 ## hasSearchText
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether user has typed anything in Searchbar.
 
 ### Type and default value
@@ -1684,6 +1726,8 @@ TypeScript:
     let hasSearchText = this.portComponent.hasSearchText;
 
 ## hasVirtualScroll
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/) is enabled.  
 **Note**: Virtual scroll cannot be used together with infinite scroll.
 
@@ -1702,6 +1746,8 @@ View:
     </ionic-selectable>
 
 ## headerColor
+`Version added: 3.0.1, 4.0.0`
+
 Header color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
 
 ### Type and default value
@@ -1716,6 +1762,8 @@ View:
     </ionic-selectable>
 
 ## items
+`Version added: 3.0.1, 4.0.0`
+
 A list of items.
 
 ### Type and default value
@@ -1741,6 +1789,8 @@ TypeScript:
     }
 
 ## itemsToConfirm
+`Version added: 3.0.1, 4.0.0`
+
 A list of items that are selected and awaiting confirmation by user, when he has clicked Confirm button.  
 After the user has clicked Confirm button items to confirm are cleared.  
 **Note**: `isMultiple` has to be enabled.
@@ -1778,6 +1828,8 @@ View:
     </ionic-selectable>
 
 ## isEnabled
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether the component is enabled.
 
 ### Type and default value
@@ -1795,6 +1847,8 @@ View:
     </ionic-selectable>
 
 ## isMultiple
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether multiple items can be selected.
 
 ### Type and default value
@@ -1812,6 +1866,8 @@ View:
     </ionic-selectable>
 
 ## isConfirmButtonEnabled
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether Confirm button is enabled.
 
 ### Type and default value
@@ -1826,6 +1882,8 @@ View:
     </ionic-selectable>
 
 ## isOnSearchEnabled
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether `onSearch` event is enabled.  
 
 ### Type and default value
@@ -1840,6 +1898,8 @@ View:
     </ionic-selectable>
 
 ## isOpened
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether Select page is opened.
 
 ### Type and default value
@@ -1854,6 +1914,8 @@ TypeScript:
     let isOpened = this.portComponent.isOpened;
 
 ## isSearching
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether search is running.
 
 ### Type and default value
@@ -1868,6 +1930,8 @@ TypeScript:
     let isSearching = this.portComponent.isSearching;
 
 ## itemValueField
+`Version added: 3.0.1, 4.0.0`
+
 Item property to use as a unique identifier, e.g, `'id'`.  
 **Note**: `items` should be an object array.
 
@@ -1883,6 +1947,8 @@ View:
     </ionic-selectable>
 
 ## itemTextField
+`Version added: 3.0.1, 4.0.0`
+
 Item property to display, e.g, `'name'`.  
 **Note**: `items` should be an object array.
 
@@ -1898,6 +1964,8 @@ View:
     </ionic-selectable>
 
 ## confirmButtonText
+`Version added: 3.0.1, 4.0.0`
+
 Confirm button text.
 
 ### Type and default value
@@ -1912,6 +1980,8 @@ View:
     </ionic-selectable>
 
 ## placeholder
+`Version added: 3.0.1, 4.0.0`
+
 A placeholder.
 
 ### Type and default value
@@ -1929,6 +1999,8 @@ View:
     </ionic-selectable>
 
 ## searchDebounce
+`Version added: 3.0.1, 4.0.0`
+
 How long, in milliseconds, to wait to filter items or to trigger `onSearch` event after each keystroke.
 
 ### Type and default value
@@ -1943,6 +2015,8 @@ View:
     </ionic-selectable>
 
 ## searchFailText
+`Version added: 3.0.1, 4.0.0`
+
 Text to display when no items have been found during search.
 
 ### Type and default value
@@ -1957,6 +2031,8 @@ View:
     </ionic-selectable>
 
 ## searchPlaceholder
+`Version added: 3.0.1, 4.0.0`
+
 A placeholder for Searchbar.
 
 ### Type and default value
@@ -1992,7 +2068,25 @@ TypeScript:
 
     let searchText = this.portComponent.searchText;
 
+## shouldFocusSearchbar
+`Version added: 3.0.1, 4.0.0`
+
+Determines whether Searchbar should receive focus when Select page is opened.
+
+### Type and default value
+`boolean` | `false`
+
+### Example
+
+View:
+
+    <ionic-selectable
+      [shouldFocusSearchbar]="true">
+    </ionic-selectable>
+
 ## shouldStoreItemValue
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether item value only should be stored in `ngModel`, not the entire item.  
 **Note**: Item value is defined by `itemValueField`.
 
@@ -2012,6 +2106,7 @@ View:
 
 
 ## virtualScrollApproxItemHeight
+`Version added: 3.0.1, 4.0.0`
 
 See Ionic VirtualScroll [approxItemHeight](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
 
@@ -2027,6 +2122,8 @@ View:
     </ionic-selectable>
 
 ## virtualScrollHeaderFn
+`Version added: 3.0.1, 4.0.0`
+
 See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
 
 ### Type
@@ -2038,6 +2135,8 @@ See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/component
 # Methods
 
 ## addItem()
+`Version added: 3.0.1, 4.0.0`
+
 Adds item.  
 **Note**: If you want an item to be added to the original array as well use two-way data binding syntax on `[(items)]` field.
 
@@ -2054,6 +2153,8 @@ Promise that resolves when item has been added.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## clear()
+`Version added: 3.0.1, 4.0.0`
+
 Clears value.
 
 ### Example
@@ -2073,6 +2174,8 @@ TypeScript:
     }
 
 ## close()
+`Version added: 3.0.1, 4.0.0`
+
 Closes Select page.
 
 ### Returns
@@ -2120,6 +2223,8 @@ TypeScript:
     }
 
 ## deleteItem()
+`Version added: 3.0.1, 4.0.0`
+
 Deletes item.  
 **Note**: If you want an item to be deleted from the original array as well use two-way data binding syntax on `[(items)]` field.
 
@@ -2136,6 +2241,8 @@ Promise that resolves when item has been deleted.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## disableInfiniteScroll()
+`Version added: 3.0.1, 4.0.0`
+
 Disables infinite scroll.
 
 ### Demo
@@ -2158,6 +2265,8 @@ TypeScript:
     }
 
 ## enableInfiniteScroll()
+`Version added: 3.0.1, 4.0.0`
+
 Enables infinite scroll.
 
 ### Demo
@@ -2180,6 +2289,8 @@ TypeScript:
     }
 
 ## endInfiniteScroll()
+`Version added: 3.0.1, 4.0.0`
+
 Ends infinite scroll.
 
 ### Demo
@@ -2202,6 +2313,8 @@ TypeScript:
     }
 
 ## endSearch()
+`Version added: 3.0.1, 4.0.0`
+
 Ends search process by hiding Loading spinner and refreshing items.  
 Use it together with `onSearch` event to indicate search end.
 
@@ -2229,6 +2342,8 @@ TypeScript:
     }
 
 ## hasValue()
+`Version added: 3.0.1, 4.0.0`
+
 Determines whether any item has been selected.
 
 ### Returns
@@ -2251,6 +2366,8 @@ TypeScript:
     }
 
 ## hideAddItemTemplate()
+`Version added: 3.0.1, 4.0.0`
+
 Hides `ionicSelectableAddItemTemplate`.
 
 ### Example
@@ -2270,6 +2387,8 @@ TypeScript:
     }
 
 ## hideLoading()
+`Version added: 3.0.1, 4.0.0`
+
 Hides Loading spinner.
 
 ### Example
@@ -2289,6 +2408,8 @@ TypeScript:
     }
 
 ## open()
+`Version added: 3.0.1, 4.0.0`
+
 Opens Select page.
 
 ### Returns
@@ -2312,6 +2433,8 @@ TypeScript:
     }
 
 ## search()
+`Version added: 3.0.1, 4.0.0`
+
 Triggers search of items.  
 **Note**: `canSearch` has to be enabled.
 
@@ -2337,6 +2460,8 @@ TypeScript:
     }
 
 ## scrollToBottom()
+`Version added: 3.0.1, 4.0.0`
+
 Scrolls to the bottom of Select page content.
 
 ### Returns
@@ -2360,6 +2485,8 @@ TypeScript:
     }
 
 ## scrollToTop()
+`Version added: 3.0.1, 4.0.0`
+
 Scrolls to the top of Select page content.
 
 ### Returns
@@ -2386,6 +2513,8 @@ TypeScript:
     }
 
 ## showAddItemTemplate()
+`Version added: 3.0.1, 4.0.0`
+
 Shows `ionicSelectableAddItemTemplate`.
 
 ### Example
@@ -2405,6 +2534,8 @@ TypeScript:
     }
 
 ## showLoading()
+`Version added: 3.0.1, 4.0.0`
+
 Shows Loading spinner.
 
 ### Example
@@ -2424,6 +2555,8 @@ TypeScript:
     }
 
 ## startSearch()
+`Version added: 3.0.1, 4.0.0`
+
 Starts search process by showing Loading spinner.  
 Use it together with `onSearch` event to indicate search start.
 
@@ -2477,6 +2610,8 @@ TypeScript:
 # Events
 
 ## onAddItem
+`Version added: 3.0.1, 4.0.0`
+
 Fires when Add item button has been clicked.  
 When the button has been clicked `ionicSelectableAddItemTemplate` will be shown. Use the template to create a form to add item.  
 **Note**: `canAddItem` has to be enabled.
@@ -2488,6 +2623,8 @@ When the button has been clicked `ionicSelectableAddItemTemplate` will be shown.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## onDeleteItem
+`Version added: 3.0.1, 4.0.0`
+
 Fires when Delete item button has been clicked.  
 **Note**: `canDeleteItem` has to be enabled.
 
@@ -2498,6 +2635,8 @@ Fires when Delete item button has been clicked.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## onChange
+`Version added: 3.0.1, 4.0.0`
+
 Fires when item/s has been selected and Select page closed.
 
 ### Type
@@ -2546,6 +2685,8 @@ TypeScript:
     }
 
 ## onClose
+`Version added: 3.0.1, 4.0.0`
+
 Fires when Select page has been closed.
 
 ### Type
@@ -2566,6 +2707,8 @@ TypeScript:
     }
 
 ## onInfiniteScroll
+`Version added: 3.0.1, 4.0.0`
+
 Fires when the user has scrolled to the end of the list.  
 **Note**: `hasInfiniteScroll` has to be enabled.
 
@@ -2576,6 +2719,8 @@ Fires when the user has scrolled to the end of the list.
   * [onInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
 
 ## onOpen
+`Version added: 3.0.1, 4.0.0`
+
 Fires when Select page has been opened.
 
 ### Type
@@ -2596,6 +2741,8 @@ TypeScript:
     }
 
 ## onSaveItem
+`Version added: 3.0.1, 4.0.0`
+
 Fires when Edit item button has been clicked.  
 When the button has been clicked `ionicSelectableAddItemTemplate` will be shown. Use the template to create a form to edit item.  
 **Note**: `canSaveItem` has to be enabled.
@@ -2607,6 +2754,8 @@ When the button has been clicked `ionicSelectableAddItemTemplate` will be shown.
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
 
 ## onSearch
+`Version added: 3.0.1, 4.0.0`
+
 Fires when the user is typing in Searchbar.  
 **Note**: `canSearch` and `isOnSearchEnabled` has to be enabled.
 
@@ -2644,6 +2793,8 @@ TypeScript:
     }
 
 ## onSearchFail
+`Version added: 3.0.1, 4.0.0`
+
 Fires when no items have been found.
 
 ### Type
@@ -2667,6 +2818,8 @@ TypeScript:
     }
 
 ## onSearchSuccess
+`Version added: 3.0.1, 4.0.0`
+
 Fires when some items have been found.
 
 ### Type
