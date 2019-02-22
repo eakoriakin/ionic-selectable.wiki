@@ -1816,7 +1816,7 @@ View:
 ## isBackdropCloseEnabled
 `Version added: 3.2.0, 4.2.0`
   
-Determines whether Select page should be closed when backdrop is clicked.
+Determines whether Modal should be closed when backdrop is clicked.
 
 ### Type and default value
 `boolean` | `true`
@@ -1902,7 +1902,7 @@ View:
 ## isOpened
 `Version added: 3.0.1, 4.0.0`
 
-Determines whether Select page is opened.
+Determines whether Modal is opened.
 
 ### Type and default value
 `boolean` | `false`
@@ -2073,7 +2073,7 @@ TypeScript:
 ## shouldFocusSearchbar
 `Version added: 3.0.1, 4.0.0`
 
-Determines whether Searchbar should receive focus when Select page is opened.
+Determines whether Searchbar should receive focus when Modal is opened.
 
 ### Type and default value
 `boolean` | `false`
@@ -2178,11 +2178,11 @@ TypeScript:
 ## close()
 `Version added: 3.0.1, 4.0.0`
 
-Closes Select page.
+Closes Modal.
 
 ### Returns
 `Promise<void>`  
-Promise that resolves when Select page has been closed.
+Promise that resolves when Modal has been closed.
 
 ### Example
 
@@ -2412,11 +2412,11 @@ TypeScript:
 ## open()
 `Version added: 3.0.1, 4.0.0`
 
-Opens Select page.
+Opens Modal.
 
 ### Returns
 `Promise<void>`  
-Promise that resolves when Select page has been opened.
+Promise that resolves when Modal has been opened.
 
 ### Example
 
@@ -2464,7 +2464,7 @@ TypeScript:
 ## scrollToBottom()
 `Version added: 3.0.1, 4.0.0`
 
-Scrolls to the bottom of Select page content.
+Scrolls to the bottom of Modal content.
 
 ### Returns
 `Promise<void>`  
@@ -2489,7 +2489,7 @@ TypeScript:
 ## scrollToTop()
 `Version added: 3.0.1, 4.0.0`
 
-Scrolls to the top of Select page content.
+Scrolls to the top of Modal content.
 
 ### Returns
 `Promise<void>`  
@@ -2639,7 +2639,7 @@ Fires when Delete item button has been clicked.
 ## onChange
 `Version added: 3.0.1, 4.0.0`
 
-Fires when item/s has been selected and Select page closed.
+Fires when item/s has been selected and Modal closed.
 
 ### Type
 `EventEmitter<{ component: IonicSelectableComponent, value: any }>`
@@ -2689,7 +2689,7 @@ TypeScript:
 ## onClose
 `Version added: 3.0.1, 4.0.0`
 
-Fires when Select page has been closed.
+Fires when Modal has been closed.
 
 ### Type
 `EventEmitter<{ component: IonicSelectableComponent }>`
@@ -2723,7 +2723,7 @@ Fires when the user has scrolled to the end of the list.
 ## onOpen
 `Version added: 3.0.1, 4.0.0`
 
-Fires when Select page has been opened.
+Fires when Modal has been opened.
 
 ### Type
 `EventEmitter<{ component: IonicSelectableComponent }>`
@@ -2881,13 +2881,13 @@ TypeScript:
 * `ionic-selectable-has-value`
 * `ionic-selectable-has-placeholder`
 
-## Page CSS modifiers
-* `ionic-selectable-page-ios`
-* `ionic-selectable-page-md`
-* `ionic-selectable-page-is-multiple`
-* `ionic-selectable-page-can-clear`
-* `ionic-selectable-page-is-searching`
-* `ionic-selectable-page-is-add-item-template-visible`
+## Modal CSS modifiers
+* `ionic-selectable-modal-ios`
+* `ionic-selectable-modal-md`
+* `ionic-selectable-modal-is-multiple`
+* `ionic-selectable-modal-can-clear`
+* `ionic-selectable-modal-is-searching`
+* `ionic-selectable-modal-is-add-item-template-visible`
 
 ## Item CSS modifiers
 * `ionic-selectable-item-is-selected`
