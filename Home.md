@@ -28,9 +28,11 @@
   * [Close button template](#close-button-template)
   * [Footer template](#footer-template)
   * [Group template](#group-template)
-  * [Group right template](#group-right-template)
+  * [Group end template](#group-end-template)
+  * [Header template](#header-template)
   * [Item template](#item-template)
-  * [Item right template](#item-right-template)
+  * [Item end template](#item-end-template)
+  * [Item icon template](#item-icon-template)
   * [Message template](#message-template)
   * [Multiple values template](#multiple-values-template)
   * [Multiple values with ellipsis template](#multiple-values-with-ellipsis-template)
@@ -51,6 +53,8 @@
   * [canSearch](#cansearch)
   * [clearButtonText](#clearbuttontext)
   * [closeButtonText](#closebuttontext)
+  * [closeButtonSlot](#closebuttonslot)
+  * [confirmButtonText](#confirmbuttontext)
   * [disabledItems](#disableditems)
   * [groupColor](#groupcolor)
   * [groupValueField](#groupvaluefield)
@@ -60,9 +64,9 @@
   * [hasSearchText](#hassearchtext)
   * [hasVirtualScroll](#hasvirtualscroll)
   * [headerColor](#headercolor)
+  * [itemIconSlot](#itemiconslot)
   * [items](#items)
   * [itemsToConfirm](#itemstoconfirm)
-  * [isBackdropCloseEnabled](#isbackdropcloseenabled)
   * [isEnabled](#isenabled)
   * [isMultiple](#ismultiple)
   * [isConfirmButtonEnabled](#isconfirmbuttonenabled)
@@ -71,12 +75,16 @@
   * [isSearching](#issearching)
   * [itemValueField](#itemvaluefield)
   * [itemTextField](#itemtextfield)
-  * [confirmButtonText](#confirmbuttontext)
+  * [label](#label)
+  * [modalCssClass](#modalcssclass)
+  * [modalEnterAnimation](#modalenteranimation)
+  * [modalLeaveAnimation](#modalleaveanimation)
   * [placeholder](#placeholder)
   * [searchDebounce](#searchdebounce)
   * [searchFailText](#searchfailtext)
   * [searchPlaceholder](#searchplaceholder)
   * [searchText](#searchtext)
+  * [shouldBackdropClose](#shouldBackdropClose)
   * [shouldFocusSearchbar](#shouldfocussearchbar)
   * [shouldStoreItemValue](#shouldstoreitemvalue)
   * [virtualScrollApproxItemHeight](#virtualscrollapproxitemheight)
@@ -1118,14 +1126,7 @@ TypeScript:
 A template to render groups.
 
 ### Parameters
-**group**
-```
-{
-  value: any,
-  text?: any,
-  items: any[]
-}
-```
+`group: { value: any, text?: any, items: any[] }`  
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
 
 ### Demo
@@ -1141,85 +1142,132 @@ View:
       </ng-template>
     </ionic-selectable>
 
-## Group right template
+## Group end template
 `Version added: 3.0.1, 4.0.0`
 
-A template to render the right part of groups.
+A template to render group end.
 
 ### Parameters
-**group**
-```
-{
-  value: any,
-  text?: any,
-  items: any[]
-}
-```
+`group: { value: any, text?: any, items: any[] }`  
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
 
 ### Demo
-  * [Group right template](https://ionic-selectable.herokuapp.com/#/group-right-template)
+  * [Group end template](https://stackblitz.com/edit/ionic-selectable-group-end-template?file=app/pages/home/home.html)
 
 ### Example
 
 View:
 
     <ionic-selectable>
-      <ng-template ionicSelectableGroupRightTemplate let-group="group">
+      <ng-template ionicSelectableGroupEndTemplate let-group="group">
         <img class="country-flag" [src]="group.items[0].country.flagUrl" />
       </ng-template>
     </ionic-selectable>
 
+## Header template
+`Version added: 3.4.0, 4.4.0`
 
-CSS:
+A template to render header.
 
-    .country-flag {
-      display: inline-block;
-      width: 20px;
-    }
+### Demo
+  * [Header template](https://stackblitz.com/edit/ionic-selectable-header-template?file=app/pages/home/home.html)
+
+### Example
+
+View:
+
+    <ionic-selectable>
+      <ng-template ionicSelectableHeaderTemplate>
+        <ion-navbar>
+          <ion-buttons>
+            <button ion-button (click)="portComponent.close()">
+              {{portComponent.closeButtonText}}
+            </button>
+          </ion-buttons>
+          <ion-title>
+            {{portComponent.label}}
+          </ion-title>
+        </ion-navbar>
+      </ng-template>
+    </ionic-selectable>
 
 ## Item template
 `Version added: 3.0.1, 4.0.0`
 
 A template to render items.
 
+### Parameters
+`item: any`  
+Item.
+
+`isItemSelected: boolean`  
+Determines whether item is selected.
+
 ### Demo
-  * [Item template](https://ionic-selectable.herokuapp.com/#/item-template)
+  * [Item template](https://stackblitz.com/edit/ionic-selectable-item-template?file=app/pages/home/home.html)
 
 ### Example
 
 View:
 
     <ionic-selectable>
-      <ng-template ionicSelectableItemTemplate let-port="item">
+      <ng-template ionicSelectableItemTemplate let-port="item" let-isPortSelected="isItemSelected">
         {{port.name}} ({{port.country.name}})
       </ng-template>
     </ionic-selectable>
 
-## Item right template
+## Item end template
 `Version added: 3.0.1, 4.0.0`
 
-A template to render the right part of items.
+A template to render item end.
+
+### Parameters
+`item: any`  
+Item.
+
+`isItemSelected: boolean`  
+Determines whether item is selected.
 
 ### Demo
-  * [Item right template](https://ionic-selectable.herokuapp.com/#/item-right-template)
+  * [Item end template](https://stackblitz.com/edit/ionic-selectable-item-end-template?file=app/pages/home/home.html)
 
 ### Example
 
 View:
 
     <ionic-selectable>
-      <ng-template ionicSelectableItemRightTemplate let-port="item">
-        <img class="country-flag" [src]="port.country.flagUrl" />
+      <ng-template ionicSelectableItemEndTemplate let-port="item" let-isPortSelected="isItemSelected">
+        {{port.name}} ({{port.country.name}})
       </ng-template>
     </ionic-selectable>
 
-CSS:
+## Item icon template
+`Version added: 3.4.0, 4.4.0`
 
-    .country-flag {
-      display: inline-block;
-      width: 20px;
-    }
+A template to render item icon.
+
+### Parameters
+`item: any`  
+Item.
+
+`isItemSelected: boolean`  
+Determines whether item is selected.
+
+### Demo
+  * [Item icon template](https://stackblitz.com/edit/ionic-selectable-item-icon-template?file=app/pages/home/home.html)
+
+### Example
+
+View:
+
+    <ionic-selectable>
+      <ng-template ionicSelectableItemIconTemplate let-port="item" let-isPortSelected="isItemSelected">
+        <ion-icon
+          [name]="isPortSelected ? 'checkmark-circle' : 'radio-button-off'"
+          [color]="isPortSelected ? 'primary' : null">
+        </ion-icon>
+      </ng-template>
+    </ionic-selectable>
 
 ## Message template
 `Version added: 3.0.1, 4.0.0`
@@ -1254,20 +1302,10 @@ View:
     <ionic-selectable [isMultiple]="true">
       <ng-template ionicSelectableValueTemplate let-ports="value">
         <div class="ionic-selectable-value-item" *ngFor="let port of ports">
-          <img class="value-country-flag" [src]="port.country.flagUrl" />
           {{port.name}} ({{port.country.name}})
         </div>
       </ng-template>
     </ionic-selectable>
-
-CSS:
-
-    .value-country-flag {
-      display: inline-block;
-      width: 20px;
-      max-width: 100%;
-      height: auto;
-    }
 
 ## Multiple values with ellipsis template
 `Version added: 3.0.1, 4.0.0`
@@ -1430,8 +1468,8 @@ TypeScript:
 
 Add button text.
 
-### Type and default value
-`string` | `'Add'`
+### Type
+`string` = `'Add'`
 
 ### Example
 
@@ -1446,8 +1484,8 @@ View:
 
 Determines whether to allow adding items.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
@@ -1457,8 +1495,8 @@ Determines whether to allow adding items.
 
 Determines whether to show Clear button.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Demo
   * [canClear](https://stackblitz.com/edit/ionic-selectable-can-clear?file=pages/home/home.html)
@@ -1476,8 +1514,8 @@ View:
 
 Determines whether to allow deleting items.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
@@ -1487,8 +1525,8 @@ Determines whether to allow deleting items.
 
 Determines whether to allow editing items.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Demo and example
   * See [Adding, editing and deleting items](#adding-editing-and-deleting-items)
@@ -1498,8 +1536,8 @@ Determines whether to allow editing items.
 
 Determines whether to show Searchbar.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Example
 
@@ -1514,8 +1552,8 @@ View:
 
 Clear button text.
 
-### Type and default value
-`string` | `'Clear'`
+### Type
+`string` = `'Clear'`
 
 ### Example
 
@@ -1530,8 +1568,8 @@ View:
 
 Close button text.
 
-### Type and default value
-`string` | `'Cancel'`
+### Type
+`string` = `'Cancel'`
 
 ### Demo
   * [closeButtonText](https://stackblitz.com/edit/ionic-selectable-close-button-text?file=pages/home/home.html)
@@ -1544,13 +1582,46 @@ View:
       closeButtonText="Close">
     </ionic-selectable>
 
+## closeButtonSlot
+`Version added: 4.4.0`
+
+Close button slot.  
+[Ionic slots](https://ionicframework.com/docs/api/buttons) are supported.
+
+### Type
+`string` = `'start'`
+
+### Example
+
+View:
+
+    <ionic-selectable
+      closeButtonSlot="end">
+    </ionic-selectable>
+
+## confirmButtonText
+`Version added: 3.0.1, 4.0.0`
+
+Confirm button text.
+
+### Type
+`string` = `'OK'`
+
+### Example
+
+View:
+
+    <ionic-selectable
+      confirmButtonText="Select">
+    </ionic-selectable>
+
 ## disabledItems
 `Version added: 3.0.1, 4.0.0`
 
 A list of items to disable.  
 
-### Type and default value
-`Array` | `[]`
+### Type
+`Array` = `[]`
 
 ### Demo
   * [Disabling items](https://stackblitz.com/edit/ionic-selectable-disabled-items?file=pages/home/home.html)
@@ -1621,8 +1692,8 @@ TypeScript:
 
 Group color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
 
-### Type and default value
-`string` | `null`
+### Type
+`string` = `null`
 
 ### Example
 
@@ -1638,8 +1709,8 @@ View:
 Group property to use as a unique identifier to group items, e.g. `'country.id'`.  
 **Note**: `items` should be an object array.
 
-### Type and default value
-`string` | `null`
+### Type
+`string` = `null`
 
 ### Demo
   * See [Grouping items](#grouping-items)
@@ -1658,8 +1729,8 @@ View:
 Group property to display, e.g. `'country.name'`.  
 **Note**: `items` should be an object array.
 
-### Type and default value
-`string` | `null`
+### Type
+`string` = `null`
 
 ### Demo
   * See [Grouping items](#grouping-items)
@@ -1678,8 +1749,8 @@ View:
 Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/components/infinite-scroll/InfiniteScroll/) is enabled.  
 **Note**: Infinite scroll cannot be used together with virtual scroll.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Demo
   * [hasInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
@@ -1694,8 +1765,8 @@ Determines whether Confirm button is visible for single selection.
 By default Confirm button is visible only for multiple selection.  
 **Note**: It is always true for multiple selection and cannot be changed.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Example
 
@@ -1710,8 +1781,8 @@ View:
 
 Determines whether user has typed anything in Searchbar.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Example
 
@@ -1733,8 +1804,8 @@ TypeScript:
 Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/) is enabled.  
 **Note**: Virtual scroll cannot be used together with infinite scroll.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Demo
   * [hasVirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
@@ -1752,8 +1823,8 @@ View:
 
 Header color. [Ionic colors](https://ionicframework.com/docs/theming/theming-your-app/) are supported.
 
-### Type and default value
-`string` | `null`
+### Type
+`string` = `null`
 
 ### Example
 
@@ -1763,13 +1834,30 @@ View:
       headerColor="primary">
     </ionic-selectable>
 
+## itemIconSlot
+`Version added: 4.4.0`
+
+Item icon slot.  
+[Ionic slots](https://ionicframework.com/docs/api/item) are supported.
+
+### Type
+`string` = `'start'`
+
+### Example
+
+View:
+
+    <ionic-selectable
+      itemIconSlot="end">
+    </ionic-selectable>
+
 ## items
 `Version added: 3.0.1, 4.0.0`
 
 A list of items.
 
-### Type and default value
-`Array` | `[]`
+### Type
+`Array` = `[]`
 
 ### Example
 
@@ -1797,8 +1885,8 @@ A list of items that are selected and awaiting confirmation by user, when he has
 After the user has clicked Confirm button items to confirm are cleared.  
 **Note**: `isMultiple` has to be enabled.
 
-### Type and default value
-`Array` | `[]`
+### Type
+`Array` = `[]`
 
 ### Example
 
@@ -1813,29 +1901,13 @@ View:
       Items to confirm: {{portComponent.itemsToConfirm.length}}
     </div>
 
-## isBackdropCloseEnabled
-`Version added: 3.2.0, 4.2.0`
-  
-Determines whether Modal should be closed when backdrop is clicked.
-
-### Type and default value
-`boolean` | `true`
-
-### Example
-
-View:
-
-    <ionic-selectable
-      [isBackdropCloseEnabled]="false">
-    </ionic-selectable>
-
 ## isEnabled
 `Version added: 3.0.1, 4.0.0`
 
 Determines whether the component is enabled.
 
-### Type and default value
-`boolean` | `true`
+### Type
+`boolean` = `true`
 
 ### Demo
   * [isEnabled](https://stackblitz.com/edit/ionic-selectable-is-enabled?file=pages/home/home.html)
@@ -1853,8 +1925,8 @@ View:
 
 Determines whether multiple items can be selected.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Demo
   * [isMultiple](https://stackblitz.com/edit/ionic-selectable-is-multiple?file=pages/home/home.html)
@@ -1872,8 +1944,8 @@ View:
 
 Determines whether Confirm button is enabled.
 
-### Type and default value
-`boolean` | `true`
+### Type
+`boolean` = `true`
 
 ### Example
 
@@ -1888,8 +1960,8 @@ View:
 
 Determines whether `onSearch` event is enabled.  
 
-### Type and default value
-`boolean` | `true`
+### Type
+`boolean` = `true`
 
 ### Example
 
@@ -1904,8 +1976,8 @@ View:
 
 Determines whether Modal is opened.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Example
 
@@ -1920,8 +1992,8 @@ TypeScript:
 
 Determines whether search is running.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Example
 
@@ -1937,8 +2009,8 @@ TypeScript:
 Item property to use as a unique identifier, e.g, `'id'`.  
 **Note**: `items` should be an object array.
 
-### Type and default value
-`string` | `null`
+### Type
+`string` = `null`
 
 ### Example
 
@@ -1954,8 +2026,8 @@ View:
 Item property to display, e.g, `'name'`.  
 **Note**: `items` should be an object array.
 
-### Type and default value
-`string` | `null`
+### Type
+`string` = `null`
 
 ### Example
 
@@ -1965,29 +2037,72 @@ View:
       itemTextField="name">
     </ionic-selectable>
 
-## confirmButtonText
-`Version added: 3.0.1, 4.0.0`
+## label
+`Version added: 3.4.0, 4.4.0`
 
-Confirm button text.
+Text of ion-label.
 
-### Type and default value
-`string` | `'OK'`
+### Type
+`string` = `null`
 
 ### Example
 
 View:
 
     <ionic-selectable
-      confirmButtonText="Select">
+      placeholder="Port">
     </ionic-selectable>
+
+TypeScript:
+
+    @ViewChild('portComponent') portComponent: IonicSelectableComponent;
+
+    get label(): string {
+      return this.portComponent.label;
+    }
+
+## modalCssClass
+`Version added: 3.4.0, 4.4.0`
+
+Modal CSS class.  
+See [Ionic Modal](https://ionicframework.com/docs/api/modal).
+
+### Type
+`string` = `null`
+
+### Example
+
+View:
+
+    <ionic-selectable
+      modalCssClass="modal">
+    </ionic-selectable>
+
+## modalEnterAnimation
+`Version added: 3.4.0, 4.4.0`
+
+Modal enter animation.  
+See [Ionic Modal](https://ionicframework.com/docs/api/modal).
+
+### Type
+`AnimationBuilder` = `null`
+
+## modalLeaveAnimation
+`Version added: 3.4.0, 4.4.0`
+
+Modal leave animation.  
+See [Ionic Modal](https://ionicframework.com/docs/api/modal).
+
+### Type
+`AnimationBuilder` = `null`
 
 ## placeholder
 `Version added: 3.0.1, 4.0.0`
 
 A placeholder.
 
-### Type and default value
-`string` | `null`
+### Type
+`string` = `null`
 
 ### Demo
   * [placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
@@ -2005,8 +2120,8 @@ View:
 
 How long, in milliseconds, to wait to filter items or to trigger `onSearch` event after each keystroke.
 
-### Type and default value
-`number` | `250`
+### Type
+`number` = `250`
 
 ### Example
 
@@ -2021,8 +2136,8 @@ View:
 
 Text to display when no items have been found during search.
 
-### Type and default value
-`string` | `'No items found.'`
+### Type
+`string` = `'No items found.'`
 
 ### Example
 
@@ -2037,8 +2152,8 @@ View:
 
 A placeholder for Searchbar.
 
-### Type and default value
-`string` | `'Search'`
+### Type
+`string` = `'Search'`
 
 ### Example
 
@@ -2053,8 +2168,8 @@ View:
 
 Text that the user has typed in Searchbar.
 
-### Type and default value
-`string` | `''`
+### Type
+`string` = `''`
 
 ### Example
 
@@ -2070,13 +2185,29 @@ TypeScript:
 
     let searchText = this.portComponent.searchText;
 
+## shouldBackdropClose
+`Version added: 3.2.0, 4.2.0`
+  
+Determines whether Modal should be closed when backdrop is clicked.
+
+### Type
+`boolean` = `true`
+
+### Example
+
+View:
+
+    <ionic-selectable
+      [shouldBackdropClose]="false">
+    </ionic-selectable>
+
 ## shouldFocusSearchbar
 `Version added: 3.0.1, 4.0.0`
 
 Determines whether Searchbar should receive focus when Modal is opened.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Example
 
@@ -2092,8 +2223,8 @@ View:
 Determines whether item value only should be stored in `ngModel`, not the entire item.  
 **Note**: Item value is defined by `itemValueField`.
 
-### Type and default value
-`boolean` | `false`
+### Type
+`boolean` = `false`
 
 ### Demo
   * [shouldStoreItemValue](https://stackblitz.com/edit/ionic-selectable-should-store-item-value?file=pages/home/home.html)
@@ -2112,8 +2243,8 @@ View:
 
 See Ionic VirtualScroll [approxItemHeight](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).
 
-### Type and default value
-`string` | `'40px'`
+### Type
+`string` = `'40px'`
 
 ### Example
 
@@ -2143,8 +2274,7 @@ Adds item.
 **Note**: If you want an item to be added to the original array as well use two-way data binding syntax on `[(items)]` field.
 
 ### Parameters
-**item**
-`any`  
+`item: any`  
 Item to add.
 
 ### Returns
@@ -2231,8 +2361,7 @@ Deletes item.
 **Note**: If you want an item to be deleted from the original array as well use two-way data binding syntax on `[(items)]` field.
 
 ### Parameters
-**item**
-`any`  
+`item: any`  
 Item to delete.
 
 ### Returns
@@ -2441,8 +2570,7 @@ Triggers search of items.
 **Note**: `canSearch` has to be enabled.
 
 ### Parameters
-**text**
-`string`  
+`text: string`  
 Text to search items by.
 
 ### Example
