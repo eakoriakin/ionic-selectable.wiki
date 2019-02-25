@@ -1211,7 +1211,8 @@ Determines whether item is selected.
 View:
 
     <ionic-selectable>
-      <ng-template ionicSelectableItemTemplate let-port="item" let-isPortSelected="isItemSelected">
+      <ng-template ionicSelectableItemTemplate let-port="item"
+        let-isPortSelected="isItemSelected">
         {{port.name}} ({{port.country.name}})
       </ng-template>
     </ionic-selectable>
@@ -1236,7 +1237,8 @@ Determines whether item is selected.
 View:
 
     <ionic-selectable>
-      <ng-template ionicSelectableItemEndTemplate let-port="item" let-isPortSelected="isItemSelected">
+      <ng-template ionicSelectableItemEndTemplate let-port="item"
+        let-isPortSelected="isItemSelected">
         {{port.name}} ({{port.country.name}})
       </ng-template>
     </ionic-selectable>
@@ -1261,7 +1263,8 @@ Determines whether item is selected.
 View:
 
     <ionic-selectable>
-      <ng-template ionicSelectableItemIconTemplate let-port="item" let-isPortSelected="isItemSelected">
+      <ng-template ionicSelectableItemIconTemplate let-port="item"
+        let-isPortSelected="isItemSelected">
         <ion-icon
           [name]="isPortSelected ? 'checkmark-circle' : 'radio-button-off'"
           [color]="isPortSelected ? 'primary' : null">
