@@ -199,7 +199,7 @@ Version `4.*.*` doesn't need it.
 
 ## Grouping items
 ### Demo
-  * [Grouping items](https://ionic-selectable.herokuapp.com/#/grouping)
+  * [Grouping items](https://stackblitz.com/edit/ionic-selectable-grouping?file=app/pages/home/home.html)
 
 ### Example
 
@@ -208,34 +208,21 @@ View:
     <ion-item>
       <ion-label>Port</ion-label>
       <ionic-selectable
-        item-content // Required for Ionic 3 only.
         [(ngModel)]="port"
         itemValueField="id"
         itemTextField="name"
         groupValueField="country.id"
         groupTextField="country.name"
-        [items]="ports"
-        [canSearch]="true">
+        [items]="ports">
         <ng-template ionicSelectableGroupTemplate let-group="group">
           {{group.text}}
         </ng-template>
       </ionic-selectable>
     </ion-item>
 
-TypeScript:
-
-    ports: Port[];
-    port: Port;
-
-    constructor(
-      private portService: PortService
-    ) {
-      this.ports = this.portService.getPorts();
-    }
-
 ## Grouping items with VirtualScroll
 ### Demo
-  * [Grouping items with VirtualScroll](https://ionic-selectable.herokuapp.com/#/grouping-virtual-scroll)
+  * [Grouping items with VirtualScroll](https://stackblitz.com/edit/ionic-selectable-grouping-virtual-scroll?file=app/pages/home/home.html)
 
 ### Example
 
@@ -250,8 +237,7 @@ View:
         itemTextField="name"
         [items]="ports"
         [hasVirtualScroll]="true"
-        [virtualScrollHeaderFn]="getGroupText"
-        [canSearch]="true">
+        [virtualScrollHeaderFn]="getGroupText">
       </ionic-selectable>
     </ion-item>
 
@@ -1050,7 +1036,7 @@ A template to add item.
 A template to render Close button.
 
 ### Demo
-  * [Close button template](https://ionic-selectable.herokuapp.com/#/close-button-template)
+  * [Close button template](https://stackblitz.com/edit/ionic-selectable-close-button-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1130,7 +1116,7 @@ A template to render groups.
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
 
 ### Demo
-  * [Group template](https://ionic-selectable.herokuapp.com/#/group-template)
+  * [Group template](https://stackblitz.com/edit/ionic-selectable-grouping?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1138,7 +1124,7 @@ View:
 
     <ionic-selectable>
       <ng-template ionicSelectableGroupTemplate let-group="group">
-        {{group.text}} ({{group.items[0].country.flag}})
+        {{group.text}}
       </ng-template>
     </ionic-selectable>
 
@@ -1278,7 +1264,7 @@ View:
 A template to render message.
 
 ### Demo
-  * [Message template](https://ionic-selectable.herokuapp.com/#/message-template)
+  * [Message template](https://stackblitz.com/edit/ionic-selectable-message-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1296,7 +1282,7 @@ View:
 A template to render multiple values.
 
 ### Demo
-  * [Multiple values template](https://ionic-selectable.herokuapp.com/#/multiple-values-template)
+  * [Multiple values template](https://stackblitz.com/edit/ionic-selectable-multiple-values-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1314,7 +1300,7 @@ View:
 `Version added: 3.0.1, 4.0.0`
 
 ### Demo
-  * [Multiple values with ellipsis template](https://ionic-selectable.herokuapp.com/#/values-ellipsis-template)
+  * [Multiple values with ellipsis template](https://stackblitz.com/edit/ionic-selectable-values-ellipsis-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1340,7 +1326,7 @@ TypeScript:
 A template to render placeholder.
 
 ### Demo
-  * [Placeholder template](https://ionic-selectable.herokuapp.com/#/placeholder-template)
+  * [Placeholder template](https://stackblitz.com/edit/ionic-selectable-placeholder-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1358,7 +1344,7 @@ View:
 A template to render text when no items have been found.
 
 ### Demo
-  * [Search fail template](https://ionic-selectable.herokuapp.com/#/search-fail-template)
+  * [Search fail template](https://stackblitz.com/edit/ionic-selectable-search-fail-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1379,7 +1365,7 @@ A template to render title.
 **Note**: If title template is not set, title will be taken from `ion-label`.
 
 ### Demo
-  * [Title template](https://ionic-selectable.herokuapp.com/#/title-template)
+  * [Title template](https://stackblitz.com/edit/ionic-selectable-title-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1397,7 +1383,7 @@ View:
 A template to render value.
 
 ### Demo
-  * [Value template](https://ionic-selectable.herokuapp.com/#/value-template)
+  * [Value template](https://stackblitz.com/edit/ionic-selectable-value-template?file=app/pages/home/home.html)
 
 ### Example
 
