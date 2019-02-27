@@ -2038,8 +2038,7 @@ Text of [Ionic Label](https://ionicframework.com/docs/api/label).
 
 View:
 
-    <ionic-selectable
-      placeholder="Port">
+    <ionic-selectable>
     </ionic-selectable>
 
 TypeScript:
