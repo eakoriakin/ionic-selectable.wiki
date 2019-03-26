@@ -7,6 +7,7 @@
   * [Cascading](https://stackblitz.com/edit/ionic-selectable-cascading?file=pages/home/home.html)
   * [Customizing footer buttons](#footer-template)
   * [Disabling items](#disableditems)
+  * [Firebase](https://stackblitz.com/edit/ionic-selectable-firebase?file=app/pages/home/home.html)
   * [Inside Modal](https://stackblitz.com/edit/ionic-selectable-inside-modal?file=pages/home/home.html)
   * [Initial value](https://stackblitz.com/edit/ionic-selectable-initial-value?file=pages/home/home.html)
   * [InfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
