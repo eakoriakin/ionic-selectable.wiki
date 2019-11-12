@@ -1,0 +1,8 @@
+# Running locally
+1. Clone the repository and install the dependencies wiht `npm install`.
+2. Use `ionic serve` ([v3](../../tree/v3)) or `ng serve` ([v4](../../tree/master)) to run the app that contains `ionic-selectable` module together with demos.
+
+# Prepare release
+1. Update the version in the `package.json` according to [Semantic Versioning](https://semver.org/). For example, if the release contains breaking changes than major number should be bumped and others reset to 0 - from `4.1.6` to `5.0.0`.
+2. Run `gulp` from the root folder to prepare an npm package that will be created in `dist` folder.
+3. Run `npm publish dist` to publish the package to npm.
