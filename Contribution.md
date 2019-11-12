@@ -1,3 +1,6 @@
+# Contribution
+1. To contribute just create a pull request and describe the changes. 
+
 # Running locally
 1. Clone the repository and install the dependencies wiht `npm install`.
 2. Use `ionic serve` ([v3](../../tree/v3)) or `ng serve` ([v4](../../tree/master)) to run the app that contains `ionic-selectable` module together with demos.
