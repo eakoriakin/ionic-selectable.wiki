@@ -31,6 +31,7 @@
   * [Group template](#group-template)
   * [Group end template](#group-end-template)
   * [Header template](#header-template)
+  * [Icon template](#icon-template)
   * [Item template](#item-template)
   * [Item end template](#item-end-template)
   * [Item icon template](#item-icon-template)
@@ -1175,6 +1176,24 @@ View:
             {{portComponent.label}}
           </ion-title>
         </ion-navbar>
+      </ng-template>
+    </ionic-selectable>
+
+## Icon template
+`Version added: 3.5.0, 4.6.0`
+
+A template to render a custom icon.
+
+### Demo
+  * [Icon template](https://stackblitz.com/edit/ionic-selectable-icon-template?file=app/pages/home/home.html)
+
+### Example
+
+View:
+
+    <ionic-selectable>
+      <ng-template ionicSelectableIconTemplate>
+        <ion-icon name="add-circle"></ion-icon>
       </ng-template>
     </ionic-selectable>
 
