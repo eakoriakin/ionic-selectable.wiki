@@ -1182,7 +1182,7 @@ View:
 ## Icon template
 `Version added: 3.5.0, 4.6.0`
 
-A template to render a custom icon.
+A template to render icon.
 
 ### Demo
   * [Icon template](https://stackblitz.com/edit/ionic-selectable-icon-template?file=app/pages/home/home.html)
