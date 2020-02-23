@@ -12,5 +12,5 @@
 4. Create a GitHub tag and describe the changes following the [pattern](../releases/tag/4.2.0).
 
 # Naming conventions
-1. **Boolean** variables should start with `is`, `has`, `can`, `should`, etc, for example `isEnabled`, `hasConfirmButton`, `canSearch`, `shouldFocusSearchbar`.
+1. **Boolean** fields and variables should start with `is`, `has`, `can`, `should`, etc, for example `isEnabled`, `hasConfirmButton`, `canSearch`, `shouldFocusSearchbar`.
 2. **Events** should be named with a past participle, for example **changed**, **selected**, **itemAdded**.
