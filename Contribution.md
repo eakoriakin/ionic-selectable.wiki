@@ -20,7 +20,7 @@
 
 ## Formatting
 1. Use [Prettier](https://prettier.io/) code formatter. Rules are set up in `.prettierrc` file.
-2. 
+2. Install and use [editorconfig](https://editorconfig.org/) extension for your IDE. Rules are set up in `.editorconfig` file.
 
 ## Git
 1. A commit message should represent a complete sentence starting with a capital letter and ending with a dot, for example, `Added isDisabled field.`. A prefix can be added where applicable to label the commit.
