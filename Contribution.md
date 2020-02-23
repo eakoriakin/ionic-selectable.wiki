@@ -18,6 +18,10 @@
 2. **Events** should be named with a past participle, for example **changed**, **selected**, **itemAdded**.
 3. Prefer complete words over contractions, for example, `element` instead of `el`, `count` instead of `cnt`, etc. Some commonly used contractions are allowed: `id`, `min`, `max`.
 
+## Formatting
+1. Use [Prettier](https://prettier.io/) code formatter. Rules are set up in `.prettierrc` file.
+2. 
+
 ## Git
 1. A commit message should represent a complete sentence starting with a capital letter and ending with a dot, for example, `Added isDisabled field.`. A prefix can be added where applicable to label the commit.
 Some common prefixes:
