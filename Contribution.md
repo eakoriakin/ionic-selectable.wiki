@@ -18,4 +18,7 @@
 2. **Events** should be named with a past participle, for example **changed**, **selected**, **itemAdded**.
 
 ## Git
-1. Commit should represent a complete sentence starting with a capital letter and ending with a dot, for example, `Added isDisabled field.`. An issue prefix can be used where applicable, for example, `#22: Added isDisabled field.`
+1. A commit message should represent a complete sentence starting with a capital letter and ending with a dot, for example, `Added isDisabled field.`. A prefix can be added where applicable to label the commit.
+Possible prefixes:
+* **Issue** prefix, for example, `#22: Added isDisabled field.`
+* **Refactor** prefix, `Refactor: Renamed isEnabled to isDisabled.`
