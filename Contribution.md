@@ -16,6 +16,7 @@
 ## Naming
 1. **Boolean** fields and variables should start with `is`, `has`, `can`, `should`, etc, for example `isEnabled`, `hasConfirmButton`, `canSearch`, `shouldFocusSearchbar`.
 2. **Events** should be named with a past participle, for example **changed**, **selected**, **itemAdded**.
+3. Prefer complete words over contractions, for example, `element` instead of `el`, `count` instead of `cnt`, etc. Some commonly used contractions are allowed: `id`, `min`, `max`.
 
 ## Git
 1. A commit message should represent a complete sentence starting with a capital letter and ending with a dot, for example, `Added isDisabled field.`. A prefix can be added where applicable to label the commit.
