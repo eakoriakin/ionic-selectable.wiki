@@ -11,6 +11,11 @@
 3. Run `npm publish dist` to publish the package to npm.
 4. Create a GitHub tag and describe the changes following the [pattern](../releases/tag/4.2.0).
 
-# Naming conventions
+# Conventions
+
+## Naming
 1. **Boolean** fields and variables should start with `is`, `has`, `can`, `should`, etc, for example `isEnabled`, `hasConfirmButton`, `canSearch`, `shouldFocusSearchbar`.
 2. **Events** should be named with a past participle, for example **changed**, **selected**, **itemAdded**.
+
+## Git
+1. Commit should represent a complete sentence starting with a capital letter and ending with a dot, for example, `Added isDisabled field.`. An issue prefix can be used where applicable, for example, `#22: Added isDisabled field.`
