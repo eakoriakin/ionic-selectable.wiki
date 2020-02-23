@@ -10,3 +10,7 @@
 2. Run `gulp` from the root folder to prepare an npm package that will be created in `dist` folder.
 3. Run `npm publish dist` to publish the package to npm.
 4. Create a GitHub tag and describe the changes following the [pattern](../releases/tag/4.2.0).
+
+# Naming conventions
+1. **Boolean** variables should start with `is`, `has`, `can`, `should`, etc, for example `isEnabled`, `hasConfirmButton`, `canSearch`, `shouldFocusSearchbar`.
+2. **Events** should be named with a past participle, for example **changed**, **selected**, **itemAdded**.
