@@ -16,7 +16,7 @@
 ## Naming
 1. **Boolean** fields and variables should start with `is`, `has`, `can`, `should`, etc, for example `isEnabled`, `hasConfirmButton`, `canSearch`, `shouldFocusSearchbar`.
 2. **Events** should be named with a past participle, for example **changed**, **selected**, **itemAdded**.
-3. Prefer complete words over contractions, for example, `element` instead of `el`, `count` instead of `cnt`, etc. Some commonly used contractions are allowed: `id`, `min`, `max`.
+3. Prefer complete words over contractions, for example, `element` instead of `el`, `event` instead of `ev`, `count` instead of `cnt`, etc. Some commonly used contractions are allowed: `id`, `min`, `max`.
 4. Avoid general suffixes that don't add value to the meaning, such as `Detail`, `Details`, `Data`, etc. For example, prefer `Item` over `ItemDetail`.
 5. Add `I` prefix to interfaces. It might seem an obsolete `Hungarian notation`, but it allows to have nice short names for both class and its interface. For example, `interface IEvent` and `class Event implements IEvent`.
 
