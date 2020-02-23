@@ -17,6 +17,8 @@
 1. **Boolean** fields and variables should start with `is`, `has`, `can`, `should`, etc, for example `isEnabled`, `hasConfirmButton`, `canSearch`, `shouldFocusSearchbar`.
 2. **Events** should be named with a past participle, for example **changed**, **selected**, **itemAdded**.
 3. Prefer complete words over contractions, for example, `element` instead of `el`, `count` instead of `cnt`, etc. Some commonly used contractions are allowed: `id`, `min`, `max`.
+4. Avoid general suffixes that don't add a value to the name, such as `Detail`, `Details`, `Data`, etc. For example, prefer `Item` over `ItemDetail`.
+
 
 ## Formatting
 1. Use [Prettier](https://prettier.io/) code formatter. Rules are set up in `.prettierrc` file.
