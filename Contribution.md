@@ -28,4 +28,3 @@
 1. A commit message should represent a complete sentence starting with a capital letter and ending with a dot, for example, `Added isDisabled field.`. A prefix can be added where applicable to label the commit.
 Some common prefixes:
 * **Issue** prefix, for example, `#22: Added isDisabled field.`
-* **Refactor** prefix, `Refactor: Renamed isEnabled to isDisabled.`
