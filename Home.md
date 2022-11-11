@@ -3,7 +3,7 @@
   * [What is the best way to handle a large amount of items?](#what-is-the-best-way-to-handle-a-large-amount-of-items)
   * [Why the component does not appear and only label is visible?](#why-the-component-does-not-appear-and-only-label-is-visible)
 * Use cases
-  * [Basic](https://stackblitz.com/edit/ionic-selectable-basic?file=pages/home/home.html)
+  * [Basic](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-basic?file=app/pages/home/home.html)
   * [Cascading](https://stackblitz.com/edit/ionic-selectable-cascading?file=pages/home/home.html)
   * [Customizing footer buttons](#footer-template)
   * [Disabling items](#disableditems)
