@@ -10,7 +10,7 @@
   * [Firebase](https://stackblitz.com/edit/ionic-selectable-firebase?file=app/pages/home/home.html)
   * [Inside Modal](https://stackblitz.com/edit/ionic-selectable-inside-modal?file=pages/home/home.html)
   * [Initial value](https://stackblitz.com/edit/ionic-selectable-initial-value?file=pages/home/home.html)
-  * [InfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [InfiniteScroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=pages/home/home.html)
   * [Ionic Labels](https://stackblitz.com/edit/ionic-selectable-labels?file=pages/home/home.html)
   * [Primitive types](https://stackblitz.com/edit/ionic-selectable-primitive-types?file=pages/home/home.html)
   * [Search items asynchronously](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=pages/home/home.html)
@@ -182,7 +182,7 @@ See [demo](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file
 This approach relies on Ionic [InfiniteScroll](https://ionicframework.com/docs/api/components/infinite-scroll/InfiniteScroll/).  
 Initially only the first bunch of items is loaded and displayed, for example we can show only the first 20 items.  
 Then more items is loaded bunch by bunch while user is scrolling down.  
-See [demo](https://stackblitz.com/edit/ionic-selectable-infinite-scroll).
+See [demo](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=pages/home/home.html).
  
 **Virtual scroll**
 
@@ -1762,7 +1762,7 @@ Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/co
 `boolean` = `false`
 
 ### Demo
-  * [hasInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [hasInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 See [onInfiniteScroll](#oninfinitescroll) event.
@@ -2385,7 +2385,7 @@ Promise that resolves when item has been deleted.
 Disables infinite scroll.
 
 ### Demo
-  * [disableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [disableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -2409,7 +2409,7 @@ TypeScript:
 Enables infinite scroll.
 
 ### Demo
-  * [enableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [enableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -2433,7 +2433,7 @@ TypeScript:
 Ends infinite scroll.
 
 ### Demo
-  * [endInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [endInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=pages/home/home.html)
 
 ### Example
 
@@ -2854,7 +2854,7 @@ Fires when the user has scrolled to the end of the list.
 `EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Demo
-  * [onInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-infinite-scroll?file=pages/home/home.html)
+  * [onInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=pages/home/home.html)
 
 ## onOpen
 `Version added: 3.0.1, 4.0.0`
