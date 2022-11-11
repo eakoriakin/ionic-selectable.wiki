@@ -15,7 +15,7 @@
   * [Primitive types](https://stackblitz.com/edit/ionic-selectable-primitive-types?file=pages/home/home.html)
   * [Search items asynchronously](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=pages/home/home.html)
   * [Search by several item fields](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=pages/home/home.html)
-  * [VirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
+  * [VirtualScroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-virtual-scroll?file=pages/home/home.html)
 * [Grouping](#grouping)
   * [Grouping items](#grouping-items)
   * [Grouping items with VirtualScroll](#grouping-items-with-virtualscroll)
@@ -187,7 +187,7 @@ See [demo](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-sc
 **Virtual scroll**
 
 This approach relies on Ionic [VirtualScroll](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).  
-See [demo](https://stackblitz.com/edit/ionic-selectable-virtual-scroll).
+See [demo](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-virtual-scroll?file=pages/home/home.html).
 
 ## Why the component does not appear and only label is visible?
 Versions from [2.7.0](../releases/tag/2.7.0) to `3.*.*` require Ionic `item-content` attribute.
@@ -1817,7 +1817,7 @@ Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/com
 `boolean` = `false`
 
 ### Demo
-  * [hasVirtualScroll](https://stackblitz.com/edit/ionic-selectable-virtual-scroll?file=pages/home/home.html)
+  * [hasVirtualScroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-virtual-scroll?file=pages/home/home.html)
 
 ### Example
 
