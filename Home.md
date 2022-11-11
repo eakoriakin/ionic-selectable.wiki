@@ -1420,7 +1420,7 @@ View:
 ## FormControl
 
 ### Demo and example
-  * [FormControl](https://stackblitz.com/edit/ionic-selectable-form-control?file=pages/home/home.html)
+  * [FormControl](https://stackblitz.com/edit/ionic-selectable-v4-forms-form-control?file=pages/home/home.html)
 
 
 ## Min/max selection
