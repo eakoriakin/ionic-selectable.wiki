@@ -4,7 +4,7 @@
   * [Why the component does not appear and only label is visible?](#why-the-component-does-not-appear-and-only-label-is-visible)
 * Use cases
   * [Basic](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-basic?file=app/pages/home/home.html)
-  * [Cascading](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-cascading?file=app/pages/home/home.html)
+  * [Cascading](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-cascading?file=pages/home/home.html)
   * [Customizing footer buttons](#footer-template)
   * [Disabling items](#disableditems)
   * [Firebase](https://stackblitz.com/edit/ionic-selectable-firebase?file=app/pages/home/home.html)
