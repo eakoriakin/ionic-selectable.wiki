@@ -13,8 +13,8 @@
   * [Infinite scroll](https://stackblitz.com/edit/ionic-selectable-v4-infinite-scroll?file=app/pages/home/home.html)
   * [Ionic labels](https://stackblitz.com/edit/ionic-selectable-v4-ionic-labels?file=app/pages/home/home.html)
   * [Primitive types](https://stackblitz.com/edit/ionic-selectable-v4-primitive-types?file=app/pages/home/home.html)
-  * [Search items asynchronously](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html)
-  * [Search by several item fields](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html)
+  * [Search items asynchronously](https://stackblitz.com/edit/ionic-selectable-v4-on-search-event?file=app/pages/home/home.html)
+  * [Search by several item fields](https://stackblitz.com/edit/ionic-selectable-v4-on-search-event?file=app/pages/home/home.html)
   * [Virtual scroll](https://stackblitz.com/edit/ionic-selectable-v4-virtual-scroll?file=app/pages/home/home.html)
 * [Grouping](#grouping)
   * [Grouping items](#grouping-items)
@@ -175,7 +175,7 @@ There are two ways to tackle it.
 **Async search**
  
 In this case no items are loaded and displayed initially. Items will be added while user is typing to search.  
-See [demo](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html).
+See [demo](https://stackblitz.com/edit/ionic-selectable-v4-on-search-event?file=app/pages/home/home.html).
  
 **Infinite scroll**
 
@@ -2458,7 +2458,7 @@ Ends search process by hiding Loading spinner and refreshing items.
 Use it together with `onSearch` event to indicate search end.
 
 ### Demo
-  * [endSearch()](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html)
+  * [endSearch()](https://stackblitz.com/edit/ionic-selectable-v4-on-search-event?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2699,7 +2699,7 @@ Starts search process by showing Loading spinner.
 Use it together with `onSearch` event to indicate search start.
 
 ### Demo
-  * [startSearch()](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html)
+  * [startSearch()](https://stackblitz.com/edit/ionic-selectable-v4-on-search-event?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2901,7 +2901,7 @@ Fires when the user is typing in Searchbar.
 `EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Demo
-  * [onSearch](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html)
+  * [onSearch](https://stackblitz.com/edit/ionic-selectable-v4-on-search-event?file=app/pages/home/home.html)
 
 ### Example
 
