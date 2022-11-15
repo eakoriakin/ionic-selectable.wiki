@@ -201,7 +201,7 @@ Version `4.*.*` doesn't need it.
 
 ## Grouping items
 ### Demo
-  * [Grouping items](https://stackblitz.com/edit/ionic-selectable-grouping?file=app/pages/home/home.html)
+  * [Grouping items](https://stackblitz.com/edit/ionic-selectable-v4-grouping-grouping-items?file=app/pages/home/home.html)
 
 ### Example
 
@@ -224,7 +224,7 @@ View:
 
 ## Grouping items with VirtualScroll
 ### Demo
-  * [Grouping items with VirtualScroll](https://stackblitz.com/edit/ionic-selectable-grouping-virtual-scroll?file=app/pages/home/home.html)
+  * [Grouping items with VirtualScroll](https://stackblitz.com/edit/ionic-selectable-v4-grouping-grouping-items-with-virtual-scroll?file=app/pages/home/home.html)
 
 ### Example
 
@@ -266,7 +266,7 @@ TypeScript:
 
 ## Adding, editing and deleting items
 ### Demo
-  * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-selectable-editing?file=app/pages/home/home.html)
+  * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-selectable-v4-editing-adding-editing-and-deleting-items?file=app/pages/home/home.html)
 
 ### Example
 
@@ -446,7 +446,7 @@ TypeScript:
 
 ## Adding, editing and deleting items asynchronously
 ### Demo
-  * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-selectable-editing-async?file=app/pages/home/home.html)
+  * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-selectable-v4-editing-adding-editing-and-deleting-items-asynchronously?file=app/pages/home/home.html)
 
 ### Example
 
@@ -680,7 +680,7 @@ TypeScript:
 
 ## Adding item when search fails
 ### Demo
-  * [Adding item when search fails](https://stackblitz.com/edit/ionic-selectable-adding-on-search-fail?file=app/pages/home/home.html)
+  * [Adding item when search fails](https://stackblitz.com/edit/ionic-selectable-v4-editing-adding-item-when-search-fails?file=app/pages/home/home.html)
 
 ### Example
 
@@ -831,7 +831,7 @@ TypeScript:
 
 ## Adding item asynchronously when search fails
 ### Demo
-  * [Adding item asynchronously when search fails](https://stackblitz.com/edit/ionic-selectable-adding-on-search-fail-async?file=app/pages/home/home.html)
+  * [Adding item asynchronously when search fails](https://stackblitz.com/edit/ionic-selectable-v4-editing-adding-item-asynchronously-when-search-fails?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1038,7 +1038,7 @@ A template to add item.
 A template to render Close button.
 
 ### Demo
-  * [Close button template](https://stackblitz.com/edit/ionic-selectable-close-button-template?file=app/pages/home/home.html)
+  * [Close button template](https://stackblitz.com/edit/ionic-selectable-v4-templates-close-button-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1056,7 +1056,7 @@ View:
 A template to render footer.
 
 ### Demo
-  * [Footer template](https://stackblitz.com/edit/ionic-selectable-footer-template?file=app/pages/home/home.html)
+  * [Footer template](https://stackblitz.com/edit/ionic-selectable-v4-templates-footer-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1118,7 +1118,7 @@ A template to render groups.
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
 
 ### Demo
-  * [Group template](https://stackblitz.com/edit/ionic-selectable-grouping?file=app/pages/home/home.html)
+  * [Group template](https://stackblitz.com/edit/ionic-selectable-v4-grouping-grouping-items?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1140,7 +1140,7 @@ A template to render group end.
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
 
 ### Demo
-  * [Group end template](https://stackblitz.com/edit/ionic-selectable-group-end-template?file=app/pages/home/home.html)
+  * [Group end template](https://stackblitz.com/edit/ionic-selectable-v4-templates-group-end-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1158,7 +1158,7 @@ View:
 A template to render header.
 
 ### Demo
-  * [Header template](https://stackblitz.com/edit/ionic-selectable-header-template?file=app/pages/home/home.html)
+  * [Header template](https://stackblitz.com/edit/ionic-selectable-v4-templates-header-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1185,7 +1185,7 @@ View:
 A template to render icon.
 
 ### Demo
-  * [Icon template](https://stackblitz.com/edit/ionic-selectable-icon-template?file=app/pages/home/home.html)
+  * [Icon template](https://stackblitz.com/edit/ionic-selectable-v4-templates-icon-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1210,7 +1210,7 @@ Item.
 Determines whether item is selected.
 
 ### Demo
-  * [Item template](https://stackblitz.com/edit/ionic-selectable-item-template?file=app/pages/home/home.html)
+  * [Item template](https://stackblitz.com/edit/ionic-selectable-v4-templates-item-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1236,7 +1236,7 @@ Item.
 Determines whether item is selected.
 
 ### Demo
-  * [Item end template](https://stackblitz.com/edit/ionic-selectable-item-end-template?file=app/pages/home/home.html)
+  * [Item end template](https://stackblitz.com/edit/ionic-selectable-v4-templates-item-end-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1262,7 +1262,7 @@ Item.
 Determines whether item is selected.
 
 ### Demo
-  * [Item icon template](https://stackblitz.com/edit/ionic-selectable-item-icon-template?file=app/pages/home/home.html)
+  * [Item icon template](https://stackblitz.com/edit/ionic-selectable-v4-templates-item-icon-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1284,7 +1284,7 @@ View:
 A template to render message.
 
 ### Demo
-  * [Message template](https://stackblitz.com/edit/ionic-selectable-message-template?file=app/pages/home/home.html)
+  * [Message template](https://stackblitz.com/edit/ionic-selectable-v4-templates-message-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1302,7 +1302,7 @@ View:
 A template to render multiple values.
 
 ### Demo
-  * [Multiple values template](https://stackblitz.com/edit/ionic-selectable-multiple-values-template?file=app/pages/home/home.html)
+  * [Multiple values template](https://stackblitz.com/edit/ionic-selectable-v4-templates-multiple-values-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1320,7 +1320,7 @@ View:
 `Version added: 3.0.1, 4.0.0`
 
 ### Demo
-  * [Multiple values with ellipsis template](https://stackblitz.com/edit/ionic-selectable-values-ellipsis-template?file=app/pages/home/home.html)
+  * [Multiple values with ellipsis template](https://stackblitz.com/edit/ionic-selectable-v4-templates-multiple-values-with-ellipsis-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1346,7 +1346,7 @@ TypeScript:
 A template to render placeholder.
 
 ### Demo
-  * [Placeholder template](https://stackblitz.com/edit/ionic-selectable-placeholder-template?file=app/pages/home/home.html)
+  * [Placeholder template](https://stackblitz.com/edit/ionic-selectable-v4-templates-placeholder-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1364,7 +1364,7 @@ View:
 A template to render text when no items have been found.
 
 ### Demo
-  * [Search fail template](https://stackblitz.com/edit/ionic-selectable-search-fail-template?file=app/pages/home/home.html)
+  * [Search fail template](https://stackblitz.com/edit/ionic-selectable-v4-templates-search-fail-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1385,7 +1385,7 @@ A template to render title.
 **Note**: If title template is not set, title will be taken from `ion-label`.
 
 ### Demo
-  * [Title template](https://stackblitz.com/edit/ionic-selectable-title-template?file=app/pages/home/home.html)
+  * [Title template](https://stackblitz.com/edit/ionic-selectable-v4-templates-title-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1403,7 +1403,7 @@ View:
 A template to render value.
 
 ### Demo
-  * [Value template](https://stackblitz.com/edit/ionic-selectable-value-template?file=app/pages/home/home.html)
+  * [Value template](https://stackblitz.com/edit/ionic-selectable-v4-templates-value-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1426,7 +1426,7 @@ View:
 ## Min/max selection
 
 ### Demo
-  * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-min-max-validation?file=pages/home/home.html)
+  * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-v4-forms-min-max-selection?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1508,7 +1508,7 @@ Determines whether to show Clear button.
 `boolean` = `false`
 
 ### Demo
-  * [canClear](https://stackblitz.com/edit/ionic-selectable-can-clear?file=pages/home/home.html)
+  * [canClear](https://stackblitz.com/edit/ionic-selectable-v4-fields-can-clear?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1581,7 +1581,7 @@ Close button text.
 `string` = `'Cancel'`
 
 ### Demo
-  * [closeButtonText](https://stackblitz.com/edit/ionic-selectable-close-button-text?file=pages/home/home.html)
+  * [closeButtonText](https://stackblitz.com/edit/ionic-selectable-v4-fields-close-button-text?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1633,7 +1633,7 @@ A list of items to disable.
 `Array` = `[]`
 
 ### Demo
-  * [Disabling items](https://stackblitz.com/edit/ionic-selectable-disabled-items?file=pages/home/home.html)
+  * [Disabling items](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-disabling-items?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1919,7 +1919,7 @@ Determines whether the component is enabled.
 `boolean` = `true`
 
 ### Demo
-  * [isEnabled](https://stackblitz.com/edit/ionic-selectable-is-enabled?file=pages/home/home.html)
+  * [isEnabled](https://stackblitz.com/edit/ionic-selectable-v4-fields-is-enabled?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1938,7 +1938,7 @@ Determines whether multiple items can be selected.
 `boolean` = `false`
 
 ### Demo
-  * [isMultiple](https://stackblitz.com/edit/ionic-selectable-is-multiple?file=pages/home/home.html)
+  * [isMultiple](https://stackblitz.com/edit/ionic-selectable-v4-fields-is-multiple?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2113,7 +2113,7 @@ A placeholder.
 `string` = `null`
 
 ### Demo
-  * [placeholder](https://stackblitz.com/edit/ionic-selectable-placeholder?file=pages/home/home.html)
+  * [placeholder](https://stackblitz.com/edit/ionic-selectable-v4-fields-placeholder?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2235,7 +2235,7 @@ Determines whether item value only should be stored in `ngModel`, not the entire
 `boolean` = `false`
 
 ### Demo
-  * [shouldStoreItemValue](https://stackblitz.com/edit/ionic-selectable-should-store-item-value?file=pages/home/home.html)
+  * [shouldStoreItemValue](https://stackblitz.com/edit/ionic-selectable-v4-fields-should-store-item-value?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2344,7 +2344,7 @@ TypeScript:
 Confirms selected items by updating value.
 
 ### Demo
-  * [confirm()](https://stackblitz.com/edit/ionic-selectable-footer-template?file=app/pages/home/home.html)
+  * [confirm()](https://stackblitz.com/edit/ionic-selectable-v4-templates-footer-template?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2632,7 +2632,7 @@ Scrolls to the top of Modal content.
 Promise that resolves when scroll has been completed.
 
 ### Demo
-  * [scrollToTop()](https://stackblitz.com/edit/ionic-selectable-scroll-to-top?file=pages/home/home.html)
+  * [scrollToTop()](https://stackblitz.com/edit/ionic-selectable-v4-methods-scroll-to-top?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2727,7 +2727,7 @@ TypeScript:
 Selects or deselects all or specific items.
 
 ### Demo
-  * [toggleItems()](https://stackblitz.com/edit/ionic-selectable-footer-template?file=app/pages/home/home.html)
+  * [toggleItems()](https://stackblitz.com/edit/ionic-selectable-v4-templates-footer-template?file=app/pages/home/home.html)
 
 ### Example
 
