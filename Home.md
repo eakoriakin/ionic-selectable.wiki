@@ -2271,7 +2271,7 @@ See Ionic VirtualScroll [headerFn](https://ionicframework.com/docs/api/component
 `Function`
 
 ### Demo and example
-  * See [Grouping items with VirtualScroll](#grouping-items-with-ionic-virtualscroll)
+  * See [Grouping items with VirtualScroll](#grouping-items-with-virtualscroll)
 
 # Methods
 
