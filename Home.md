@@ -1508,7 +1508,7 @@ Determines whether to show Clear button.
 `boolean` = `false`
 
 ### Demo
-  * [canClear](https://stackblitz.com/edit/ionic-selectable-v4-fields-can-clear?file=app/pages/home/home.html)
+  * [canClear](https://stackblitz.com/edit/ionic-selectable-v4-can-clear-field?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1581,7 +1581,7 @@ Close button text.
 `string` = `'Cancel'`
 
 ### Demo
-  * [closeButtonText](https://stackblitz.com/edit/ionic-selectable-v4-fields-close-button-text?file=app/pages/home/home.html)
+  * [closeButtonText](https://stackblitz.com/edit/ionic-selectable-v4-close-button-text-field?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1919,7 +1919,7 @@ Determines whether the component is enabled.
 `boolean` = `true`
 
 ### Demo
-  * [isEnabled](https://stackblitz.com/edit/ionic-selectable-v4-fields-is-enabled?file=app/pages/home/home.html)
+  * [isEnabled](https://stackblitz.com/edit/ionic-selectable-v4-is-enabled-field?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1938,7 +1938,7 @@ Determines whether multiple items can be selected.
 `boolean` = `false`
 
 ### Demo
-  * [isMultiple](https://stackblitz.com/edit/ionic-selectable-v4-fields-is-multiple?file=app/pages/home/home.html)
+  * [isMultiple](https://stackblitz.com/edit/ionic-selectable-v4-is-multiple-field?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2113,7 +2113,7 @@ A placeholder.
 `string` = `null`
 
 ### Demo
-  * [placeholder](https://stackblitz.com/edit/ionic-selectable-v4-fields-placeholder?file=app/pages/home/home.html)
+  * [placeholder](https://stackblitz.com/edit/ionic-selectable-v4-placeholder-field?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2235,7 +2235,7 @@ Determines whether item value only should be stored in `ngModel`, not the entire
 `boolean` = `false`
 
 ### Demo
-  * [shouldStoreItemValue](https://stackblitz.com/edit/ionic-selectable-v4-fields-should-store-item-value?file=app/pages/home/home.html)
+  * [shouldStoreItemValue](https://stackblitz.com/edit/ionic-selectable-v4-should-store-item-value-field?file=app/pages/home/home.html)
 
 ### Example
 
