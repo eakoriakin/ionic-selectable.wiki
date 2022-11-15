@@ -3,19 +3,19 @@
   * [What is the best way to handle a large amount of items?](#what-is-the-best-way-to-handle-a-large-amount-of-items)
   * [Why the component does not appear and only label is visible?](#why-the-component-does-not-appear-and-only-label-is-visible)
 * Use cases
-  * [Basic](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-basic?file=app/pages/home/home.html)
-  * [Cascading](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-cascading?file=app/pages/home/home.html)
+  * [Basic](https://stackblitz.com/edit/ionic-selectable-v4-basic-usage?file=app/pages/home/home.html)
+  * [Cascading](https://stackblitz.com/edit/ionic-selectable-v4-cascading-selection?file=app/pages/home/home.html)
   * [Customizing footer buttons](#footer-template)
   * [Disabling items](#disableditems)
-  * [Firebase](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-firebase?file=app/pages/home/home.html)
-  * [Inside modal](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-inside-modal?file=app/pages/home/home.html)
-  * [Initial value](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-initial-value?file=app/pages/home/home.html)
-  * [Infinite scroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=app/pages/home/home.html)
-  * [Ionic labels](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-ionic-labels?file=app/pages/home/home.html)
-  * [Primitive types](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-primitive-types?file=app/pages/home/home.html)
+  * [Firebase](https://stackblitz.com/edit/ionic-selectable-v4-firebase?file=app/pages/home/home.html)
+  * [Inside modal](https://stackblitz.com/edit/ionic-selectable-v4-inside-modal?file=app/pages/home/home.html)
+  * [Initial value](https://stackblitz.com/edit/ionic-selectable-v4-initial-value?file=app/pages/home/home.html)
+  * [Infinite scroll](https://stackblitz.com/edit/ionic-selectable-v4-infinite-scroll?file=app/pages/home/home.html)
+  * [Ionic labels](https://stackblitz.com/edit/ionic-selectable-v4-ionic-labels?file=app/pages/home/home.html)
+  * [Primitive types](https://stackblitz.com/edit/ionic-selectable-v4-primitive-types?file=app/pages/home/home.html)
   * [Search items asynchronously](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html)
   * [Search by several item fields](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html)
-  * [Virtual scroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-virtual-scroll?file=app/pages/home/home.html)
+  * [Virtual scroll](https://stackblitz.com/edit/ionic-selectable-v4-virtual-scroll?file=app/pages/home/home.html)
 * [Grouping](#grouping)
   * [Grouping items](#grouping-items)
   * [Grouping items with VirtualScroll](#grouping-items-with-virtualscroll)
@@ -182,12 +182,12 @@ See [demo](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file
 This approach relies on Ionic [InfiniteScroll](https://ionicframework.com/docs/api/components/infinite-scroll/InfiniteScroll/).  
 Initially only the first bunch of items is loaded and displayed, for example we can show only the first 20 items.  
 Then more items is loaded bunch by bunch while user is scrolling down.  
-See [demo](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=app/pages/home/home.html).
+See [demo](https://stackblitz.com/edit/ionic-selectable-v4-infinite-scroll?file=app/pages/home/home.html).
  
 **Virtual scroll**
 
 This approach relies on Ionic [VirtualScroll](https://ionicframework.com/docs/api/components/virtual-scroll/VirtualScroll/).  
-See [demo](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-virtual-scroll?file=app/pages/home/home.html).
+See [demo](https://stackblitz.com/edit/ionic-selectable-v4-virtual-scroll?file=app/pages/home/home.html).
 
 ## Why the component does not appear and only label is visible?
 Versions from [2.7.0](../releases/tag/2.7.0) to `3.*.*` require Ionic `item-content` attribute.
@@ -1633,7 +1633,7 @@ A list of items to disable.
 `Array` = `[]`
 
 ### Demo
-  * [Disabling items](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-disabling-items?file=app/pages/home/home.html)
+  * [Disabling items](https://stackblitz.com/edit/ionic-selectable-v4-disabling-items?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1762,7 +1762,7 @@ Determines whether Ionic [InfiniteScroll](https://ionicframework.com/docs/api/co
 `boolean` = `false`
 
 ### Demo
-  * [hasInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=app/pages/home/home.html)
+  * [hasInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-v4-infinite-scroll?file=app/pages/home/home.html)
 
 ### Example
 See [onInfiniteScroll](#oninfinitescroll) event.
@@ -1817,7 +1817,7 @@ Determines whether Ionic [VirtualScroll](https://ionicframework.com/docs/api/com
 `boolean` = `false`
 
 ### Demo
-  * [hasVirtualScroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-virtual-scroll?file=app/pages/home/home.html)
+  * [hasVirtualScroll](https://stackblitz.com/edit/ionic-selectable-v4-virtual-scroll?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2385,7 +2385,7 @@ Promise that resolves when item has been deleted.
 Disables infinite scroll.
 
 ### Demo
-  * [disableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=app/pages/home/home.html)
+  * [disableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-v4-infinite-scroll?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2409,7 +2409,7 @@ TypeScript:
 Enables infinite scroll.
 
 ### Demo
-  * [enableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=app/pages/home/home.html)
+  * [enableInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-v4-infinite-scroll?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2433,7 +2433,7 @@ TypeScript:
 Ends infinite scroll.
 
 ### Demo
-  * [endInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=app/pages/home/home.html)
+  * [endInfiniteScroll()](https://stackblitz.com/edit/ionic-selectable-v4-infinite-scroll?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2854,7 +2854,7 @@ Fires when the user has scrolled to the end of the list.
 `EventEmitter<{ component: IonicSelectableComponent, text: string }>`
 
 ### Demo
-  * [onInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=app/pages/home/home.html)
+  * [onInfiniteScroll](https://stackblitz.com/edit/ionic-selectable-v4-infinite-scroll?file=app/pages/home/home.html)
 
 ## onOpen
 `Version added: 3.0.1, 4.0.0`
