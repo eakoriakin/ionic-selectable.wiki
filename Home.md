@@ -175,7 +175,7 @@ There are two ways to tackle it.
 **Async search**
  
 In this case no items are loaded and displayed initially. Items will be added while user is typing to search.  
-See [demo](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html.
+See [demo](https://stackblitz.com/edit/ionic-selectable-v4-events-on-search?file=app/pages/home/home.html).
  
 **Infinite scroll**
 
