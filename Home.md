@@ -1038,7 +1038,7 @@ A template to add item.
 A template to render Close button.
 
 ### Demo
-  * [Close button template](https://stackblitz.com/edit/ionic-selectable-v4-templates-close-button-template?file=app/pages/home/home.html)
+  * [Close button template](https://stackblitz.com/edit/ionic-selectable-v4-templates-close-button?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1056,7 +1056,7 @@ View:
 A template to render footer.
 
 ### Demo
-  * [Footer template](https://stackblitz.com/edit/ionic-selectable-v4-templates-footer-template?file=app/pages/home/home.html)
+  * [Footer template](https://stackblitz.com/edit/ionic-selectable-v4-templates-footer?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1140,7 +1140,7 @@ A template to render group end.
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
 
 ### Demo
-  * [Group end template](https://stackblitz.com/edit/ionic-selectable-v4-templates-group-end-template?file=app/pages/home/home.html)
+  * [Group end template](https://stackblitz.com/edit/ionic-selectable-v4-templates-group-end?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1158,7 +1158,7 @@ View:
 A template to render header.
 
 ### Demo
-  * [Header template](https://stackblitz.com/edit/ionic-selectable-v4-templates-header-template?file=app/pages/home/home.html)
+  * [Header template](https://stackblitz.com/edit/ionic-selectable-v4-templates-header?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1185,7 +1185,7 @@ View:
 A template to render icon.
 
 ### Demo
-  * [Icon template](https://stackblitz.com/edit/ionic-selectable-v4-templates-icon-template?file=app/pages/home/home.html)
+  * [Icon template](https://stackblitz.com/edit/ionic-selectable-v4-templates-icon?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1210,7 +1210,7 @@ Item.
 Determines whether item is selected.
 
 ### Demo
-  * [Item template](https://stackblitz.com/edit/ionic-selectable-v4-templates-item-template?file=app/pages/home/home.html)
+  * [Item template](https://stackblitz.com/edit/ionic-selectable-v4-templates-item?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1236,7 +1236,7 @@ Item.
 Determines whether item is selected.
 
 ### Demo
-  * [Item end template](https://stackblitz.com/edit/ionic-selectable-v4-templates-item-end-template?file=app/pages/home/home.html)
+  * [Item end template](https://stackblitz.com/edit/ionic-selectable-v4-templates-item-end?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1262,7 +1262,7 @@ Item.
 Determines whether item is selected.
 
 ### Demo
-  * [Item icon template](https://stackblitz.com/edit/ionic-selectable-v4-templates-item-icon-template?file=app/pages/home/home.html)
+  * [Item icon template](https://stackblitz.com/edit/ionic-selectable-v4-templates-item-icon?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1284,7 +1284,7 @@ View:
 A template to render message.
 
 ### Demo
-  * [Message template](https://stackblitz.com/edit/ionic-selectable-v4-templates-message-template?file=app/pages/home/home.html)
+  * [Message template](https://stackblitz.com/edit/ionic-selectable-v4-templates-message?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1302,7 +1302,7 @@ View:
 A template to render multiple values.
 
 ### Demo
-  * [Multiple values template](https://stackblitz.com/edit/ionic-selectable-v4-templates-multiple-values-template?file=app/pages/home/home.html)
+  * [Multiple values template](https://stackblitz.com/edit/ionic-selectable-v4-templates-multiple-values?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1320,7 +1320,7 @@ View:
 `Version added: 3.0.1, 4.0.0`
 
 ### Demo
-  * [Multiple values with ellipsis template](https://stackblitz.com/edit/ionic-selectable-v4-templates-multiple-values-with-ellipsis-template?file=app/pages/home/home.html)
+  * [Multiple values with ellipsis template](https://stackblitz.com/edit/ionic-selectable-v4-templates-multiple-values-ellipsis?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1346,7 +1346,7 @@ TypeScript:
 A template to render placeholder.
 
 ### Demo
-  * [Placeholder template](https://stackblitz.com/edit/ionic-selectable-v4-templates-placeholder-template?file=app/pages/home/home.html)
+  * [Placeholder template](https://stackblitz.com/edit/ionic-selectable-v4-templates-placeholder?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1364,7 +1364,7 @@ View:
 A template to render text when no items have been found.
 
 ### Demo
-  * [Search fail template](https://stackblitz.com/edit/ionic-selectable-v4-templates-search-fail-template?file=app/pages/home/home.html)
+  * [Search fail template](https://stackblitz.com/edit/ionic-selectable-v4-templates-search-fail?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1385,7 +1385,7 @@ A template to render title.
 **Note**: If title template is not set, title will be taken from `ion-label`.
 
 ### Demo
-  * [Title template](https://stackblitz.com/edit/ionic-selectable-v4-templates-title-template?file=app/pages/home/home.html)
+  * [Title template](https://stackblitz.com/edit/ionic-selectable-v4-templates-title?file=app/pages/home/home.html)
 
 ### Example
 
@@ -1403,7 +1403,7 @@ View:
 A template to render value.
 
 ### Demo
-  * [Value template](https://stackblitz.com/edit/ionic-selectable-v4-templates-value-template?file=app/pages/home/home.html)
+  * [Value template](https://stackblitz.com/edit/ionic-selectable-v4-templates-value?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2344,7 +2344,7 @@ TypeScript:
 Confirms selected items by updating value.
 
 ### Demo
-  * [confirm()](https://stackblitz.com/edit/ionic-selectable-v4-templates-footer-template?file=app/pages/home/home.html)
+  * [confirm()](https://stackblitz.com/edit/ionic-selectable-v4-templates-footer?file=app/pages/home/home.html)
 
 ### Example
 
@@ -2727,7 +2727,7 @@ TypeScript:
 Selects or deselects all or specific items.
 
 ### Demo
-  * [toggleItems()](https://stackblitz.com/edit/ionic-selectable-v4-templates-footer-template?file=app/pages/home/home.html)
+  * [toggleItems()](https://stackblitz.com/edit/ionic-selectable-v4-templates-footer?file=app/pages/home/home.html)
 
 ### Example
 
