@@ -201,7 +201,7 @@ Version `4.*.*` doesn't need it.
 
 ## Grouping items
 ### Demo
-  * [Grouping items](https://stackblitz.com/edit/ionic-selectable-v4-grouping-grouping-items?file=app/pages/home/home.html)
+  * [Grouping items](https://stackblitz.com/edit/ionic-selectable-v4-grouping-items?file=app/pages/home/home.html)
 
 ### Example
 
