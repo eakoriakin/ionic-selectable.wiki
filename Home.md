@@ -266,7 +266,7 @@ TypeScript:
 
 ## Adding, editing and deleting items
 ### Demo
-  * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-selectable-v4-editing-adding-editing-and-deleting-items?file=app/pages/home/home.html)
+  * [Adding, editing and deleting items](https://stackblitz.com/edit/ionic-selectable-v4-editing?file=app/pages/home/home.html)
 
 ### Example
 
@@ -446,7 +446,7 @@ TypeScript:
 
 ## Adding, editing and deleting items asynchronously
 ### Demo
-  * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-selectable-v4-editing-adding-editing-and-deleting-items-asynchronously?file=app/pages/home/home.html)
+  * [Adding, editing and deleting items asynchronously](https://stackblitz.com/edit/ionic-selectable-v4-editing-async?file=app/pages/home/home.html)
 
 ### Example
 
@@ -680,7 +680,7 @@ TypeScript:
 
 ## Adding item when search fails
 ### Demo
-  * [Adding item when search fails](https://stackblitz.com/edit/ionic-selectable-v4-editing-adding-item-when-search-fails?file=app/pages/home/home.html)
+  * [Adding item when search fails](https://stackblitz.com/edit/ionic-selectable-v4-adding-on-search-fail?file=app/pages/home/home.html)
 
 ### Example
 
@@ -831,7 +831,7 @@ TypeScript:
 
 ## Adding item asynchronously when search fails
 ### Demo
-  * [Adding item asynchronously when search fails](https://stackblitz.com/edit/ionic-selectable-v4-editing-adding-item-asynchronously-when-search-fails?file=app/pages/home/home.html)
+  * [Adding item asynchronously when search fails](https://stackblitz.com/edit/ionic-selectable-v4-adding-on-search-fail-async?file=app/pages/home/home.html)
 
 ### Example
 
