@@ -1118,7 +1118,7 @@ A template to render groups.
 A group, where `value` is defined by `groupValueField` and `text` is defined by `groupTextField`.
 
 ### Demo
-  * [Group template](https://stackblitz.com/edit/ionic-selectable-v4-grouping-grouping-items?file=app/pages/home/home.html)
+  * [Group template](https://stackblitz.com/edit/ionic-selectable-v4-grouping-items?file=app/pages/home/home.html)
 
 ### Example
 
