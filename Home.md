@@ -7,7 +7,7 @@
   * [Cascading](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-cascading?file=app/pages/home/home.html)
   * [Customizing footer buttons](#footer-template)
   * [Disabling items](#disableditems)
-  * [Firebase](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-basic?file=app/pages/home/home.html)
+  * [Firebase](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-firebase?file=app/pages/home/home.html)
   * [Inside modal](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-inside-modal?file=app/pages/home/home.html)
   * [Initial value](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-initial-value?file=app/pages/home/home.html)
   * [Infinite scroll](https://stackblitz.com/edit/ionic-selectable-v4-use-cases-infinite-scroll?file=pages/home/home.html)
