@@ -224,7 +224,7 @@ View:
 
 ## Grouping items with VirtualScroll
 ### Demo
-  * [Grouping items with VirtualScroll](https://stackblitz.com/edit/ionic-selectable-v4-grouping-grouping-items-with-virtual-scroll?file=app/pages/home/home.html)
+  * [Grouping items with VirtualScroll](https://stackblitz.com/edit/ionic-selectable-v4-grouping-items-virtual-scroll?file=app/pages/home/home.html)
 
 ### Example
 
