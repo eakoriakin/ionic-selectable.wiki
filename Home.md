@@ -43,7 +43,7 @@
   * [Title template](#title-template)
   * [Value template](#value-template)
 * [Forms](#forms)
-  * [FormArray](https://stackblitz.com/edit/ionic-selectable-v4-forms-form-array?file=app/pages/home/home.html)
+  * [FormArray](https://stackblitz.com/edit/ionic-selectable-v4-form-array?file=app/pages/home/home.html)
   * [FormControl](#formcontrol)
   * [Min/max selection](#minmax-selection)
 * [Fields](#fields)
@@ -1420,13 +1420,13 @@ View:
 ## FormControl
 
 ### Demo and example
-  * [FormControl](https://stackblitz.com/edit/ionic-selectable-v4-forms-form-control?file=app/pages/home/home.html)
+  * [FormControl](https://stackblitz.com/edit/ionic-selectable-v4-form-control?file=app/pages/home/home.html)
 
 
 ## Min/max selection
 
 ### Demo
-  * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-v4-forms-min-max-selection?file=app/pages/home/home.html)
+  * [Min/max selection](https://stackblitz.com/edit/ionic-selectable-v4-min-max-selection?file=app/pages/home/home.html)
 
 ### Example
 
