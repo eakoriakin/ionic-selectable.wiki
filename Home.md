@@ -2632,7 +2632,7 @@ Scrolls to the top of Modal content.
 Promise that resolves when scroll has been completed.
 
 ### Demo
-  * [scrollToTop()](https://stackblitz.com/edit/ionic-selectable-v4-methods-scroll-to-top?file=app/pages/home/home.html)
+  * [scrollToTop()](https://stackblitz.com/edit/ionic-selectable-v4-scroll-to-top-method?file=app/pages/home/home.html)
 
 ### Example
 
